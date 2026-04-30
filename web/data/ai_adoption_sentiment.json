@@ -1,0 +1,4063 @@
+{
+  "summary": {
+    "ai_select": [
+      {
+        "label": "Yes, I use AI tools daily",
+        "count": 15883
+      },
+      {
+        "label": "No answer",
+        "count": 15471
+      },
+      {
+        "label": "Yes, I use AI tools weekly",
+        "count": 5958
+      },
+      {
+        "label": "No, and I don't plan to",
+        "count": 5454
+      },
+      {
+        "label": "Yes, I use AI tools monthly or infrequently",
+        "count": 4628
+      },
+      {
+        "label": "No, but I plan to soon",
+        "count": 1797
+      }
+    ],
+    "ai_sentiment": [
+      {
+        "label": "No answer",
+        "count": 15724
+      },
+      {
+        "label": "Favorable",
+        "count": 12311
+      },
+      {
+        "label": "Very favorable",
+        "count": 7677
+      },
+      {
+        "label": "Indifferent",
+        "count": 5880
+      },
+      {
+        "label": "Unfavorable",
+        "count": 3621
+      },
+      {
+        "label": "Very unfavorable",
+        "count": 3219
+      },
+      {
+        "label": "Unsure",
+        "count": 759
+      }
+    ],
+    "ai_trust": [
+      {
+        "label": "No answer",
+        "count": 15894
+      },
+      {
+        "label": "Somewhat trust",
+        "count": 9869
+      },
+      {
+        "label": "Somewhat distrust",
+        "count": 8685
+      },
+      {
+        "label": "Neither trust nor distrust",
+        "count": 7162
+      },
+      {
+        "label": "Highly distrust",
+        "count": 6533
+      },
+      {
+        "label": "Highly trust",
+        "count": 1048
+      }
+    ],
+    "ai_complexity": [
+      {
+        "label": "No answer",
+        "count": 15908
+      },
+      {
+        "label": "Good, but not great at handling complex tasks",
+        "count": 8384
+      },
+      {
+        "label": "Bad at handling complex tasks",
+        "count": 7328
+      },
+      {
+        "label": "Very poor at handling complex tasks",
+        "count": 5844
+      },
+      {
+        "label": "I don't use AI tools for complex tasks / I don't know",
+        "count": 5582
+      },
+      {
+        "label": "Neither good or bad at handling complex tasks",
+        "count": 4688
+      },
+      {
+        "label": "Very well at handling complex tasks",
+        "count": 1457
+      }
+    ],
+    "ai_agents": [
+      {
+        "label": "No answer",
+        "count": 17272
+      },
+      {
+        "label": "No, and I don't plan to",
+        "count": 12082
+      },
+      {
+        "label": "No, but I plan to",
+        "count": 5561
+      },
+      {
+        "label": "Yes, I use AI agents at work daily",
+        "count": 4509
+      },
+      {
+        "label": "No, I use AI exclusively in copilot/autocomplete mode",
+        "count": 4401
+      },
+      {
+        "label": "Yes, I use AI agents at work weekly",
+        "count": 2868
+      },
+      {
+        "label": "Yes, I use AI agents at work monthly or infrequently",
+        "count": 2498
+      }
+    ]
+  },
+  "learning_methods": [
+    {
+      "label": "AI CodeGen tools or AI-enabled apps",
+      "count": 14824
+    },
+    {
+      "label": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 12480
+    },
+    {
+      "label": "Technical documentation (is generated for/by the tool or system)",
+      "count": 12001
+    },
+    {
+      "label": "Videos (not associated with specific online course or certification)",
+      "count": 10945
+    },
+    {
+      "label": "Blogs or podcasts",
+      "count": 8100
+    },
+    {
+      "label": "Colleague or on-the-job training",
+      "count": 6082
+    },
+    {
+      "label": "Stack Overflow or Stack Exchange",
+      "count": 4787
+    },
+    {
+      "label": "Online Courses or Certification (includes all media types)",
+      "count": 4637
+    },
+    {
+      "label": "Books / Physical media",
+      "count": 2410
+    },
+    {
+      "label": "School (i.e., University, College, etc)",
+      "count": 1751
+    },
+    {
+      "label": "Other (please specify):",
+      "count": 1194
+    },
+    {
+      "label": "Games or coding challenges",
+      "count": 924
+    },
+    {
+      "label": "Coding Bootcamp",
+      "count": 835
+    }
+  ],
+  "adoption_by_devtype": [
+    {
+      "devType": "AI/ML engineer",
+      "aiSelect": "No answer",
+      "count": 193
+    },
+    {
+      "devType": "AI/ML engineer",
+      "aiSelect": "No, and I don't plan to",
+      "count": 31
+    },
+    {
+      "devType": "AI/ML engineer",
+      "aiSelect": "No, but I plan to soon",
+      "count": 8
+    },
+    {
+      "devType": "AI/ML engineer",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 356
+    },
+    {
+      "devType": "AI/ML engineer",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 29
+    },
+    {
+      "devType": "AI/ML engineer",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 60
+    },
+    {
+      "devType": "Academic researcher",
+      "aiSelect": "No answer",
+      "count": 259
+    },
+    {
+      "devType": "Academic researcher",
+      "aiSelect": "No, and I don't plan to",
+      "count": 226
+    },
+    {
+      "devType": "Academic researcher",
+      "aiSelect": "No, but I plan to soon",
+      "count": 44
+    },
+    {
+      "devType": "Academic researcher",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 310
+    },
+    {
+      "devType": "Academic researcher",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 119
+    },
+    {
+      "devType": "Academic researcher",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 173
+    },
+    {
+      "devType": "Applied scientist",
+      "aiSelect": "No answer",
+      "count": 60
+    },
+    {
+      "devType": "Applied scientist",
+      "aiSelect": "No, and I don't plan to",
+      "count": 61
+    },
+    {
+      "devType": "Applied scientist",
+      "aiSelect": "No, but I plan to soon",
+      "count": 18
+    },
+    {
+      "devType": "Applied scientist",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 66
+    },
+    {
+      "devType": "Applied scientist",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 43
+    },
+    {
+      "devType": "Applied scientist",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 49
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "aiSelect": "No answer",
+      "count": 532
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "aiSelect": "No, and I don't plan to",
+      "count": 249
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "aiSelect": "No, but I plan to soon",
+      "count": 132
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 1101
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 283
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 387
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "aiSelect": "No answer",
+      "count": 113
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "aiSelect": "No, and I don't plan to",
+      "count": 46
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "aiSelect": "No, but I plan to soon",
+      "count": 21
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 147
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 60
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 54
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "aiSelect": "No answer",
+      "count": 88
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "aiSelect": "No, and I don't plan to",
+      "count": 59
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "aiSelect": "No, but I plan to soon",
+      "count": 11
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 123
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 40
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 49
+    },
+    {
+      "devType": "Data engineer",
+      "aiSelect": "No answer",
+      "count": 175
+    },
+    {
+      "devType": "Data engineer",
+      "aiSelect": "No, and I don't plan to",
+      "count": 64
+    },
+    {
+      "devType": "Data engineer",
+      "aiSelect": "No, but I plan to soon",
+      "count": 37
+    },
+    {
+      "devType": "Data engineer",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 310
+    },
+    {
+      "devType": "Data engineer",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 80
+    },
+    {
+      "devType": "Data engineer",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 104
+    },
+    {
+      "devType": "Data or business analyst",
+      "aiSelect": "No answer",
+      "count": 97
+    },
+    {
+      "devType": "Data or business analyst",
+      "aiSelect": "No, and I don't plan to",
+      "count": 42
+    },
+    {
+      "devType": "Data or business analyst",
+      "aiSelect": "No, but I plan to soon",
+      "count": 35
+    },
+    {
+      "devType": "Data or business analyst",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 92
+    },
+    {
+      "devType": "Data or business analyst",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 30
+    },
+    {
+      "devType": "Data or business analyst",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 55
+    },
+    {
+      "devType": "Data scientist",
+      "aiSelect": "No answer",
+      "count": 125
+    },
+    {
+      "devType": "Data scientist",
+      "aiSelect": "No, and I don't plan to",
+      "count": 44
+    },
+    {
+      "devType": "Data scientist",
+      "aiSelect": "No, but I plan to soon",
+      "count": 35
+    },
+    {
+      "devType": "Data scientist",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 233
+    },
+    {
+      "devType": "Data scientist",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 58
+    },
+    {
+      "devType": "Data scientist",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 79
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "aiSelect": "No answer",
+      "count": 37
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "aiSelect": "No, and I don't plan to",
+      "count": 44
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "aiSelect": "No, but I plan to soon",
+      "count": 19
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 33
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 25
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 17
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "aiSelect": "No answer",
+      "count": 207
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "aiSelect": "No, and I don't plan to",
+      "count": 137
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "aiSelect": "No, but I plan to soon",
+      "count": 39
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 409
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 102
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 159
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "aiSelect": "No answer",
+      "count": 73
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "aiSelect": "No, and I don't plan to",
+      "count": 5
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "aiSelect": "No, but I plan to soon",
+      "count": 7
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 127
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 8
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 16
+    },
+    {
+      "devType": "Developer, QA or test",
+      "aiSelect": "No answer",
+      "count": 76
+    },
+    {
+      "devType": "Developer, QA or test",
+      "aiSelect": "No, and I don't plan to",
+      "count": 37
+    },
+    {
+      "devType": "Developer, QA or test",
+      "aiSelect": "No, but I plan to soon",
+      "count": 24
+    },
+    {
+      "devType": "Developer, QA or test",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 112
+    },
+    {
+      "devType": "Developer, QA or test",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 32
+    },
+    {
+      "devType": "Developer, QA or test",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 62
+    },
+    {
+      "devType": "Developer, back-end",
+      "aiSelect": "No answer",
+      "count": 1517
+    },
+    {
+      "devType": "Developer, back-end",
+      "aiSelect": "No, and I don't plan to",
+      "count": 700
+    },
+    {
+      "devType": "Developer, back-end",
+      "aiSelect": "No, but I plan to soon",
+      "count": 226
+    },
+    {
+      "devType": "Developer, back-end",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 2431
+    },
+    {
+      "devType": "Developer, back-end",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 661
+    },
+    {
+      "devType": "Developer, back-end",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 918
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "aiSelect": "No answer",
+      "count": 365
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "aiSelect": "No, and I don't plan to",
+      "count": 359
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "aiSelect": "No, but I plan to soon",
+      "count": 131
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 501
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 283
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 280
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "aiSelect": "No answer",
+      "count": 258
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "aiSelect": "No, and I don't plan to",
+      "count": 279
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "aiSelect": "No, but I plan to soon",
+      "count": 75
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 296
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 170
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 196
+    },
+    {
+      "devType": "Developer, front-end",
+      "aiSelect": "No answer",
+      "count": 490
+    },
+    {
+      "devType": "Developer, front-end",
+      "aiSelect": "No, and I don't plan to",
+      "count": 143
+    },
+    {
+      "devType": "Developer, front-end",
+      "aiSelect": "No, but I plan to soon",
+      "count": 52
+    },
+    {
+      "devType": "Developer, front-end",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 883
+    },
+    {
+      "devType": "Developer, front-end",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 161
+    },
+    {
+      "devType": "Developer, front-end",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 245
+    },
+    {
+      "devType": "Developer, full-stack",
+      "aiSelect": "No answer",
+      "count": 2797
+    },
+    {
+      "devType": "Developer, full-stack",
+      "aiSelect": "No, and I don't plan to",
+      "count": 1289
+    },
+    {
+      "devType": "Developer, full-stack",
+      "aiSelect": "No, but I plan to soon",
+      "count": 388
+    },
+    {
+      "devType": "Developer, full-stack",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 5061
+    },
+    {
+      "devType": "Developer, full-stack",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 1182
+    },
+    {
+      "devType": "Developer, full-stack",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 1634
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "aiSelect": "No answer",
+      "count": 101
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "aiSelect": "No, and I don't plan to",
+      "count": 130
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "aiSelect": "No, but I plan to soon",
+      "count": 13
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 94
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 55
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 58
+    },
+    {
+      "devType": "Developer, mobile",
+      "aiSelect": "No answer",
+      "count": 346
+    },
+    {
+      "devType": "Developer, mobile",
+      "aiSelect": "No, and I don't plan to",
+      "count": 104
+    },
+    {
+      "devType": "Developer, mobile",
+      "aiSelect": "No, but I plan to soon",
+      "count": 49
+    },
+    {
+      "devType": "Developer, mobile",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 586
+    },
+    {
+      "devType": "Developer, mobile",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 126
+    },
+    {
+      "devType": "Developer, mobile",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 180
+    },
+    {
+      "devType": "Engineering manager",
+      "aiSelect": "No answer",
+      "count": 226
+    },
+    {
+      "devType": "Engineering manager",
+      "aiSelect": "No, and I don't plan to",
+      "count": 85
+    },
+    {
+      "devType": "Engineering manager",
+      "aiSelect": "No, but I plan to soon",
+      "count": 45
+    },
+    {
+      "devType": "Engineering manager",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 430
+    },
+    {
+      "devType": "Engineering manager",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 117
+    },
+    {
+      "devType": "Engineering manager",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 165
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "aiSelect": "No answer",
+      "count": 17
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "aiSelect": "No, and I don't plan to",
+      "count": 13
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "aiSelect": "No, but I plan to soon",
+      "count": 9
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 31
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 10
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 14
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "aiSelect": "No answer",
+      "count": 93
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "aiSelect": "No, and I don't plan to",
+      "count": 29
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "aiSelect": "No, but I plan to soon",
+      "count": 15
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 221
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 36
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 37
+    },
+    {
+      "devType": "No answer",
+      "aiSelect": "No answer",
+      "count": 5511
+    },
+    {
+      "devType": "Other (please specify):",
+      "aiSelect": "No answer",
+      "count": 446
+    },
+    {
+      "devType": "Other (please specify):",
+      "aiSelect": "No, and I don't plan to",
+      "count": 359
+    },
+    {
+      "devType": "Other (please specify):",
+      "aiSelect": "No, but I plan to soon",
+      "count": 95
+    },
+    {
+      "devType": "Other (please specify):",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 453
+    },
+    {
+      "devType": "Other (please specify):",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 240
+    },
+    {
+      "devType": "Other (please specify):",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 232
+    },
+    {
+      "devType": "Product manager",
+      "aiSelect": "No answer",
+      "count": 51
+    },
+    {
+      "devType": "Product manager",
+      "aiSelect": "No, and I don't plan to",
+      "count": 14
+    },
+    {
+      "devType": "Product manager",
+      "aiSelect": "No, but I plan to soon",
+      "count": 13
+    },
+    {
+      "devType": "Product manager",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 74
+    },
+    {
+      "devType": "Product manager",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 24
+    },
+    {
+      "devType": "Product manager",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 29
+    },
+    {
+      "devType": "Project manager",
+      "aiSelect": "No answer",
+      "count": 75
+    },
+    {
+      "devType": "Project manager",
+      "aiSelect": "No, and I don't plan to",
+      "count": 26
+    },
+    {
+      "devType": "Project manager",
+      "aiSelect": "No, but I plan to soon",
+      "count": 23
+    },
+    {
+      "devType": "Project manager",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 82
+    },
+    {
+      "devType": "Project manager",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 44
+    },
+    {
+      "devType": "Project manager",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 52
+    },
+    {
+      "devType": "Retired",
+      "aiSelect": "No answer",
+      "count": 85
+    },
+    {
+      "devType": "Retired",
+      "aiSelect": "No, and I don't plan to",
+      "count": 158
+    },
+    {
+      "devType": "Retired",
+      "aiSelect": "No, but I plan to soon",
+      "count": 61
+    },
+    {
+      "devType": "Retired",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 61
+    },
+    {
+      "devType": "Retired",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 57
+    },
+    {
+      "devType": "Retired",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 36
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "aiSelect": "No answer",
+      "count": 101
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "aiSelect": "No, and I don't plan to",
+      "count": 45
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "aiSelect": "No, but I plan to soon",
+      "count": 10
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 250
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 49
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 73
+    },
+    {
+      "devType": "Student",
+      "aiSelect": "No answer",
+      "count": 743
+    },
+    {
+      "devType": "Student",
+      "aiSelect": "No, and I don't plan to",
+      "count": 507
+    },
+    {
+      "devType": "Student",
+      "aiSelect": "No, but I plan to soon",
+      "count": 109
+    },
+    {
+      "devType": "Student",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 837
+    },
+    {
+      "devType": "Student",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 372
+    },
+    {
+      "devType": "Student",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 440
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "aiSelect": "No answer",
+      "count": 57
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "aiSelect": "No, and I don't plan to",
+      "count": 54
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "aiSelect": "No, but I plan to soon",
+      "count": 19
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 47
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 41
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 33
+    },
+    {
+      "devType": "System administrator",
+      "aiSelect": "No answer",
+      "count": 116
+    },
+    {
+      "devType": "System administrator",
+      "aiSelect": "No, and I don't plan to",
+      "count": 106
+    },
+    {
+      "devType": "System administrator",
+      "aiSelect": "No, but I plan to soon",
+      "count": 27
+    },
+    {
+      "devType": "System administrator",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 96
+    },
+    {
+      "devType": "System administrator",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 75
+    },
+    {
+      "devType": "System administrator",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 60
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "aiSelect": "No answer",
+      "count": 41
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "aiSelect": "No, and I don't plan to",
+      "count": 9
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "aiSelect": "No, but I plan to soon",
+      "count": 7
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 30
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 16
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 12
+    }
+  ],
+  "adoption_by_country_top10": [
+    {
+      "country": "Canada",
+      "aiSelect": "No answer",
+      "count": 58
+    },
+    {
+      "country": "Canada",
+      "aiSelect": "No, and I don't plan to",
+      "count": 271
+    },
+    {
+      "country": "Canada",
+      "aiSelect": "No, but I plan to soon",
+      "count": 63
+    },
+    {
+      "country": "Canada",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 500
+    },
+    {
+      "country": "Canada",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 191
+    },
+    {
+      "country": "Canada",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 222
+    },
+    {
+      "country": "France",
+      "aiSelect": "No answer",
+      "count": 52
+    },
+    {
+      "country": "France",
+      "aiSelect": "No, and I don't plan to",
+      "count": 322
+    },
+    {
+      "country": "France",
+      "aiSelect": "No, but I plan to soon",
+      "count": 55
+    },
+    {
+      "country": "France",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 498
+    },
+    {
+      "country": "France",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 237
+    },
+    {
+      "country": "France",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 245
+    },
+    {
+      "country": "Germany",
+      "aiSelect": "No answer",
+      "count": 93
+    },
+    {
+      "country": "Germany",
+      "aiSelect": "No, and I don't plan to",
+      "count": 562
+    },
+    {
+      "country": "Germany",
+      "aiSelect": "No, but I plan to soon",
+      "count": 140
+    },
+    {
+      "country": "Germany",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 1205
+    },
+    {
+      "country": "Germany",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 456
+    },
+    {
+      "country": "Germany",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 569
+    },
+    {
+      "country": "India",
+      "aiSelect": "No answer",
+      "count": 273
+    },
+    {
+      "country": "India",
+      "aiSelect": "No, and I don't plan to",
+      "count": 124
+    },
+    {
+      "country": "India",
+      "aiSelect": "No, but I plan to soon",
+      "count": 177
+    },
+    {
+      "country": "India",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 1371
+    },
+    {
+      "country": "India",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 263
+    },
+    {
+      "country": "India",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 339
+    },
+    {
+      "country": "Netherlands",
+      "aiSelect": "No answer",
+      "count": 21
+    },
+    {
+      "country": "Netherlands",
+      "aiSelect": "No, and I don't plan to",
+      "count": 135
+    },
+    {
+      "country": "Netherlands",
+      "aiSelect": "No, but I plan to soon",
+      "count": 44
+    },
+    {
+      "country": "Netherlands",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 370
+    },
+    {
+      "country": "Netherlands",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 133
+    },
+    {
+      "country": "Netherlands",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 164
+    },
+    {
+      "country": "No answer",
+      "aiSelect": "No answer",
+      "count": 13754
+    },
+    {
+      "country": "Poland",
+      "aiSelect": "No answer",
+      "count": 42
+    },
+    {
+      "country": "Poland",
+      "aiSelect": "No, and I don't plan to",
+      "count": 134
+    },
+    {
+      "country": "Poland",
+      "aiSelect": "No, but I plan to soon",
+      "count": 26
+    },
+    {
+      "country": "Poland",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 417
+    },
+    {
+      "country": "Poland",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 122
+    },
+    {
+      "country": "Poland",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 147
+    },
+    {
+      "country": "Ukraine",
+      "aiSelect": "No answer",
+      "count": 49
+    },
+    {
+      "country": "Ukraine",
+      "aiSelect": "No, and I don't plan to",
+      "count": 54
+    },
+    {
+      "country": "Ukraine",
+      "aiSelect": "No, but I plan to soon",
+      "count": 38
+    },
+    {
+      "country": "Ukraine",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 558
+    },
+    {
+      "country": "Ukraine",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 92
+    },
+    {
+      "country": "Ukraine",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 173
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "aiSelect": "No answer",
+      "count": 74
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "aiSelect": "No, and I don't plan to",
+      "count": 545
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "aiSelect": "No, but I plan to soon",
+      "count": 101
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 707
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 297
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 318
+    },
+    {
+      "country": "United States of America",
+      "aiSelect": "No answer",
+      "count": 295
+    },
+    {
+      "country": "United States of America",
+      "aiSelect": "No, and I don't plan to",
+      "count": 1506
+    },
+    {
+      "country": "United States of America",
+      "aiSelect": "No, but I plan to soon",
+      "count": 414
+    },
+    {
+      "country": "United States of America",
+      "aiSelect": "Yes, I use AI tools daily",
+      "count": 2759
+    },
+    {
+      "country": "United States of America",
+      "aiSelect": "Yes, I use AI tools monthly or infrequently",
+      "count": 1022
+    },
+    {
+      "country": "United States of America",
+      "aiSelect": "Yes, I use AI tools weekly",
+      "count": 1237
+    }
+  ],
+  "ai_trust_by_devtype": [
+    {
+      "devType": "AI/ML engineer",
+      "trustLevel": "Highly distrust",
+      "count": 46
+    },
+    {
+      "devType": "AI/ML engineer",
+      "trustLevel": "Highly trust",
+      "count": 47
+    },
+    {
+      "devType": "AI/ML engineer",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 98
+    },
+    {
+      "devType": "AI/ML engineer",
+      "trustLevel": "Somewhat distrust",
+      "count": 95
+    },
+    {
+      "devType": "AI/ML engineer",
+      "trustLevel": "Somewhat trust",
+      "count": 185
+    },
+    {
+      "devType": "AI/ML engineer",
+      "trustLevel": "No answer",
+      "count": 206
+    },
+    {
+      "devType": "Academic researcher",
+      "trustLevel": "Highly distrust",
+      "count": 255
+    },
+    {
+      "devType": "Academic researcher",
+      "trustLevel": "Highly trust",
+      "count": 27
+    },
+    {
+      "devType": "Academic researcher",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 166
+    },
+    {
+      "devType": "Academic researcher",
+      "trustLevel": "Somewhat distrust",
+      "count": 213
+    },
+    {
+      "devType": "Academic researcher",
+      "trustLevel": "Somewhat trust",
+      "count": 197
+    },
+    {
+      "devType": "Academic researcher",
+      "trustLevel": "No answer",
+      "count": 273
+    },
+    {
+      "devType": "Applied scientist",
+      "trustLevel": "Highly distrust",
+      "count": 64
+    },
+    {
+      "devType": "Applied scientist",
+      "trustLevel": "Highly trust",
+      "count": 3
+    },
+    {
+      "devType": "Applied scientist",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 50
+    },
+    {
+      "devType": "Applied scientist",
+      "trustLevel": "Somewhat distrust",
+      "count": 76
+    },
+    {
+      "devType": "Applied scientist",
+      "trustLevel": "Somewhat trust",
+      "count": 41
+    },
+    {
+      "devType": "Applied scientist",
+      "trustLevel": "No answer",
+      "count": 63
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "trustLevel": "Highly distrust",
+      "count": 350
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "trustLevel": "Highly trust",
+      "count": 65
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 496
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "trustLevel": "Somewhat distrust",
+      "count": 554
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "trustLevel": "Somewhat trust",
+      "count": 659
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "trustLevel": "No answer",
+      "count": 560
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "trustLevel": "Highly distrust",
+      "count": 77
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "trustLevel": "Highly trust",
+      "count": 9
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 70
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "trustLevel": "Somewhat distrust",
+      "count": 101
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "trustLevel": "Somewhat trust",
+      "count": 65
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "trustLevel": "No answer",
+      "count": 119
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "trustLevel": "Highly distrust",
+      "count": 72
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "trustLevel": "Highly trust",
+      "count": 15
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 50
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "trustLevel": "Somewhat distrust",
+      "count": 70
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "trustLevel": "Somewhat trust",
+      "count": 71
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "trustLevel": "No answer",
+      "count": 92
+    },
+    {
+      "devType": "Data engineer",
+      "trustLevel": "Highly distrust",
+      "count": 85
+    },
+    {
+      "devType": "Data engineer",
+      "trustLevel": "Highly trust",
+      "count": 16
+    },
+    {
+      "devType": "Data engineer",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 123
+    },
+    {
+      "devType": "Data engineer",
+      "trustLevel": "Somewhat distrust",
+      "count": 149
+    },
+    {
+      "devType": "Data engineer",
+      "trustLevel": "Somewhat trust",
+      "count": 216
+    },
+    {
+      "devType": "Data engineer",
+      "trustLevel": "No answer",
+      "count": 181
+    },
+    {
+      "devType": "Data or business analyst",
+      "trustLevel": "Highly distrust",
+      "count": 33
+    },
+    {
+      "devType": "Data or business analyst",
+      "trustLevel": "Highly trust",
+      "count": 18
+    },
+    {
+      "devType": "Data or business analyst",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 50
+    },
+    {
+      "devType": "Data or business analyst",
+      "trustLevel": "Somewhat distrust",
+      "count": 58
+    },
+    {
+      "devType": "Data or business analyst",
+      "trustLevel": "Somewhat trust",
+      "count": 93
+    },
+    {
+      "devType": "Data or business analyst",
+      "trustLevel": "No answer",
+      "count": 99
+    },
+    {
+      "devType": "Data scientist",
+      "trustLevel": "Highly distrust",
+      "count": 55
+    },
+    {
+      "devType": "Data scientist",
+      "trustLevel": "Highly trust",
+      "count": 18
+    },
+    {
+      "devType": "Data scientist",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 90
+    },
+    {
+      "devType": "Data scientist",
+      "trustLevel": "Somewhat distrust",
+      "count": 129
+    },
+    {
+      "devType": "Data scientist",
+      "trustLevel": "Somewhat trust",
+      "count": 156
+    },
+    {
+      "devType": "Data scientist",
+      "trustLevel": "No answer",
+      "count": 126
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "trustLevel": "Highly distrust",
+      "count": 23
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "trustLevel": "Highly trust",
+      "count": 6
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 29
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "trustLevel": "Somewhat distrust",
+      "count": 40
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "trustLevel": "Somewhat trust",
+      "count": 36
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "trustLevel": "No answer",
+      "count": 41
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "trustLevel": "Highly distrust",
+      "count": 192
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "trustLevel": "Highly trust",
+      "count": 21
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 171
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "trustLevel": "Somewhat distrust",
+      "count": 228
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "trustLevel": "Somewhat trust",
+      "count": 227
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "trustLevel": "No answer",
+      "count": 214
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "trustLevel": "Highly distrust",
+      "count": 13
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "trustLevel": "Highly trust",
+      "count": 22
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 39
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "trustLevel": "Somewhat distrust",
+      "count": 24
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "trustLevel": "Somewhat trust",
+      "count": 58
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "trustLevel": "No answer",
+      "count": 80
+    },
+    {
+      "devType": "Developer, QA or test",
+      "trustLevel": "Highly distrust",
+      "count": 41
+    },
+    {
+      "devType": "Developer, QA or test",
+      "trustLevel": "Highly trust",
+      "count": 7
+    },
+    {
+      "devType": "Developer, QA or test",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 65
+    },
+    {
+      "devType": "Developer, QA or test",
+      "trustLevel": "Somewhat distrust",
+      "count": 58
+    },
+    {
+      "devType": "Developer, QA or test",
+      "trustLevel": "Somewhat trust",
+      "count": 89
+    },
+    {
+      "devType": "Developer, QA or test",
+      "trustLevel": "No answer",
+      "count": 83
+    },
+    {
+      "devType": "Developer, back-end",
+      "trustLevel": "Highly distrust",
+      "count": 956
+    },
+    {
+      "devType": "Developer, back-end",
+      "trustLevel": "Highly trust",
+      "count": 109
+    },
+    {
+      "devType": "Developer, back-end",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 1069
+    },
+    {
+      "devType": "Developer, back-end",
+      "trustLevel": "Somewhat distrust",
+      "count": 1364
+    },
+    {
+      "devType": "Developer, back-end",
+      "trustLevel": "Somewhat trust",
+      "count": 1378
+    },
+    {
+      "devType": "Developer, back-end",
+      "trustLevel": "No answer",
+      "count": 1577
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "trustLevel": "Highly distrust",
+      "count": 364
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "trustLevel": "Highly trust",
+      "count": 30
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 327
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "trustLevel": "Somewhat distrust",
+      "count": 427
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "trustLevel": "Somewhat trust",
+      "count": 397
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "trustLevel": "No answer",
+      "count": 374
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "trustLevel": "Highly distrust",
+      "count": 309
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "trustLevel": "Highly trust",
+      "count": 17
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 176
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "trustLevel": "Somewhat distrust",
+      "count": 306
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "trustLevel": "Somewhat trust",
+      "count": 203
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "trustLevel": "No answer",
+      "count": 263
+    },
+    {
+      "devType": "Developer, front-end",
+      "trustLevel": "Highly distrust",
+      "count": 175
+    },
+    {
+      "devType": "Developer, front-end",
+      "trustLevel": "Highly trust",
+      "count": 50
+    },
+    {
+      "devType": "Developer, front-end",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 351
+    },
+    {
+      "devType": "Developer, front-end",
+      "trustLevel": "Somewhat distrust",
+      "count": 355
+    },
+    {
+      "devType": "Developer, front-end",
+      "trustLevel": "Somewhat trust",
+      "count": 533
+    },
+    {
+      "devType": "Developer, front-end",
+      "trustLevel": "No answer",
+      "count": 510
+    },
+    {
+      "devType": "Developer, full-stack",
+      "trustLevel": "Highly distrust",
+      "count": 1764
+    },
+    {
+      "devType": "Developer, full-stack",
+      "trustLevel": "Highly trust",
+      "count": 248
+    },
+    {
+      "devType": "Developer, full-stack",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 2071
+    },
+    {
+      "devType": "Developer, full-stack",
+      "trustLevel": "Somewhat distrust",
+      "count": 2465
+    },
+    {
+      "devType": "Developer, full-stack",
+      "trustLevel": "Somewhat trust",
+      "count": 2900
+    },
+    {
+      "devType": "Developer, full-stack",
+      "trustLevel": "No answer",
+      "count": 2903
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "trustLevel": "Highly distrust",
+      "count": 130
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "trustLevel": "Highly trust",
+      "count": 6
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 61
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "trustLevel": "Somewhat distrust",
+      "count": 90
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "trustLevel": "Somewhat trust",
+      "count": 61
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "trustLevel": "No answer",
+      "count": 103
+    },
+    {
+      "devType": "Developer, mobile",
+      "trustLevel": "Highly distrust",
+      "count": 135
+    },
+    {
+      "devType": "Developer, mobile",
+      "trustLevel": "Highly trust",
+      "count": 42
+    },
+    {
+      "devType": "Developer, mobile",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 247
+    },
+    {
+      "devType": "Developer, mobile",
+      "trustLevel": "Somewhat distrust",
+      "count": 216
+    },
+    {
+      "devType": "Developer, mobile",
+      "trustLevel": "Somewhat trust",
+      "count": 381
+    },
+    {
+      "devType": "Developer, mobile",
+      "trustLevel": "No answer",
+      "count": 370
+    },
+    {
+      "devType": "Engineering manager",
+      "trustLevel": "Highly distrust",
+      "count": 115
+    },
+    {
+      "devType": "Engineering manager",
+      "trustLevel": "Highly trust",
+      "count": 21
+    },
+    {
+      "devType": "Engineering manager",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 208
+    },
+    {
+      "devType": "Engineering manager",
+      "trustLevel": "Somewhat distrust",
+      "count": 204
+    },
+    {
+      "devType": "Engineering manager",
+      "trustLevel": "Somewhat trust",
+      "count": 288
+    },
+    {
+      "devType": "Engineering manager",
+      "trustLevel": "No answer",
+      "count": 232
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "trustLevel": "Highly distrust",
+      "count": 11
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "trustLevel": "Highly trust",
+      "count": 7
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 14
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "trustLevel": "Somewhat distrust",
+      "count": 10
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "trustLevel": "Somewhat trust",
+      "count": 31
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "trustLevel": "No answer",
+      "count": 21
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "trustLevel": "Highly distrust",
+      "count": 56
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "trustLevel": "Highly trust",
+      "count": 21
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 81
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "trustLevel": "Somewhat distrust",
+      "count": 67
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "trustLevel": "Somewhat trust",
+      "count": 110
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "trustLevel": "No answer",
+      "count": 96
+    },
+    {
+      "devType": "No answer",
+      "trustLevel": "No answer",
+      "count": 5511
+    },
+    {
+      "devType": "Other (please specify):",
+      "trustLevel": "Highly distrust",
+      "count": 363
+    },
+    {
+      "devType": "Other (please specify):",
+      "trustLevel": "Highly trust",
+      "count": 54
+    },
+    {
+      "devType": "Other (please specify):",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 286
+    },
+    {
+      "devType": "Other (please specify):",
+      "trustLevel": "Somewhat distrust",
+      "count": 332
+    },
+    {
+      "devType": "Other (please specify):",
+      "trustLevel": "Somewhat trust",
+      "count": 319
+    },
+    {
+      "devType": "Other (please specify):",
+      "trustLevel": "No answer",
+      "count": 471
+    },
+    {
+      "devType": "Product manager",
+      "trustLevel": "Highly distrust",
+      "count": 12
+    },
+    {
+      "devType": "Product manager",
+      "trustLevel": "Highly trust",
+      "count": 8
+    },
+    {
+      "devType": "Product manager",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 37
+    },
+    {
+      "devType": "Product manager",
+      "trustLevel": "Somewhat distrust",
+      "count": 30
+    },
+    {
+      "devType": "Product manager",
+      "trustLevel": "Somewhat trust",
+      "count": 64
+    },
+    {
+      "devType": "Product manager",
+      "trustLevel": "No answer",
+      "count": 54
+    },
+    {
+      "devType": "Project manager",
+      "trustLevel": "Highly distrust",
+      "count": 26
+    },
+    {
+      "devType": "Project manager",
+      "trustLevel": "Highly trust",
+      "count": 12
+    },
+    {
+      "devType": "Project manager",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 48
+    },
+    {
+      "devType": "Project manager",
+      "trustLevel": "Somewhat distrust",
+      "count": 50
+    },
+    {
+      "devType": "Project manager",
+      "trustLevel": "Somewhat trust",
+      "count": 90
+    },
+    {
+      "devType": "Project manager",
+      "trustLevel": "No answer",
+      "count": 76
+    },
+    {
+      "devType": "Retired",
+      "trustLevel": "Highly distrust",
+      "count": 92
+    },
+    {
+      "devType": "Retired",
+      "trustLevel": "Highly trust",
+      "count": 12
+    },
+    {
+      "devType": "Retired",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 85
+    },
+    {
+      "devType": "Retired",
+      "trustLevel": "Somewhat distrust",
+      "count": 104
+    },
+    {
+      "devType": "Retired",
+      "trustLevel": "Somewhat trust",
+      "count": 75
+    },
+    {
+      "devType": "Retired",
+      "trustLevel": "No answer",
+      "count": 90
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "trustLevel": "Highly distrust",
+      "count": 61
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "trustLevel": "Highly trust",
+      "count": 10
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 94
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "trustLevel": "Somewhat distrust",
+      "count": 109
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "trustLevel": "Somewhat trust",
+      "count": 148
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "trustLevel": "No answer",
+      "count": 106
+    },
+    {
+      "devType": "Student",
+      "trustLevel": "Highly distrust",
+      "count": 514
+    },
+    {
+      "devType": "Student",
+      "trustLevel": "Highly trust",
+      "count": 87
+    },
+    {
+      "devType": "Student",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 387
+    },
+    {
+      "devType": "Student",
+      "trustLevel": "Somewhat distrust",
+      "count": 593
+    },
+    {
+      "devType": "Student",
+      "trustLevel": "Somewhat trust",
+      "count": 650
+    },
+    {
+      "devType": "Student",
+      "trustLevel": "No answer",
+      "count": 777
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "trustLevel": "Highly distrust",
+      "count": 44
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "trustLevel": "Highly trust",
+      "count": 7
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 39
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "trustLevel": "Somewhat distrust",
+      "count": 48
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "trustLevel": "Somewhat trust",
+      "count": 51
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "trustLevel": "No answer",
+      "count": 62
+    },
+    {
+      "devType": "System administrator",
+      "trustLevel": "Highly distrust",
+      "count": 91
+    },
+    {
+      "devType": "System administrator",
+      "trustLevel": "Highly trust",
+      "count": 22
+    },
+    {
+      "devType": "System administrator",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 67
+    },
+    {
+      "devType": "System administrator",
+      "trustLevel": "Somewhat distrust",
+      "count": 105
+    },
+    {
+      "devType": "System administrator",
+      "trustLevel": "Somewhat trust",
+      "count": 78
+    },
+    {
+      "devType": "System administrator",
+      "trustLevel": "No answer",
+      "count": 117
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "trustLevel": "Highly distrust",
+      "count": 9
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "trustLevel": "Highly trust",
+      "count": 11
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "trustLevel": "Neither trust nor distrust",
+      "count": 17
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "trustLevel": "Somewhat distrust",
+      "count": 15
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "trustLevel": "Somewhat trust",
+      "count": 19
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "trustLevel": "No answer",
+      "count": 44
+    }
+  ],
+  "learning_by_devtype": [
+    {
+      "devType": "AI/ML engineer",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 325
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 317
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 278
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 252
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "Blogs or podcasts",
+      "count": 198
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 177
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "Colleague or on-the-job training",
+      "count": 163
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 149
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "Books / Physical media",
+      "count": 109
+    },
+    {
+      "devType": "AI/ML engineer",
+      "method": "School (i.e., University, College, etc)",
+      "count": 81
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 304
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 294
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 280
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 201
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 180
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "Blogs or podcasts",
+      "count": 151
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "Colleague or on-the-job training",
+      "count": 116
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "School (i.e., University, College, etc)",
+      "count": 109
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "Books / Physical media",
+      "count": 99
+    },
+    {
+      "devType": "Academic researcher",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 70
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 91
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 77
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 73
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 55
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "Colleague or on-the-job training",
+      "count": 49
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "Blogs or podcasts",
+      "count": 48
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 47
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "Books / Physical media",
+      "count": 26
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 25
+    },
+    {
+      "devType": "Applied scientist",
+      "method": "School (i.e., University, College, etc)",
+      "count": 12
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 1128
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 1015
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 987
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 829
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Blogs or podcasts",
+      "count": 736
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Colleague or on-the-job training",
+      "count": 433
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 392
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 363
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Books / Physical media",
+      "count": 197
+    },
+    {
+      "devType": "Architect, software or solutions",
+      "method": "Other (please specify):",
+      "count": 70
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 157
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 136
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 124
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 95
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Colleague or on-the-job training",
+      "count": 86
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Blogs or podcasts",
+      "count": 84
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 44
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 43
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Books / Physical media",
+      "count": 22
+    },
+    {
+      "devType": "Cloud infrastructure engineer",
+      "method": "Other (please specify):",
+      "count": 16
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 130
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 110
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 95
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 86
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "Blogs or podcasts",
+      "count": 73
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "Colleague or on-the-job training",
+      "count": 46
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 45
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 35
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "Books / Physical media",
+      "count": 25
+    },
+    {
+      "devType": "Cybersecurity or InfoSec professional",
+      "method": "School (i.e., University, College, etc)",
+      "count": 19
+    },
+    {
+      "devType": "Data engineer",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 257
+    },
+    {
+      "devType": "Data engineer",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 252
+    },
+    {
+      "devType": "Data engineer",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 214
+    },
+    {
+      "devType": "Data engineer",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 202
+    },
+    {
+      "devType": "Data engineer",
+      "method": "Blogs or podcasts",
+      "count": 155
+    },
+    {
+      "devType": "Data engineer",
+      "method": "Colleague or on-the-job training",
+      "count": 153
+    },
+    {
+      "devType": "Data engineer",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 121
+    },
+    {
+      "devType": "Data engineer",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 111
+    },
+    {
+      "devType": "Data engineer",
+      "method": "Books / Physical media",
+      "count": 50
+    },
+    {
+      "devType": "Data engineer",
+      "method": "School (i.e., University, College, etc)",
+      "count": 29
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 101
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 95
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 89
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 88
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 77
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "Blogs or podcasts",
+      "count": 55
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 42
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "Colleague or on-the-job training",
+      "count": 39
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "Books / Physical media",
+      "count": 28
+    },
+    {
+      "devType": "Data or business analyst",
+      "method": "School (i.e., University, College, etc)",
+      "count": 25
+    },
+    {
+      "devType": "Data scientist",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 207
+    },
+    {
+      "devType": "Data scientist",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 206
+    },
+    {
+      "devType": "Data scientist",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 189
+    },
+    {
+      "devType": "Data scientist",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 164
+    },
+    {
+      "devType": "Data scientist",
+      "method": "Blogs or podcasts",
+      "count": 145
+    },
+    {
+      "devType": "Data scientist",
+      "method": "Colleague or on-the-job training",
+      "count": 118
+    },
+    {
+      "devType": "Data scientist",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 114
+    },
+    {
+      "devType": "Data scientist",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 102
+    },
+    {
+      "devType": "Data scientist",
+      "method": "Books / Physical media",
+      "count": 68
+    },
+    {
+      "devType": "Data scientist",
+      "method": "School (i.e., University, College, etc)",
+      "count": 48
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 52
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 41
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 36
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Colleague or on-the-job training",
+      "count": 28
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 27
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 22
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 22
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Blogs or podcasts",
+      "count": 21
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Books / Physical media",
+      "count": 12
+    },
+    {
+      "devType": "Database administrator or engineer",
+      "method": "Coding Bootcamp",
+      "count": 10
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 351
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 313
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 298
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 223
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "Blogs or podcasts",
+      "count": 196
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "Colleague or on-the-job training",
+      "count": 177
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 109
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 100
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "Books / Physical media",
+      "count": 45
+    },
+    {
+      "devType": "DevOps engineer or professional",
+      "method": "School (i.e., University, College, etc)",
+      "count": 30
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 129
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 125
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 98
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 93
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "Blogs or podcasts",
+      "count": 65
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 57
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 48
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "Colleague or on-the-job training",
+      "count": 42
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "Books / Physical media",
+      "count": 33
+    },
+    {
+      "devType": "Developer, AI apps or physical AI",
+      "method": "School (i.e., University, College, etc)",
+      "count": 25
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 105
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 98
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 88
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 68
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Colleague or on-the-job training",
+      "count": 51
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Blogs or podcasts",
+      "count": 50
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 46
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 32
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Books / Physical media",
+      "count": 19
+    },
+    {
+      "devType": "Developer, QA or test",
+      "method": "Other (please specify):",
+      "count": 12
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 2165
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 1754
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 1643
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 1543
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Blogs or podcasts",
+      "count": 1205
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Colleague or on-the-job training",
+      "count": 1050
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 563
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 525
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Books / Physical media",
+      "count": 287
+    },
+    {
+      "devType": "Developer, back-end",
+      "method": "Other (please specify):",
+      "count": 142
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 496
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 453
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 382
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 378
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "Blogs or podcasts",
+      "count": 244
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "Colleague or on-the-job training",
+      "count": 210
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 178
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 155
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "Books / Physical media",
+      "count": 108
+    },
+    {
+      "devType": "Developer, desktop or enterprise applications",
+      "method": "School (i.e., University, College, etc)",
+      "count": 54
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 295
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 286
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 254
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 188
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "Blogs or podcasts",
+      "count": 137
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "Colleague or on-the-job training",
+      "count": 137
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 106
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 77
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "Books / Physical media",
+      "count": 50
+    },
+    {
+      "devType": "Developer, embedded applications or devices",
+      "method": "School (i.e., University, College, etc)",
+      "count": 45
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 671
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 567
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 500
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 492
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "Blogs or podcasts",
+      "count": 337
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "Colleague or on-the-job training",
+      "count": 317
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 216
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 185
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "Books / Physical media",
+      "count": 56
+    },
+    {
+      "devType": "Developer, front-end",
+      "method": "School (i.e., University, College, etc)",
+      "count": 47
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 4468
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 3694
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 3535
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 3349
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "Blogs or podcasts",
+      "count": 2406
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "Colleague or on-the-job training",
+      "count": 1791
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 1384
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 1218
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "Books / Physical media",
+      "count": 542
+    },
+    {
+      "devType": "Developer, full-stack",
+      "method": "School (i.e., University, College, etc)",
+      "count": 350
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 96
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 76
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 69
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 68
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Blogs or podcasts",
+      "count": 48
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 28
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Games or coding challenges",
+      "count": 25
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 25
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Colleague or on-the-job training",
+      "count": 22
+    },
+    {
+      "devType": "Developer, game or graphics",
+      "method": "Books / Physical media",
+      "count": 21
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 513
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 391
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 357
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 353
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "Blogs or podcasts",
+      "count": 271
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "Colleague or on-the-job training",
+      "count": 194
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 163
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 161
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "Books / Physical media",
+      "count": 59
+    },
+    {
+      "devType": "Developer, mobile",
+      "method": "School (i.e., University, College, etc)",
+      "count": 48
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 510
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 419
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 418
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 340
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Blogs or podcasts",
+      "count": 310
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Colleague or on-the-job training",
+      "count": 245
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 135
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 117
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Books / Physical media",
+      "count": 78
+    },
+    {
+      "devType": "Engineering manager",
+      "method": "Other (please specify):",
+      "count": 30
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 24
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 19
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 18
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Blogs or podcasts",
+      "count": 15
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 15
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 11
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 10
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Colleague or on-the-job training",
+      "count": 6
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Books / Physical media",
+      "count": 3
+    },
+    {
+      "devType": "Financial analyst or engineer",
+      "method": "Games or coding challenges",
+      "count": 3
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 234
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 186
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 186
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 149
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Blogs or podcasts",
+      "count": 141
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 61
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Colleague or on-the-job training",
+      "count": 48
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 45
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Books / Physical media",
+      "count": 31
+    },
+    {
+      "devType": "Founder, technology or otherwise",
+      "method": "Other (please specify):",
+      "count": 22
+    },
+    {
+      "devType": "No answer",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 201
+    },
+    {
+      "devType": "No answer",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 150
+    },
+    {
+      "devType": "No answer",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 148
+    },
+    {
+      "devType": "No answer",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 123
+    },
+    {
+      "devType": "No answer",
+      "method": "Blogs or podcasts",
+      "count": 110
+    },
+    {
+      "devType": "No answer",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 79
+    },
+    {
+      "devType": "No answer",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 74
+    },
+    {
+      "devType": "No answer",
+      "method": "Colleague or on-the-job training",
+      "count": 69
+    },
+    {
+      "devType": "No answer",
+      "method": "School (i.e., University, College, etc)",
+      "count": 50
+    },
+    {
+      "devType": "No answer",
+      "method": "Books / Physical media",
+      "count": 46
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 459
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 438
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 387
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 342
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Blogs or podcasts",
+      "count": 216
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 181
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 172
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Colleague or on-the-job training",
+      "count": 161
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Other (please specify):",
+      "count": 112
+    },
+    {
+      "devType": "Other (please specify):",
+      "method": "Books / Physical media",
+      "count": 92
+    },
+    {
+      "devType": "Product manager",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 76
+    },
+    {
+      "devType": "Product manager",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 71
+    },
+    {
+      "devType": "Product manager",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 69
+    },
+    {
+      "devType": "Product manager",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 58
+    },
+    {
+      "devType": "Product manager",
+      "method": "Blogs or podcasts",
+      "count": 54
+    },
+    {
+      "devType": "Product manager",
+      "method": "Colleague or on-the-job training",
+      "count": 36
+    },
+    {
+      "devType": "Product manager",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 34
+    },
+    {
+      "devType": "Product manager",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 22
+    },
+    {
+      "devType": "Product manager",
+      "method": "Books / Physical media",
+      "count": 8
+    },
+    {
+      "devType": "Product manager",
+      "method": "Games or coding challenges",
+      "count": 8
+    },
+    {
+      "devType": "Project manager",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 112
+    },
+    {
+      "devType": "Project manager",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 96
+    },
+    {
+      "devType": "Project manager",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 82
+    },
+    {
+      "devType": "Project manager",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 75
+    },
+    {
+      "devType": "Project manager",
+      "method": "Blogs or podcasts",
+      "count": 56
+    },
+    {
+      "devType": "Project manager",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 52
+    },
+    {
+      "devType": "Project manager",
+      "method": "Colleague or on-the-job training",
+      "count": 32
+    },
+    {
+      "devType": "Project manager",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 31
+    },
+    {
+      "devType": "Project manager",
+      "method": "Books / Physical media",
+      "count": 15
+    },
+    {
+      "devType": "Project manager",
+      "method": "Other (please specify):",
+      "count": 10
+    },
+    {
+      "devType": "Retired",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 83
+    },
+    {
+      "devType": "Retired",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 78
+    },
+    {
+      "devType": "Retired",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 60
+    },
+    {
+      "devType": "Retired",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 46
+    },
+    {
+      "devType": "Retired",
+      "method": "Blogs or podcasts",
+      "count": 35
+    },
+    {
+      "devType": "Retired",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 35
+    },
+    {
+      "devType": "Retired",
+      "method": "Books / Physical media",
+      "count": 20
+    },
+    {
+      "devType": "Retired",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 19
+    },
+    {
+      "devType": "Retired",
+      "method": "Other (please specify):",
+      "count": 16
+    },
+    {
+      "devType": "Retired",
+      "method": "Coding Bootcamp",
+      "count": 9
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 279
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 250
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 225
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 184
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Blogs or podcasts",
+      "count": 171
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Colleague or on-the-job training",
+      "count": 82
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 63
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 59
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Books / Physical media",
+      "count": 54
+    },
+    {
+      "devType": "Senior executive (C-suite, VP, etc.)",
+      "method": "Other (please specify):",
+      "count": 21
+    },
+    {
+      "devType": "Student",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 640
+    },
+    {
+      "devType": "Student",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 601
+    },
+    {
+      "devType": "Student",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 590
+    },
+    {
+      "devType": "Student",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 463
+    },
+    {
+      "devType": "Student",
+      "method": "School (i.e., University, College, etc)",
+      "count": 440
+    },
+    {
+      "devType": "Student",
+      "method": "Blogs or podcasts",
+      "count": 266
+    },
+    {
+      "devType": "Student",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 257
+    },
+    {
+      "devType": "Student",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 242
+    },
+    {
+      "devType": "Student",
+      "method": "Books / Physical media",
+      "count": 166
+    },
+    {
+      "devType": "Student",
+      "method": "Colleague or on-the-job training",
+      "count": 106
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 58
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 49
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 44
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 43
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 27
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "Blogs or podcasts",
+      "count": 26
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 24
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "Colleague or on-the-job training",
+      "count": 23
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "Books / Physical media",
+      "count": 12
+    },
+    {
+      "devType": "Support engineer or analyst",
+      "method": "School (i.e., University, College, etc)",
+      "count": 11
+    },
+    {
+      "devType": "System administrator",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 104
+    },
+    {
+      "devType": "System administrator",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 95
+    },
+    {
+      "devType": "System administrator",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 91
+    },
+    {
+      "devType": "System administrator",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 64
+    },
+    {
+      "devType": "System administrator",
+      "method": "Blogs or podcasts",
+      "count": 50
+    },
+    {
+      "devType": "System administrator",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 42
+    },
+    {
+      "devType": "System administrator",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 41
+    },
+    {
+      "devType": "System administrator",
+      "method": "Colleague or on-the-job training",
+      "count": 28
+    },
+    {
+      "devType": "System administrator",
+      "method": "Books / Physical media",
+      "count": 19
+    },
+    {
+      "devType": "System administrator",
+      "method": "Games or coding challenges",
+      "count": 14
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "AI CodeGen tools or AI-enabled apps",
+      "count": 40
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Other online resources (e.g. standard search, forum, online community)",
+      "count": 30
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Videos (not associated with specific online course or certification)",
+      "count": 27
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Technical documentation (is generated for/by the tool or system)",
+      "count": 25
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Blogs or podcasts",
+      "count": 25
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Colleague or on-the-job training",
+      "count": 17
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Online Courses or Certification (includes all media types)",
+      "count": 14
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Stack Overflow or Stack Exchange",
+      "count": 12
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Books / Physical media",
+      "count": 10
+    },
+    {
+      "devType": "UX, Research Ops or UI design professional",
+      "method": "Games or coding challenges",
+      "count": 7
+    }
+  ]
+}

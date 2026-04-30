@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developer Survey Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">SVDC Visualization Exercise</p>
+        <h1>Developer Signals Atlas</h1>
+        <p class="subtitle">
+          A richer visual narrative across AI behavior, work experience,
+          technology breadth, and geo-industry context.
+        </p>
+        <p id="meta-summary" class="meta-summary">Loading respondents...</p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <nav class="tabs" aria-label="Dashboard sections">
+        <button class="tab active" data-target="section-ai">
+          1. AI Adoption
+        </button>
+        <button class="tab" data-target="section-work">
+          2. Work and Satisfaction
+        </button>
+        <button class="tab" data-target="section-tech">
+          3. Stack and Compensation
+        </button>
+        <button class="tab" data-target="section-country">
+          4. Country and Industry
+        </button>
+      </nav>
+
+      <section
+        id="section-ai"
+        class="panel active"
+        aria-labelledby="AI section"
+      >
+        <div class="panel-header">
+          <h2>AI adoption and developer sentiment/trust</h2>
+          <div class="panel-filters">
+            <label for="ai-role-filter">Filter by role</label>
+            <select id="ai-role-filter">
+              <option value="All">All roles</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <h3>Adoption profile donut</h3>
+            <svg id="ai-donut"></svg>
+          </article>
+          <article class="card">
+            <h3>Trust profile radar</h3>
+            <svg id="ai-trust-radar"></svg>
+          </article>
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <h3>Learning methods bubble pack</h3>
+            <svg id="ai-learning-pack"></svg>
+          </article>
+          <article class="card">
+            <h3>Role x adoption heatmap</h3>
+            <svg id="ai-role-heatmap"></svg>
+          </article>
+        </div>
+      </section>
+
+      <section id="section-work" class="panel" aria-labelledby="Work section">
+        <h2>Work arrangement and job satisfaction</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Remote mode x satisfaction heatmap</h3>
+            <svg id="work-remote-heatmap"></svg>
+          </article>
+          <article class="card">
+            <h3>Satisfaction factors radial ranking</h3>
+            <svg id="work-factor-radial"></svg>
+          </article>
+        </div>
+        <div class="grid one">
+          <article class="card">
+            <h3>Role-based satisfaction ribbons</h3>
+            <svg id="work-role-ribbon"></svg>
+          </article>
+        </div>
+      </section>
+
+      <section id="section-tech" class="panel" aria-labelledby="Tech section">
+        <h2>Technology stack breadth and compensation</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Breadth vs compensation</h3>
+            <svg id="tech-breadth-bar"></svg>
+          </article>
+          <article class="card">
+            <h3>Experience compensation lollipops</h3>
+            <svg id="tech-exp-lollipop"></svg>
+          </article>
+        </div>
+        <div class="grid one">
+          <article class="card">
+            <h3>Language landscape treemap</h3>
+            <svg id="tech-language-treemap"></svg>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="section-country"
+        class="panel"
+        aria-labelledby="Country section"
+      >
+        <h2>Country and industry context</h2>
+        <div class="grid one">
+          <article class="card map-card">
+            <h3>Respondents world map</h3>
+            <svg id="country-choropleth"></svg>
+          </article>
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <h3>AI adoption by country</h3>
+            <svg id="country-adoption-bar"></svg>
+          </article>
+          <article class="card">
+            <h3>Country-industry concentration matrix</h3>
+            <svg id="country-industry-matrix"></svg>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div id="tooltip" class="tooltip" hidden></div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

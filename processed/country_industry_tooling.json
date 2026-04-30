@@ -1,0 +1,8223 @@
+{
+  "top_countries": [
+    {
+      "country": "No answer",
+      "count": 13754
+    },
+    {
+      "country": "United States of America",
+      "count": 7233
+    },
+    {
+      "country": "Germany",
+      "count": 3025
+    },
+    {
+      "country": "India",
+      "count": 2547
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "count": 2042
+    },
+    {
+      "country": "France",
+      "count": 1409
+    },
+    {
+      "country": "Canada",
+      "count": 1305
+    },
+    {
+      "country": "Ukraine",
+      "count": 964
+    },
+    {
+      "country": "Poland",
+      "count": 888
+    },
+    {
+      "country": "Netherlands",
+      "count": 867
+    },
+    {
+      "country": "Italy",
+      "count": 835
+    },
+    {
+      "country": "Brazil",
+      "count": 825
+    }
+  ],
+  "top_industries": [
+    {
+      "industry": "Software Development",
+      "count": 16282
+    },
+    {
+      "industry": "No answer",
+      "count": 15549
+    },
+    {
+      "industry": "Other:",
+      "count": 2667
+    },
+    {
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 1698
+    },
+    {
+      "industry": "Fintech",
+      "count": 1690
+    },
+    {
+      "industry": "Banking/Financial Services",
+      "count": 1437
+    },
+    {
+      "industry": "Healthcare",
+      "count": 1397
+    },
+    {
+      "industry": "Manufacturing",
+      "count": 1315
+    },
+    {
+      "industry": "Government",
+      "count": 1183
+    },
+    {
+      "industry": "Higher Education",
+      "count": 1167
+    },
+    {
+      "industry": "Retail and Consumer Services",
+      "count": 1053
+    },
+    {
+      "industry": "Transportation, or Supply Chain",
+      "count": 910
+    }
+  ],
+  "country_industry_matrix": [
+    {
+      "country": "Brazil",
+      "industry": "Banking/Financial Services",
+      "count": 58
+    },
+    {
+      "country": "Brazil",
+      "industry": "Fintech",
+      "count": 56
+    },
+    {
+      "country": "Brazil",
+      "industry": "Government",
+      "count": 47
+    },
+    {
+      "country": "Brazil",
+      "industry": "Healthcare",
+      "count": 24
+    },
+    {
+      "country": "Brazil",
+      "industry": "Higher Education",
+      "count": 20
+    },
+    {
+      "country": "Brazil",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 22
+    },
+    {
+      "country": "Brazil",
+      "industry": "Manufacturing",
+      "count": 17
+    },
+    {
+      "country": "Brazil",
+      "industry": "No answer",
+      "count": 98
+    },
+    {
+      "country": "Brazil",
+      "industry": "Other:",
+      "count": 65
+    },
+    {
+      "country": "Brazil",
+      "industry": "Retail and Consumer Services",
+      "count": 25
+    },
+    {
+      "country": "Brazil",
+      "industry": "Software Development",
+      "count": 318
+    },
+    {
+      "country": "Brazil",
+      "industry": "Transportation, or Supply Chain",
+      "count": 15
+    },
+    {
+      "country": "Canada",
+      "industry": "Banking/Financial Services",
+      "count": 43
+    },
+    {
+      "country": "Canada",
+      "industry": "Fintech",
+      "count": 58
+    },
+    {
+      "country": "Canada",
+      "industry": "Government",
+      "count": 47
+    },
+    {
+      "country": "Canada",
+      "industry": "Healthcare",
+      "count": 49
+    },
+    {
+      "country": "Canada",
+      "industry": "Higher Education",
+      "count": 49
+    },
+    {
+      "country": "Canada",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 73
+    },
+    {
+      "country": "Canada",
+      "industry": "Manufacturing",
+      "count": 49
+    },
+    {
+      "country": "Canada",
+      "industry": "No answer",
+      "count": 170
+    },
+    {
+      "country": "Canada",
+      "industry": "Other:",
+      "count": 103
+    },
+    {
+      "country": "Canada",
+      "industry": "Retail and Consumer Services",
+      "count": 30
+    },
+    {
+      "country": "Canada",
+      "industry": "Software Development",
+      "count": 524
+    },
+    {
+      "country": "Canada",
+      "industry": "Transportation, or Supply Chain",
+      "count": 23
+    },
+    {
+      "country": "France",
+      "industry": "Banking/Financial Services",
+      "count": 57
+    },
+    {
+      "country": "France",
+      "industry": "Fintech",
+      "count": 34
+    },
+    {
+      "country": "France",
+      "industry": "Government",
+      "count": 48
+    },
+    {
+      "country": "France",
+      "industry": "Healthcare",
+      "count": 52
+    },
+    {
+      "country": "France",
+      "industry": "Higher Education",
+      "count": 51
+    },
+    {
+      "country": "France",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 66
+    },
+    {
+      "country": "France",
+      "industry": "Manufacturing",
+      "count": 46
+    },
+    {
+      "country": "France",
+      "industry": "No answer",
+      "count": 178
+    },
+    {
+      "country": "France",
+      "industry": "Other:",
+      "count": 120
+    },
+    {
+      "country": "France",
+      "industry": "Retail and Consumer Services",
+      "count": 56
+    },
+    {
+      "country": "France",
+      "industry": "Software Development",
+      "count": 499
+    },
+    {
+      "country": "France",
+      "industry": "Transportation, or Supply Chain",
+      "count": 44
+    },
+    {
+      "country": "Germany",
+      "industry": "Banking/Financial Services",
+      "count": 82
+    },
+    {
+      "country": "Germany",
+      "industry": "Fintech",
+      "count": 63
+    },
+    {
+      "country": "Germany",
+      "industry": "Government",
+      "count": 73
+    },
+    {
+      "country": "Germany",
+      "industry": "Healthcare",
+      "count": 114
+    },
+    {
+      "country": "Germany",
+      "industry": "Higher Education",
+      "count": 141
+    },
+    {
+      "country": "Germany",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 142
+    },
+    {
+      "country": "Germany",
+      "industry": "Manufacturing",
+      "count": 209
+    },
+    {
+      "country": "Germany",
+      "industry": "No answer",
+      "count": 307
+    },
+    {
+      "country": "Germany",
+      "industry": "Other:",
+      "count": 229
+    },
+    {
+      "country": "Germany",
+      "industry": "Retail and Consumer Services",
+      "count": 101
+    },
+    {
+      "country": "Germany",
+      "industry": "Software Development",
+      "count": 1193
+    },
+    {
+      "country": "Germany",
+      "industry": "Transportation, or Supply Chain",
+      "count": 103
+    },
+    {
+      "country": "India",
+      "industry": "Banking/Financial Services",
+      "count": 77
+    },
+    {
+      "country": "India",
+      "industry": "Fintech",
+      "count": 108
+    },
+    {
+      "country": "India",
+      "industry": "Government",
+      "count": 24
+    },
+    {
+      "country": "India",
+      "industry": "Healthcare",
+      "count": 54
+    },
+    {
+      "country": "India",
+      "industry": "Higher Education",
+      "count": 22
+    },
+    {
+      "country": "India",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 76
+    },
+    {
+      "country": "India",
+      "industry": "Manufacturing",
+      "count": 44
+    },
+    {
+      "country": "India",
+      "industry": "No answer",
+      "count": 562
+    },
+    {
+      "country": "India",
+      "industry": "Other:",
+      "count": 76
+    },
+    {
+      "country": "India",
+      "industry": "Retail and Consumer Services",
+      "count": 35
+    },
+    {
+      "country": "India",
+      "industry": "Software Development",
+      "count": 1346
+    },
+    {
+      "country": "India",
+      "industry": "Transportation, or Supply Chain",
+      "count": 34
+    },
+    {
+      "country": "Italy",
+      "industry": "Banking/Financial Services",
+      "count": 24
+    },
+    {
+      "country": "Italy",
+      "industry": "Fintech",
+      "count": 21
+    },
+    {
+      "country": "Italy",
+      "industry": "Government",
+      "count": 18
+    },
+    {
+      "country": "Italy",
+      "industry": "Healthcare",
+      "count": 26
+    },
+    {
+      "country": "Italy",
+      "industry": "Higher Education",
+      "count": 29
+    },
+    {
+      "country": "Italy",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 41
+    },
+    {
+      "country": "Italy",
+      "industry": "Manufacturing",
+      "count": 44
+    },
+    {
+      "country": "Italy",
+      "industry": "No answer",
+      "count": 77
+    },
+    {
+      "country": "Italy",
+      "industry": "Other:",
+      "count": 53
+    },
+    {
+      "country": "Italy",
+      "industry": "Retail and Consumer Services",
+      "count": 19
+    },
+    {
+      "country": "Italy",
+      "industry": "Software Development",
+      "count": 399
+    },
+    {
+      "country": "Italy",
+      "industry": "Transportation, or Supply Chain",
+      "count": 25
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Banking/Financial Services",
+      "count": 36
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Fintech",
+      "count": 40
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Government",
+      "count": 23
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Healthcare",
+      "count": 29
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Higher Education",
+      "count": 25
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 38
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Manufacturing",
+      "count": 36
+    },
+    {
+      "country": "Netherlands",
+      "industry": "No answer",
+      "count": 75
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Other:",
+      "count": 68
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Retail and Consumer Services",
+      "count": 20
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Software Development",
+      "count": 376
+    },
+    {
+      "country": "Netherlands",
+      "industry": "Transportation, or Supply Chain",
+      "count": 25
+    },
+    {
+      "country": "No answer",
+      "industry": "Banking/Financial Services",
+      "count": 107
+    },
+    {
+      "country": "No answer",
+      "industry": "Fintech",
+      "count": 139
+    },
+    {
+      "country": "No answer",
+      "industry": "Government",
+      "count": 73
+    },
+    {
+      "country": "No answer",
+      "industry": "Healthcare",
+      "count": 105
+    },
+    {
+      "country": "No answer",
+      "industry": "Higher Education",
+      "count": 76
+    },
+    {
+      "country": "No answer",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 140
+    },
+    {
+      "country": "No answer",
+      "industry": "Manufacturing",
+      "count": 89
+    },
+    {
+      "country": "No answer",
+      "industry": "No answer",
+      "count": 10951
+    },
+    {
+      "country": "No answer",
+      "industry": "Other:",
+      "count": 202
+    },
+    {
+      "country": "No answer",
+      "industry": "Retail and Consumer Services",
+      "count": 70
+    },
+    {
+      "country": "No answer",
+      "industry": "Software Development",
+      "count": 1520
+    },
+    {
+      "country": "No answer",
+      "industry": "Transportation, or Supply Chain",
+      "count": 76
+    },
+    {
+      "country": "Poland",
+      "industry": "Banking/Financial Services",
+      "count": 38
+    },
+    {
+      "country": "Poland",
+      "industry": "Fintech",
+      "count": 49
+    },
+    {
+      "country": "Poland",
+      "industry": "Government",
+      "count": 11
+    },
+    {
+      "country": "Poland",
+      "industry": "Healthcare",
+      "count": 27
+    },
+    {
+      "country": "Poland",
+      "industry": "Higher Education",
+      "count": 18
+    },
+    {
+      "country": "Poland",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 48
+    },
+    {
+      "country": "Poland",
+      "industry": "Manufacturing",
+      "count": 31
+    },
+    {
+      "country": "Poland",
+      "industry": "No answer",
+      "count": 106
+    },
+    {
+      "country": "Poland",
+      "industry": "Other:",
+      "count": 50
+    },
+    {
+      "country": "Poland",
+      "industry": "Retail and Consumer Services",
+      "count": 37
+    },
+    {
+      "country": "Poland",
+      "industry": "Software Development",
+      "count": 389
+    },
+    {
+      "country": "Poland",
+      "industry": "Transportation, or Supply Chain",
+      "count": 18
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Banking/Financial Services",
+      "count": 28
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Fintech",
+      "count": 62
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Government",
+      "count": 4
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Healthcare",
+      "count": 34
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Higher Education",
+      "count": 13
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 38
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Manufacturing",
+      "count": 10
+    },
+    {
+      "country": "Ukraine",
+      "industry": "No answer",
+      "count": 72
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Other:",
+      "count": 54
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Retail and Consumer Services",
+      "count": 40
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Software Development",
+      "count": 548
+    },
+    {
+      "country": "Ukraine",
+      "industry": "Transportation, or Supply Chain",
+      "count": 14
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Banking/Financial Services",
+      "count": 104
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Fintech",
+      "count": 133
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Government",
+      "count": 49
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Healthcare",
+      "count": 65
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Higher Education",
+      "count": 82
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 92
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Manufacturing",
+      "count": 63
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "No answer",
+      "count": 233
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Other:",
+      "count": 180
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Retail and Consumer Services",
+      "count": 57
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Software Development",
+      "count": 749
+    },
+    {
+      "country": "United Kingdom of Great Britain and Northern Ireland",
+      "industry": "Transportation, or Supply Chain",
+      "count": 39
+    },
+    {
+      "country": "United States of America",
+      "industry": "Banking/Financial Services",
+      "count": 227
+    },
+    {
+      "country": "United States of America",
+      "industry": "Fintech",
+      "count": 293
+    },
+    {
+      "country": "United States of America",
+      "industry": "Government",
+      "count": 397
+    },
+    {
+      "country": "United States of America",
+      "industry": "Healthcare",
+      "count": 407
+    },
+    {
+      "country": "United States of America",
+      "industry": "Higher Education",
+      "count": 296
+    },
+    {
+      "country": "United States of America",
+      "industry": "Internet, Telecomm or Information Services",
+      "count": 303
+    },
+    {
+      "country": "United States of America",
+      "industry": "Manufacturing",
+      "count": 285
+    },
+    {
+      "country": "United States of America",
+      "industry": "No answer",
+      "count": 936
+    },
+    {
+      "country": "United States of America",
+      "industry": "Other:",
+      "count": 634
+    },
+    {
+      "country": "United States of America",
+      "industry": "Retail and Consumer Services",
+      "count": 216
+    },
+    {
+      "country": "United States of America",
+      "industry": "Software Development",
+      "count": 2458
+    },
+    {
+      "country": "United States of America",
+      "industry": "Transportation, or Supply Chain",
+      "count": 165
+    }
+  ],
+  "top_languages_by_country": [
+    {
+      "CountryClean": "Afghanistan",
+      "tool": "JavaScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Afghanistan",
+      "tool": "Bash/Shell (all shells)",
+      "count": 5
+    },
+    {
+      "CountryClean": "Afghanistan",
+      "tool": "PHP",
+      "count": 5
+    },
+    {
+      "CountryClean": "Afghanistan",
+      "tool": "HTML/CSS",
+      "count": 4
+    },
+    {
+      "CountryClean": "Afghanistan",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Afghanistan",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "Afghanistan",
+      "tool": "Dart",
+      "count": 4
+    },
+    {
+      "CountryClean": "Afghanistan",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Albania",
+      "tool": "HTML/CSS",
+      "count": 13
+    },
+    {
+      "CountryClean": "Albania",
+      "tool": "JavaScript",
+      "count": 13
+    },
+    {
+      "CountryClean": "Albania",
+      "tool": "SQL",
+      "count": 13
+    },
+    {
+      "CountryClean": "Albania",
+      "tool": "TypeScript",
+      "count": 13
+    },
+    {
+      "CountryClean": "Albania",
+      "tool": "PHP",
+      "count": 10
+    },
+    {
+      "CountryClean": "Albania",
+      "tool": "Python",
+      "count": 9
+    },
+    {
+      "CountryClean": "Albania",
+      "tool": "C#",
+      "count": 8
+    },
+    {
+      "CountryClean": "Albania",
+      "tool": "Java",
+      "count": 8
+    },
+    {
+      "CountryClean": "Algeria",
+      "tool": "HTML/CSS",
+      "count": 28
+    },
+    {
+      "CountryClean": "Algeria",
+      "tool": "JavaScript",
+      "count": 28
+    },
+    {
+      "CountryClean": "Algeria",
+      "tool": "SQL",
+      "count": 25
+    },
+    {
+      "CountryClean": "Algeria",
+      "tool": "Python",
+      "count": 23
+    },
+    {
+      "CountryClean": "Algeria",
+      "tool": "C",
+      "count": 15
+    },
+    {
+      "CountryClean": "Algeria",
+      "tool": "TypeScript",
+      "count": 14
+    },
+    {
+      "CountryClean": "Algeria",
+      "tool": "Java",
+      "count": 13
+    },
+    {
+      "CountryClean": "Algeria",
+      "tool": "Bash/Shell (all shells)",
+      "count": 13
+    },
+    {
+      "CountryClean": "Andorra",
+      "tool": "HTML/CSS",
+      "count": 4
+    },
+    {
+      "CountryClean": "Andorra",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "Andorra",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Andorra",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Andorra",
+      "tool": "C#",
+      "count": 2
+    },
+    {
+      "CountryClean": "Andorra",
+      "tool": "Rust",
+      "count": 2
+    },
+    {
+      "CountryClean": "Andorra",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Andorra",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Angola",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Angola",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Angola",
+      "tool": "C#",
+      "count": 2
+    },
+    {
+      "CountryClean": "Angola",
+      "tool": "Groovy",
+      "count": 2
+    },
+    {
+      "CountryClean": "Angola",
+      "tool": "Kotlin",
+      "count": 2
+    },
+    {
+      "CountryClean": "Angola",
+      "tool": "Ruby",
+      "count": 2
+    },
+    {
+      "CountryClean": "Angola",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Angola",
+      "tool": "TypeScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Antigua and Barbuda",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Antigua and Barbuda",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "Antigua and Barbuda",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Antigua and Barbuda",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Antigua and Barbuda",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Antigua and Barbuda",
+      "tool": "PHP",
+      "count": 1
+    },
+    {
+      "CountryClean": "Antigua and Barbuda",
+      "tool": "PowerShell",
+      "count": 1
+    },
+    {
+      "CountryClean": "Antigua and Barbuda",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Argentina",
+      "tool": "JavaScript",
+      "count": 150
+    },
+    {
+      "CountryClean": "Argentina",
+      "tool": "HTML/CSS",
+      "count": 142
+    },
+    {
+      "CountryClean": "Argentina",
+      "tool": "SQL",
+      "count": 124
+    },
+    {
+      "CountryClean": "Argentina",
+      "tool": "Python",
+      "count": 108
+    },
+    {
+      "CountryClean": "Argentina",
+      "tool": "TypeScript",
+      "count": 107
+    },
+    {
+      "CountryClean": "Argentina",
+      "tool": "Bash/Shell (all shells)",
+      "count": 87
+    },
+    {
+      "CountryClean": "Argentina",
+      "tool": "C#",
+      "count": 50
+    },
+    {
+      "CountryClean": "Argentina",
+      "tool": "PHP",
+      "count": 46
+    },
+    {
+      "CountryClean": "Armenia",
+      "tool": "JavaScript",
+      "count": 12
+    },
+    {
+      "CountryClean": "Armenia",
+      "tool": "SQL",
+      "count": 10
+    },
+    {
+      "CountryClean": "Armenia",
+      "tool": "HTML/CSS",
+      "count": 7
+    },
+    {
+      "CountryClean": "Armenia",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Armenia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 6
+    },
+    {
+      "CountryClean": "Armenia",
+      "tool": "PHP",
+      "count": 6
+    },
+    {
+      "CountryClean": "Armenia",
+      "tool": "C#",
+      "count": 5
+    },
+    {
+      "CountryClean": "Armenia",
+      "tool": "TypeScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Australia",
+      "tool": "JavaScript",
+      "count": 508
+    },
+    {
+      "CountryClean": "Australia",
+      "tool": "HTML/CSS",
+      "count": 473
+    },
+    {
+      "CountryClean": "Australia",
+      "tool": "SQL",
+      "count": 466
+    },
+    {
+      "CountryClean": "Australia",
+      "tool": "Python",
+      "count": 415
+    },
+    {
+      "CountryClean": "Australia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 409
+    },
+    {
+      "CountryClean": "Australia",
+      "tool": "TypeScript",
+      "count": 362
+    },
+    {
+      "CountryClean": "Australia",
+      "tool": "C#",
+      "count": 263
+    },
+    {
+      "CountryClean": "Australia",
+      "tool": "PowerShell",
+      "count": 225
+    },
+    {
+      "CountryClean": "Austria",
+      "tool": "JavaScript",
+      "count": 271
+    },
+    {
+      "CountryClean": "Austria",
+      "tool": "HTML/CSS",
+      "count": 256
+    },
+    {
+      "CountryClean": "Austria",
+      "tool": "SQL",
+      "count": 241
+    },
+    {
+      "CountryClean": "Austria",
+      "tool": "Python",
+      "count": 222
+    },
+    {
+      "CountryClean": "Austria",
+      "tool": "Bash/Shell (all shells)",
+      "count": 201
+    },
+    {
+      "CountryClean": "Austria",
+      "tool": "TypeScript",
+      "count": 191
+    },
+    {
+      "CountryClean": "Austria",
+      "tool": "Java",
+      "count": 144
+    },
+    {
+      "CountryClean": "Austria",
+      "tool": "C#",
+      "count": 124
+    },
+    {
+      "CountryClean": "Azerbaijan",
+      "tool": "JavaScript",
+      "count": 12
+    },
+    {
+      "CountryClean": "Azerbaijan",
+      "tool": "HTML/CSS",
+      "count": 11
+    },
+    {
+      "CountryClean": "Azerbaijan",
+      "tool": "Python",
+      "count": 8
+    },
+    {
+      "CountryClean": "Azerbaijan",
+      "tool": "SQL",
+      "count": 8
+    },
+    {
+      "CountryClean": "Azerbaijan",
+      "tool": "C#",
+      "count": 7
+    },
+    {
+      "CountryClean": "Azerbaijan",
+      "tool": "PHP",
+      "count": 7
+    },
+    {
+      "CountryClean": "Azerbaijan",
+      "tool": "TypeScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Azerbaijan",
+      "tool": "Java",
+      "count": 4
+    },
+    {
+      "CountryClean": "Bahrain",
+      "tool": "HTML/CSS",
+      "count": 5
+    },
+    {
+      "CountryClean": "Bahrain",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Bahrain",
+      "tool": "Bash/Shell (all shells)",
+      "count": 4
+    },
+    {
+      "CountryClean": "Bahrain",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Bahrain",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "Bahrain",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Bahrain",
+      "tool": "C",
+      "count": 2
+    },
+    {
+      "CountryClean": "Bahrain",
+      "tool": "C++",
+      "count": 2
+    },
+    {
+      "CountryClean": "Bangladesh",
+      "tool": "JavaScript",
+      "count": 128
+    },
+    {
+      "CountryClean": "Bangladesh",
+      "tool": "HTML/CSS",
+      "count": 110
+    },
+    {
+      "CountryClean": "Bangladesh",
+      "tool": "SQL",
+      "count": 97
+    },
+    {
+      "CountryClean": "Bangladesh",
+      "tool": "Python",
+      "count": 87
+    },
+    {
+      "CountryClean": "Bangladesh",
+      "tool": "TypeScript",
+      "count": 76
+    },
+    {
+      "CountryClean": "Bangladesh",
+      "tool": "PHP",
+      "count": 61
+    },
+    {
+      "CountryClean": "Bangladesh",
+      "tool": "C++",
+      "count": 51
+    },
+    {
+      "CountryClean": "Bangladesh",
+      "tool": "Java",
+      "count": 48
+    },
+    {
+      "CountryClean": "Barbados",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Barbados",
+      "tool": "PHP",
+      "count": 3
+    },
+    {
+      "CountryClean": "Barbados",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "Barbados",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Barbados",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Barbados",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Barbados",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Barbados",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Belarus",
+      "tool": "JavaScript",
+      "count": 13
+    },
+    {
+      "CountryClean": "Belarus",
+      "tool": "Bash/Shell (all shells)",
+      "count": 11
+    },
+    {
+      "CountryClean": "Belarus",
+      "tool": "TypeScript",
+      "count": 10
+    },
+    {
+      "CountryClean": "Belarus",
+      "tool": "SQL",
+      "count": 9
+    },
+    {
+      "CountryClean": "Belarus",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Belarus",
+      "tool": "HTML/CSS",
+      "count": 6
+    },
+    {
+      "CountryClean": "Belarus",
+      "tool": "Java",
+      "count": 6
+    },
+    {
+      "CountryClean": "Belarus",
+      "tool": "C++",
+      "count": 6
+    },
+    {
+      "CountryClean": "Belgium",
+      "tool": "HTML/CSS",
+      "count": 197
+    },
+    {
+      "CountryClean": "Belgium",
+      "tool": "SQL",
+      "count": 195
+    },
+    {
+      "CountryClean": "Belgium",
+      "tool": "JavaScript",
+      "count": 186
+    },
+    {
+      "CountryClean": "Belgium",
+      "tool": "Python",
+      "count": 165
+    },
+    {
+      "CountryClean": "Belgium",
+      "tool": "Bash/Shell (all shells)",
+      "count": 155
+    },
+    {
+      "CountryClean": "Belgium",
+      "tool": "TypeScript",
+      "count": 125
+    },
+    {
+      "CountryClean": "Belgium",
+      "tool": "C#",
+      "count": 93
+    },
+    {
+      "CountryClean": "Belgium",
+      "tool": "Java",
+      "count": 85
+    },
+    {
+      "CountryClean": "Belize",
+      "tool": "C++",
+      "count": 2
+    },
+    {
+      "CountryClean": "Belize",
+      "tool": "Assembly",
+      "count": 1
+    },
+    {
+      "CountryClean": "Belize",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Belize",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "Belize",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Belize",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Belize",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Belize",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Benin",
+      "tool": "SQL",
+      "count": 5
+    },
+    {
+      "CountryClean": "Benin",
+      "tool": "HTML/CSS",
+      "count": 4
+    },
+    {
+      "CountryClean": "Benin",
+      "tool": "Bash/Shell (all shells)",
+      "count": 4
+    },
+    {
+      "CountryClean": "Benin",
+      "tool": "Python",
+      "count": 3
+    },
+    {
+      "CountryClean": "Benin",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Benin",
+      "tool": "TypeScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Benin",
+      "tool": "PHP",
+      "count": 2
+    },
+    {
+      "CountryClean": "Benin",
+      "tool": "Lua",
+      "count": 1
+    },
+    {
+      "CountryClean": "Bhutan",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Bhutan",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Bhutan",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Bhutan",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Bhutan",
+      "tool": "Elixir",
+      "count": 1
+    },
+    {
+      "CountryClean": "Bhutan",
+      "tool": "Ruby",
+      "count": 1
+    },
+    {
+      "CountryClean": "Bhutan",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Bolivia",
+      "tool": "SQL",
+      "count": 12
+    },
+    {
+      "CountryClean": "Bolivia",
+      "tool": "HTML/CSS",
+      "count": 11
+    },
+    {
+      "CountryClean": "Bolivia",
+      "tool": "JavaScript",
+      "count": 11
+    },
+    {
+      "CountryClean": "Bolivia",
+      "tool": "Java",
+      "count": 9
+    },
+    {
+      "CountryClean": "Bolivia",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Bolivia",
+      "tool": "TypeScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Bolivia",
+      "tool": "C#",
+      "count": 5
+    },
+    {
+      "CountryClean": "Bolivia",
+      "tool": "PHP",
+      "count": 5
+    },
+    {
+      "CountryClean": "Bosnia and Herzegovina",
+      "tool": "JavaScript",
+      "count": 17
+    },
+    {
+      "CountryClean": "Bosnia and Herzegovina",
+      "tool": "HTML/CSS",
+      "count": 14
+    },
+    {
+      "CountryClean": "Bosnia and Herzegovina",
+      "tool": "SQL",
+      "count": 14
+    },
+    {
+      "CountryClean": "Bosnia and Herzegovina",
+      "tool": "Bash/Shell (all shells)",
+      "count": 11
+    },
+    {
+      "CountryClean": "Bosnia and Herzegovina",
+      "tool": "TypeScript",
+      "count": 10
+    },
+    {
+      "CountryClean": "Bosnia and Herzegovina",
+      "tool": "C#",
+      "count": 9
+    },
+    {
+      "CountryClean": "Bosnia and Herzegovina",
+      "tool": "Python",
+      "count": 9
+    },
+    {
+      "CountryClean": "Bosnia and Herzegovina",
+      "tool": "Go",
+      "count": 7
+    },
+    {
+      "CountryClean": "Botswana",
+      "tool": "Dart",
+      "count": 2
+    },
+    {
+      "CountryClean": "Botswana",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Botswana",
+      "tool": "Java",
+      "count": 2
+    },
+    {
+      "CountryClean": "Botswana",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Botswana",
+      "tool": "PHP",
+      "count": 2
+    },
+    {
+      "CountryClean": "Botswana",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Botswana",
+      "tool": "Assembly",
+      "count": 1
+    },
+    {
+      "CountryClean": "Botswana",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Brazil",
+      "tool": "JavaScript",
+      "count": 498
+    },
+    {
+      "CountryClean": "Brazil",
+      "tool": "HTML/CSS",
+      "count": 470
+    },
+    {
+      "CountryClean": "Brazil",
+      "tool": "SQL",
+      "count": 447
+    },
+    {
+      "CountryClean": "Brazil",
+      "tool": "Python",
+      "count": 401
+    },
+    {
+      "CountryClean": "Brazil",
+      "tool": "TypeScript",
+      "count": 330
+    },
+    {
+      "CountryClean": "Brazil",
+      "tool": "Bash/Shell (all shells)",
+      "count": 323
+    },
+    {
+      "CountryClean": "Brazil",
+      "tool": "Java",
+      "count": 215
+    },
+    {
+      "CountryClean": "Brazil",
+      "tool": "C#",
+      "count": 183
+    },
+    {
+      "CountryClean": "Brunei Darussalam",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Brunei Darussalam",
+      "tool": "C++",
+      "count": 2
+    },
+    {
+      "CountryClean": "Brunei Darussalam",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Brunei Darussalam",
+      "tool": "Java",
+      "count": 2
+    },
+    {
+      "CountryClean": "Brunei Darussalam",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Brunei Darussalam",
+      "tool": "Kotlin",
+      "count": 2
+    },
+    {
+      "CountryClean": "Brunei Darussalam",
+      "tool": "PowerShell",
+      "count": 2
+    },
+    {
+      "CountryClean": "Brunei Darussalam",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Bulgaria",
+      "tool": "JavaScript",
+      "count": 153
+    },
+    {
+      "CountryClean": "Bulgaria",
+      "tool": "SQL",
+      "count": 137
+    },
+    {
+      "CountryClean": "Bulgaria",
+      "tool": "HTML/CSS",
+      "count": 125
+    },
+    {
+      "CountryClean": "Bulgaria",
+      "tool": "Python",
+      "count": 107
+    },
+    {
+      "CountryClean": "Bulgaria",
+      "tool": "Bash/Shell (all shells)",
+      "count": 103
+    },
+    {
+      "CountryClean": "Bulgaria",
+      "tool": "TypeScript",
+      "count": 98
+    },
+    {
+      "CountryClean": "Bulgaria",
+      "tool": "C#",
+      "count": 65
+    },
+    {
+      "CountryClean": "Bulgaria",
+      "tool": "Java",
+      "count": 62
+    },
+    {
+      "CountryClean": "Burundi",
+      "tool": "C",
+      "count": 2
+    },
+    {
+      "CountryClean": "Burundi",
+      "tool": "C++",
+      "count": 2
+    },
+    {
+      "CountryClean": "Burundi",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Burundi",
+      "tool": "MATLAB",
+      "count": 1
+    },
+    {
+      "CountryClean": "Burundi",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Burundi",
+      "tool": "R",
+      "count": 1
+    },
+    {
+      "CountryClean": "Burundi",
+      "tool": "VBA",
+      "count": 1
+    },
+    {
+      "CountryClean": "Burundi",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Cambodia",
+      "tool": "JavaScript",
+      "count": 8
+    },
+    {
+      "CountryClean": "Cambodia",
+      "tool": "HTML/CSS",
+      "count": 7
+    },
+    {
+      "CountryClean": "Cambodia",
+      "tool": "SQL",
+      "count": 7
+    },
+    {
+      "CountryClean": "Cambodia",
+      "tool": "TypeScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Cambodia",
+      "tool": "PHP",
+      "count": 5
+    },
+    {
+      "CountryClean": "Cambodia",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Cambodia",
+      "tool": "C#",
+      "count": 4
+    },
+    {
+      "CountryClean": "Cambodia",
+      "tool": "PowerShell",
+      "count": 4
+    },
+    {
+      "CountryClean": "Cameroon",
+      "tool": "HTML/CSS",
+      "count": 7
+    },
+    {
+      "CountryClean": "Cameroon",
+      "tool": "JavaScript",
+      "count": 7
+    },
+    {
+      "CountryClean": "Cameroon",
+      "tool": "Python",
+      "count": 6
+    },
+    {
+      "CountryClean": "Cameroon",
+      "tool": "Bash/Shell (all shells)",
+      "count": 5
+    },
+    {
+      "CountryClean": "Cameroon",
+      "tool": "SQL",
+      "count": 5
+    },
+    {
+      "CountryClean": "Cameroon",
+      "tool": "TypeScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Cameroon",
+      "tool": "PowerShell",
+      "count": 3
+    },
+    {
+      "CountryClean": "Cameroon",
+      "tool": "PHP",
+      "count": 3
+    },
+    {
+      "CountryClean": "Canada",
+      "tool": "JavaScript",
+      "count": 804
+    },
+    {
+      "CountryClean": "Canada",
+      "tool": "HTML/CSS",
+      "count": 770
+    },
+    {
+      "CountryClean": "Canada",
+      "tool": "SQL",
+      "count": 700
+    },
+    {
+      "CountryClean": "Canada",
+      "tool": "Python",
+      "count": 686
+    },
+    {
+      "CountryClean": "Canada",
+      "tool": "Bash/Shell (all shells)",
+      "count": 625
+    },
+    {
+      "CountryClean": "Canada",
+      "tool": "TypeScript",
+      "count": 531
+    },
+    {
+      "CountryClean": "Canada",
+      "tool": "C#",
+      "count": 373
+    },
+    {
+      "CountryClean": "Canada",
+      "tool": "PowerShell",
+      "count": 331
+    },
+    {
+      "CountryClean": "Cape Verde",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Cape Verde",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Cape Verde",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Cape Verde",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Cape Verde",
+      "tool": "PHP",
+      "count": 1
+    },
+    {
+      "CountryClean": "Cape Verde",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Cape Verde",
+      "tool": "Rust",
+      "count": 1
+    },
+    {
+      "CountryClean": "Cape Verde",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Chile",
+      "tool": "JavaScript",
+      "count": 85
+    },
+    {
+      "CountryClean": "Chile",
+      "tool": "SQL",
+      "count": 83
+    },
+    {
+      "CountryClean": "Chile",
+      "tool": "Python",
+      "count": 82
+    },
+    {
+      "CountryClean": "Chile",
+      "tool": "HTML/CSS",
+      "count": 71
+    },
+    {
+      "CountryClean": "Chile",
+      "tool": "Bash/Shell (all shells)",
+      "count": 48
+    },
+    {
+      "CountryClean": "Chile",
+      "tool": "TypeScript",
+      "count": 46
+    },
+    {
+      "CountryClean": "Chile",
+      "tool": "Java",
+      "count": 30
+    },
+    {
+      "CountryClean": "Chile",
+      "tool": "C#",
+      "count": 25
+    },
+    {
+      "CountryClean": "China",
+      "tool": "Python",
+      "count": 152
+    },
+    {
+      "CountryClean": "China",
+      "tool": "JavaScript",
+      "count": 115
+    },
+    {
+      "CountryClean": "China",
+      "tool": "HTML/CSS",
+      "count": 95
+    },
+    {
+      "CountryClean": "China",
+      "tool": "C++",
+      "count": 92
+    },
+    {
+      "CountryClean": "China",
+      "tool": "Bash/Shell (all shells)",
+      "count": 89
+    },
+    {
+      "CountryClean": "China",
+      "tool": "Java",
+      "count": 86
+    },
+    {
+      "CountryClean": "China",
+      "tool": "SQL",
+      "count": 85
+    },
+    {
+      "CountryClean": "China",
+      "tool": "TypeScript",
+      "count": 80
+    },
+    {
+      "CountryClean": "Colombia",
+      "tool": "JavaScript",
+      "count": 121
+    },
+    {
+      "CountryClean": "Colombia",
+      "tool": "Python",
+      "count": 113
+    },
+    {
+      "CountryClean": "Colombia",
+      "tool": "SQL",
+      "count": 103
+    },
+    {
+      "CountryClean": "Colombia",
+      "tool": "HTML/CSS",
+      "count": 102
+    },
+    {
+      "CountryClean": "Colombia",
+      "tool": "TypeScript",
+      "count": 85
+    },
+    {
+      "CountryClean": "Colombia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 59
+    },
+    {
+      "CountryClean": "Colombia",
+      "tool": "Java",
+      "count": 50
+    },
+    {
+      "CountryClean": "Colombia",
+      "tool": "C#",
+      "count": 36
+    },
+    {
+      "CountryClean": "Congo, Republic of the...",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Congo, Republic of the...",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Congo, Republic of the...",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Congo, Republic of the...",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Congo, Republic of the...",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Congo, Republic of the...",
+      "tool": "R",
+      "count": 1
+    },
+    {
+      "CountryClean": "Congo, Republic of the...",
+      "tool": "Dart",
+      "count": 1
+    },
+    {
+      "CountryClean": "Congo, Republic of the...",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Costa Rica",
+      "tool": "HTML/CSS",
+      "count": 18
+    },
+    {
+      "CountryClean": "Costa Rica",
+      "tool": "JavaScript",
+      "count": 17
+    },
+    {
+      "CountryClean": "Costa Rica",
+      "tool": "Python",
+      "count": 16
+    },
+    {
+      "CountryClean": "Costa Rica",
+      "tool": "SQL",
+      "count": 16
+    },
+    {
+      "CountryClean": "Costa Rica",
+      "tool": "Bash/Shell (all shells)",
+      "count": 11
+    },
+    {
+      "CountryClean": "Costa Rica",
+      "tool": "TypeScript",
+      "count": 9
+    },
+    {
+      "CountryClean": "Costa Rica",
+      "tool": "C#",
+      "count": 8
+    },
+    {
+      "CountryClean": "Costa Rica",
+      "tool": "Java",
+      "count": 7
+    },
+    {
+      "CountryClean": "Croatia",
+      "tool": "HTML/CSS",
+      "count": 66
+    },
+    {
+      "CountryClean": "Croatia",
+      "tool": "JavaScript",
+      "count": 66
+    },
+    {
+      "CountryClean": "Croatia",
+      "tool": "SQL",
+      "count": 64
+    },
+    {
+      "CountryClean": "Croatia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 46
+    },
+    {
+      "CountryClean": "Croatia",
+      "tool": "Python",
+      "count": 44
+    },
+    {
+      "CountryClean": "Croatia",
+      "tool": "TypeScript",
+      "count": 39
+    },
+    {
+      "CountryClean": "Croatia",
+      "tool": "C#",
+      "count": 37
+    },
+    {
+      "CountryClean": "Croatia",
+      "tool": "Java",
+      "count": 25
+    },
+    {
+      "CountryClean": "Cuba",
+      "tool": "SQL",
+      "count": 7
+    },
+    {
+      "CountryClean": "Cuba",
+      "tool": "HTML/CSS",
+      "count": 6
+    },
+    {
+      "CountryClean": "Cuba",
+      "tool": "Python",
+      "count": 6
+    },
+    {
+      "CountryClean": "Cuba",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Cuba",
+      "tool": "TypeScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Cuba",
+      "tool": "C#",
+      "count": 4
+    },
+    {
+      "CountryClean": "Cuba",
+      "tool": "Java",
+      "count": 2
+    },
+    {
+      "CountryClean": "Cuba",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Cyprus",
+      "tool": "JavaScript",
+      "count": 19
+    },
+    {
+      "CountryClean": "Cyprus",
+      "tool": "HTML/CSS",
+      "count": 17
+    },
+    {
+      "CountryClean": "Cyprus",
+      "tool": "Python",
+      "count": 15
+    },
+    {
+      "CountryClean": "Cyprus",
+      "tool": "SQL",
+      "count": 14
+    },
+    {
+      "CountryClean": "Cyprus",
+      "tool": "Bash/Shell (all shells)",
+      "count": 12
+    },
+    {
+      "CountryClean": "Cyprus",
+      "tool": "Java",
+      "count": 11
+    },
+    {
+      "CountryClean": "Cyprus",
+      "tool": "TypeScript",
+      "count": 10
+    },
+    {
+      "CountryClean": "Cyprus",
+      "tool": "PHP",
+      "count": 10
+    },
+    {
+      "CountryClean": "Czech Republic",
+      "tool": "JavaScript",
+      "count": 296
+    },
+    {
+      "CountryClean": "Czech Republic",
+      "tool": "SQL",
+      "count": 289
+    },
+    {
+      "CountryClean": "Czech Republic",
+      "tool": "HTML/CSS",
+      "count": 274
+    },
+    {
+      "CountryClean": "Czech Republic",
+      "tool": "Python",
+      "count": 257
+    },
+    {
+      "CountryClean": "Czech Republic",
+      "tool": "Bash/Shell (all shells)",
+      "count": 239
+    },
+    {
+      "CountryClean": "Czech Republic",
+      "tool": "TypeScript",
+      "count": 206
+    },
+    {
+      "CountryClean": "Czech Republic",
+      "tool": "Java",
+      "count": 139
+    },
+    {
+      "CountryClean": "Czech Republic",
+      "tool": "C++",
+      "count": 135
+    },
+    {
+      "CountryClean": "C\u00f4te d'Ivoire",
+      "tool": "HTML/CSS",
+      "count": 5
+    },
+    {
+      "CountryClean": "C\u00f4te d'Ivoire",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "C\u00f4te d'Ivoire",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "C\u00f4te d'Ivoire",
+      "tool": "TypeScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "C\u00f4te d'Ivoire",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "C\u00f4te d'Ivoire",
+      "tool": "Go",
+      "count": 3
+    },
+    {
+      "CountryClean": "C\u00f4te d'Ivoire",
+      "tool": "Java",
+      "count": 3
+    },
+    {
+      "CountryClean": "C\u00f4te d'Ivoire",
+      "tool": "Dart",
+      "count": 3
+    },
+    {
+      "CountryClean": "Democratic People's Republic of Korea",
+      "tool": "C++",
+      "count": 3
+    },
+    {
+      "CountryClean": "Democratic People's Republic of Korea",
+      "tool": "Java",
+      "count": 3
+    },
+    {
+      "CountryClean": "Democratic People's Republic of Korea",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Democratic People's Republic of Korea",
+      "tool": "Python",
+      "count": 3
+    },
+    {
+      "CountryClean": "Democratic People's Republic of Korea",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "Democratic People's Republic of Korea",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Democratic People's Republic of Korea",
+      "tool": "Assembly",
+      "count": 2
+    },
+    {
+      "CountryClean": "Democratic People's Republic of Korea",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Democratic Republic of the Congo",
+      "tool": "HTML/CSS",
+      "count": 4
+    },
+    {
+      "CountryClean": "Democratic Republic of the Congo",
+      "tool": "JavaScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Democratic Republic of the Congo",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "Democratic Republic of the Congo",
+      "tool": "PHP",
+      "count": 3
+    },
+    {
+      "CountryClean": "Democratic Republic of the Congo",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Democratic Republic of the Congo",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Democratic Republic of the Congo",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Democratic Republic of the Congo",
+      "tool": "Dart",
+      "count": 1
+    },
+    {
+      "CountryClean": "Denmark",
+      "tool": "SQL",
+      "count": 173
+    },
+    {
+      "CountryClean": "Denmark",
+      "tool": "JavaScript",
+      "count": 168
+    },
+    {
+      "CountryClean": "Denmark",
+      "tool": "HTML/CSS",
+      "count": 165
+    },
+    {
+      "CountryClean": "Denmark",
+      "tool": "Python",
+      "count": 151
+    },
+    {
+      "CountryClean": "Denmark",
+      "tool": "Bash/Shell (all shells)",
+      "count": 145
+    },
+    {
+      "CountryClean": "Denmark",
+      "tool": "C#",
+      "count": 130
+    },
+    {
+      "CountryClean": "Denmark",
+      "tool": "TypeScript",
+      "count": 118
+    },
+    {
+      "CountryClean": "Denmark",
+      "tool": "PowerShell",
+      "count": 92
+    },
+    {
+      "CountryClean": "Djibouti",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Djibouti",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Djibouti",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Dominican Republic",
+      "tool": "JavaScript",
+      "count": 17
+    },
+    {
+      "CountryClean": "Dominican Republic",
+      "tool": "HTML/CSS",
+      "count": 14
+    },
+    {
+      "CountryClean": "Dominican Republic",
+      "tool": "SQL",
+      "count": 14
+    },
+    {
+      "CountryClean": "Dominican Republic",
+      "tool": "Python",
+      "count": 11
+    },
+    {
+      "CountryClean": "Dominican Republic",
+      "tool": "TypeScript",
+      "count": 10
+    },
+    {
+      "CountryClean": "Dominican Republic",
+      "tool": "Bash/Shell (all shells)",
+      "count": 8
+    },
+    {
+      "CountryClean": "Dominican Republic",
+      "tool": "C#",
+      "count": 8
+    },
+    {
+      "CountryClean": "Dominican Republic",
+      "tool": "Dart",
+      "count": 5
+    },
+    {
+      "CountryClean": "Ecuador",
+      "tool": "HTML/CSS",
+      "count": 22
+    },
+    {
+      "CountryClean": "Ecuador",
+      "tool": "JavaScript",
+      "count": 22
+    },
+    {
+      "CountryClean": "Ecuador",
+      "tool": "SQL",
+      "count": 22
+    },
+    {
+      "CountryClean": "Ecuador",
+      "tool": "TypeScript",
+      "count": 17
+    },
+    {
+      "CountryClean": "Ecuador",
+      "tool": "Python",
+      "count": 15
+    },
+    {
+      "CountryClean": "Ecuador",
+      "tool": "Bash/Shell (all shells)",
+      "count": 11
+    },
+    {
+      "CountryClean": "Ecuador",
+      "tool": "Java",
+      "count": 9
+    },
+    {
+      "CountryClean": "Ecuador",
+      "tool": "C#",
+      "count": 7
+    },
+    {
+      "CountryClean": "Egypt",
+      "tool": "JavaScript",
+      "count": 67
+    },
+    {
+      "CountryClean": "Egypt",
+      "tool": "HTML/CSS",
+      "count": 66
+    },
+    {
+      "CountryClean": "Egypt",
+      "tool": "SQL",
+      "count": 48
+    },
+    {
+      "CountryClean": "Egypt",
+      "tool": "TypeScript",
+      "count": 46
+    },
+    {
+      "CountryClean": "Egypt",
+      "tool": "Python",
+      "count": 45
+    },
+    {
+      "CountryClean": "Egypt",
+      "tool": "Bash/Shell (all shells)",
+      "count": 35
+    },
+    {
+      "CountryClean": "Egypt",
+      "tool": "Java",
+      "count": 29
+    },
+    {
+      "CountryClean": "Egypt",
+      "tool": "C++",
+      "count": 23
+    },
+    {
+      "CountryClean": "El Salvador",
+      "tool": "JavaScript",
+      "count": 9
+    },
+    {
+      "CountryClean": "El Salvador",
+      "tool": "HTML/CSS",
+      "count": 6
+    },
+    {
+      "CountryClean": "El Salvador",
+      "tool": "PHP",
+      "count": 6
+    },
+    {
+      "CountryClean": "El Salvador",
+      "tool": "SQL",
+      "count": 6
+    },
+    {
+      "CountryClean": "El Salvador",
+      "tool": "Python",
+      "count": 3
+    },
+    {
+      "CountryClean": "El Salvador",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "El Salvador",
+      "tool": "Java",
+      "count": 3
+    },
+    {
+      "CountryClean": "El Salvador",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Estonia",
+      "tool": "JavaScript",
+      "count": 46
+    },
+    {
+      "CountryClean": "Estonia",
+      "tool": "HTML/CSS",
+      "count": 40
+    },
+    {
+      "CountryClean": "Estonia",
+      "tool": "SQL",
+      "count": 39
+    },
+    {
+      "CountryClean": "Estonia",
+      "tool": "TypeScript",
+      "count": 38
+    },
+    {
+      "CountryClean": "Estonia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 30
+    },
+    {
+      "CountryClean": "Estonia",
+      "tool": "Python",
+      "count": 30
+    },
+    {
+      "CountryClean": "Estonia",
+      "tool": "Java",
+      "count": 27
+    },
+    {
+      "CountryClean": "Estonia",
+      "tool": "C#",
+      "count": 17
+    },
+    {
+      "CountryClean": "Ethiopia",
+      "tool": "JavaScript",
+      "count": 19
+    },
+    {
+      "CountryClean": "Ethiopia",
+      "tool": "HTML/CSS",
+      "count": 17
+    },
+    {
+      "CountryClean": "Ethiopia",
+      "tool": "SQL",
+      "count": 13
+    },
+    {
+      "CountryClean": "Ethiopia",
+      "tool": "C++",
+      "count": 13
+    },
+    {
+      "CountryClean": "Ethiopia",
+      "tool": "Java",
+      "count": 12
+    },
+    {
+      "CountryClean": "Ethiopia",
+      "tool": "Python",
+      "count": 11
+    },
+    {
+      "CountryClean": "Ethiopia",
+      "tool": "TypeScript",
+      "count": 11
+    },
+    {
+      "CountryClean": "Ethiopia",
+      "tool": "C#",
+      "count": 10
+    },
+    {
+      "CountryClean": "Fiji",
+      "tool": "Python",
+      "count": 3
+    },
+    {
+      "CountryClean": "Fiji",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "Fiji",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Fiji",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Fiji",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "Fiji",
+      "tool": "Java",
+      "count": 1
+    },
+    {
+      "CountryClean": "Fiji",
+      "tool": "MicroPython",
+      "count": 1
+    },
+    {
+      "CountryClean": "Fiji",
+      "tool": "PowerShell",
+      "count": 1
+    },
+    {
+      "CountryClean": "Finland",
+      "tool": "Python",
+      "count": 155
+    },
+    {
+      "CountryClean": "Finland",
+      "tool": "HTML/CSS",
+      "count": 143
+    },
+    {
+      "CountryClean": "Finland",
+      "tool": "JavaScript",
+      "count": 143
+    },
+    {
+      "CountryClean": "Finland",
+      "tool": "SQL",
+      "count": 138
+    },
+    {
+      "CountryClean": "Finland",
+      "tool": "Bash/Shell (all shells)",
+      "count": 138
+    },
+    {
+      "CountryClean": "Finland",
+      "tool": "TypeScript",
+      "count": 116
+    },
+    {
+      "CountryClean": "Finland",
+      "tool": "C++",
+      "count": 68
+    },
+    {
+      "CountryClean": "Finland",
+      "tool": "C",
+      "count": 61
+    },
+    {
+      "CountryClean": "France",
+      "tool": "JavaScript",
+      "count": 828
+    },
+    {
+      "CountryClean": "France",
+      "tool": "Python",
+      "count": 820
+    },
+    {
+      "CountryClean": "France",
+      "tool": "HTML/CSS",
+      "count": 814
+    },
+    {
+      "CountryClean": "France",
+      "tool": "SQL",
+      "count": 745
+    },
+    {
+      "CountryClean": "France",
+      "tool": "Bash/Shell (all shells)",
+      "count": 735
+    },
+    {
+      "CountryClean": "France",
+      "tool": "TypeScript",
+      "count": 583
+    },
+    {
+      "CountryClean": "France",
+      "tool": "Java",
+      "count": 411
+    },
+    {
+      "CountryClean": "France",
+      "tool": "C",
+      "count": 352
+    },
+    {
+      "CountryClean": "Gambia",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Gambia",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Georgia",
+      "tool": "JavaScript",
+      "count": 24
+    },
+    {
+      "CountryClean": "Georgia",
+      "tool": "SQL",
+      "count": 24
+    },
+    {
+      "CountryClean": "Georgia",
+      "tool": "HTML/CSS",
+      "count": 23
+    },
+    {
+      "CountryClean": "Georgia",
+      "tool": "Python",
+      "count": 22
+    },
+    {
+      "CountryClean": "Georgia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 17
+    },
+    {
+      "CountryClean": "Georgia",
+      "tool": "TypeScript",
+      "count": 15
+    },
+    {
+      "CountryClean": "Georgia",
+      "tool": "C#",
+      "count": 12
+    },
+    {
+      "CountryClean": "Georgia",
+      "tool": "C++",
+      "count": 10
+    },
+    {
+      "CountryClean": "Germany",
+      "tool": "JavaScript",
+      "count": 1736
+    },
+    {
+      "CountryClean": "Germany",
+      "tool": "HTML/CSS",
+      "count": 1727
+    },
+    {
+      "CountryClean": "Germany",
+      "tool": "Python",
+      "count": 1684
+    },
+    {
+      "CountryClean": "Germany",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1582
+    },
+    {
+      "CountryClean": "Germany",
+      "tool": "SQL",
+      "count": 1579
+    },
+    {
+      "CountryClean": "Germany",
+      "tool": "TypeScript",
+      "count": 1236
+    },
+    {
+      "CountryClean": "Germany",
+      "tool": "Java",
+      "count": 966
+    },
+    {
+      "CountryClean": "Germany",
+      "tool": "C++",
+      "count": 754
+    },
+    {
+      "CountryClean": "Ghana",
+      "tool": "JavaScript",
+      "count": 27
+    },
+    {
+      "CountryClean": "Ghana",
+      "tool": "HTML/CSS",
+      "count": 25
+    },
+    {
+      "CountryClean": "Ghana",
+      "tool": "Python",
+      "count": 25
+    },
+    {
+      "CountryClean": "Ghana",
+      "tool": "SQL",
+      "count": 24
+    },
+    {
+      "CountryClean": "Ghana",
+      "tool": "TypeScript",
+      "count": 20
+    },
+    {
+      "CountryClean": "Ghana",
+      "tool": "Bash/Shell (all shells)",
+      "count": 14
+    },
+    {
+      "CountryClean": "Ghana",
+      "tool": "Java",
+      "count": 13
+    },
+    {
+      "CountryClean": "Ghana",
+      "tool": "PHP",
+      "count": 12
+    },
+    {
+      "CountryClean": "Greece",
+      "tool": "HTML/CSS",
+      "count": 149
+    },
+    {
+      "CountryClean": "Greece",
+      "tool": "JavaScript",
+      "count": 148
+    },
+    {
+      "CountryClean": "Greece",
+      "tool": "SQL",
+      "count": 134
+    },
+    {
+      "CountryClean": "Greece",
+      "tool": "Python",
+      "count": 115
+    },
+    {
+      "CountryClean": "Greece",
+      "tool": "Bash/Shell (all shells)",
+      "count": 91
+    },
+    {
+      "CountryClean": "Greece",
+      "tool": "TypeScript",
+      "count": 76
+    },
+    {
+      "CountryClean": "Greece",
+      "tool": "Java",
+      "count": 62
+    },
+    {
+      "CountryClean": "Greece",
+      "tool": "C#",
+      "count": 57
+    },
+    {
+      "CountryClean": "Guatemala",
+      "tool": "SQL",
+      "count": 27
+    },
+    {
+      "CountryClean": "Guatemala",
+      "tool": "JavaScript",
+      "count": 21
+    },
+    {
+      "CountryClean": "Guatemala",
+      "tool": "HTML/CSS",
+      "count": 20
+    },
+    {
+      "CountryClean": "Guatemala",
+      "tool": "Python",
+      "count": 17
+    },
+    {
+      "CountryClean": "Guatemala",
+      "tool": "C#",
+      "count": 16
+    },
+    {
+      "CountryClean": "Guatemala",
+      "tool": "Bash/Shell (all shells)",
+      "count": 16
+    },
+    {
+      "CountryClean": "Guatemala",
+      "tool": "TypeScript",
+      "count": 13
+    },
+    {
+      "CountryClean": "Guatemala",
+      "tool": "Java",
+      "count": 12
+    },
+    {
+      "CountryClean": "Guinea",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guinea",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guinea",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guinea",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guinea-Bissau",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guinea-Bissau",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guinea-Bissau",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guinea-Bissau",
+      "tool": "Ruby",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guyana",
+      "tool": "Dart",
+      "count": 3
+    },
+    {
+      "CountryClean": "Guyana",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Guyana",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "Guyana",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Guyana",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Guyana",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guyana",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Guyana",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Haiti",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Haiti",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Haiti",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Haiti",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Haiti",
+      "tool": "Ruby",
+      "count": 1
+    },
+    {
+      "CountryClean": "Haiti",
+      "tool": "PHP",
+      "count": 1
+    },
+    {
+      "CountryClean": "Haiti",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Honduras",
+      "tool": "JavaScript",
+      "count": 8
+    },
+    {
+      "CountryClean": "Honduras",
+      "tool": "TypeScript",
+      "count": 8
+    },
+    {
+      "CountryClean": "Honduras",
+      "tool": "SQL",
+      "count": 7
+    },
+    {
+      "CountryClean": "Honduras",
+      "tool": "HTML/CSS",
+      "count": 7
+    },
+    {
+      "CountryClean": "Honduras",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Honduras",
+      "tool": "Java",
+      "count": 4
+    },
+    {
+      "CountryClean": "Honduras",
+      "tool": "Dart",
+      "count": 3
+    },
+    {
+      "CountryClean": "Honduras",
+      "tool": "Go",
+      "count": 3
+    },
+    {
+      "CountryClean": "Hong Kong (S.A.R.)",
+      "tool": "HTML/CSS",
+      "count": 53
+    },
+    {
+      "CountryClean": "Hong Kong (S.A.R.)",
+      "tool": "JavaScript",
+      "count": 48
+    },
+    {
+      "CountryClean": "Hong Kong (S.A.R.)",
+      "tool": "SQL",
+      "count": 38
+    },
+    {
+      "CountryClean": "Hong Kong (S.A.R.)",
+      "tool": "Python",
+      "count": 37
+    },
+    {
+      "CountryClean": "Hong Kong (S.A.R.)",
+      "tool": "TypeScript",
+      "count": 29
+    },
+    {
+      "CountryClean": "Hong Kong (S.A.R.)",
+      "tool": "Bash/Shell (all shells)",
+      "count": 28
+    },
+    {
+      "CountryClean": "Hong Kong (S.A.R.)",
+      "tool": "Java",
+      "count": 26
+    },
+    {
+      "CountryClean": "Hong Kong (S.A.R.)",
+      "tool": "PowerShell",
+      "count": 23
+    },
+    {
+      "CountryClean": "Hungary",
+      "tool": "HTML/CSS",
+      "count": 144
+    },
+    {
+      "CountryClean": "Hungary",
+      "tool": "JavaScript",
+      "count": 143
+    },
+    {
+      "CountryClean": "Hungary",
+      "tool": "SQL",
+      "count": 132
+    },
+    {
+      "CountryClean": "Hungary",
+      "tool": "Python",
+      "count": 119
+    },
+    {
+      "CountryClean": "Hungary",
+      "tool": "Bash/Shell (all shells)",
+      "count": 112
+    },
+    {
+      "CountryClean": "Hungary",
+      "tool": "TypeScript",
+      "count": 95
+    },
+    {
+      "CountryClean": "Hungary",
+      "tool": "C#",
+      "count": 64
+    },
+    {
+      "CountryClean": "Hungary",
+      "tool": "Java",
+      "count": 62
+    },
+    {
+      "CountryClean": "Iceland",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Iceland",
+      "tool": "SQL",
+      "count": 7
+    },
+    {
+      "CountryClean": "Iceland",
+      "tool": "HTML/CSS",
+      "count": 6
+    },
+    {
+      "CountryClean": "Iceland",
+      "tool": "JavaScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Iceland",
+      "tool": "Bash/Shell (all shells)",
+      "count": 6
+    },
+    {
+      "CountryClean": "Iceland",
+      "tool": "TypeScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Iceland",
+      "tool": "PowerShell",
+      "count": 4
+    },
+    {
+      "CountryClean": "Iceland",
+      "tool": "Go",
+      "count": 3
+    },
+    {
+      "CountryClean": "India",
+      "tool": "JavaScript",
+      "count": 1391
+    },
+    {
+      "CountryClean": "India",
+      "tool": "HTML/CSS",
+      "count": 1241
+    },
+    {
+      "CountryClean": "India",
+      "tool": "Python",
+      "count": 1160
+    },
+    {
+      "CountryClean": "India",
+      "tool": "SQL",
+      "count": 1111
+    },
+    {
+      "CountryClean": "India",
+      "tool": "TypeScript",
+      "count": 827
+    },
+    {
+      "CountryClean": "India",
+      "tool": "Java",
+      "count": 776
+    },
+    {
+      "CountryClean": "India",
+      "tool": "Bash/Shell (all shells)",
+      "count": 650
+    },
+    {
+      "CountryClean": "India",
+      "tool": "C++",
+      "count": 534
+    },
+    {
+      "CountryClean": "Indonesia",
+      "tool": "JavaScript",
+      "count": 113
+    },
+    {
+      "CountryClean": "Indonesia",
+      "tool": "HTML/CSS",
+      "count": 100
+    },
+    {
+      "CountryClean": "Indonesia",
+      "tool": "SQL",
+      "count": 99
+    },
+    {
+      "CountryClean": "Indonesia",
+      "tool": "Python",
+      "count": 74
+    },
+    {
+      "CountryClean": "Indonesia",
+      "tool": "PHP",
+      "count": 72
+    },
+    {
+      "CountryClean": "Indonesia",
+      "tool": "TypeScript",
+      "count": 69
+    },
+    {
+      "CountryClean": "Indonesia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 48
+    },
+    {
+      "CountryClean": "Indonesia",
+      "tool": "Java",
+      "count": 46
+    },
+    {
+      "CountryClean": "Iran, Islamic Republic of...",
+      "tool": "JavaScript",
+      "count": 77
+    },
+    {
+      "CountryClean": "Iran, Islamic Republic of...",
+      "tool": "HTML/CSS",
+      "count": 71
+    },
+    {
+      "CountryClean": "Iran, Islamic Republic of...",
+      "tool": "SQL",
+      "count": 69
+    },
+    {
+      "CountryClean": "Iran, Islamic Republic of...",
+      "tool": "Python",
+      "count": 55
+    },
+    {
+      "CountryClean": "Iran, Islamic Republic of...",
+      "tool": "TypeScript",
+      "count": 48
+    },
+    {
+      "CountryClean": "Iran, Islamic Republic of...",
+      "tool": "C#",
+      "count": 43
+    },
+    {
+      "CountryClean": "Iran, Islamic Republic of...",
+      "tool": "Bash/Shell (all shells)",
+      "count": 39
+    },
+    {
+      "CountryClean": "Iran, Islamic Republic of...",
+      "tool": "Java",
+      "count": 32
+    },
+    {
+      "CountryClean": "Iraq",
+      "tool": "HTML/CSS",
+      "count": 6
+    },
+    {
+      "CountryClean": "Iraq",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Iraq",
+      "tool": "SQL",
+      "count": 5
+    },
+    {
+      "CountryClean": "Iraq",
+      "tool": "PHP",
+      "count": 4
+    },
+    {
+      "CountryClean": "Iraq",
+      "tool": "Bash/Shell (all shells)",
+      "count": 4
+    },
+    {
+      "CountryClean": "Iraq",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Iraq",
+      "tool": "Dart",
+      "count": 3
+    },
+    {
+      "CountryClean": "Iraq",
+      "tool": "Kotlin",
+      "count": 3
+    },
+    {
+      "CountryClean": "Ireland",
+      "tool": "JavaScript",
+      "count": 122
+    },
+    {
+      "CountryClean": "Ireland",
+      "tool": "SQL",
+      "count": 113
+    },
+    {
+      "CountryClean": "Ireland",
+      "tool": "HTML/CSS",
+      "count": 113
+    },
+    {
+      "CountryClean": "Ireland",
+      "tool": "Python",
+      "count": 104
+    },
+    {
+      "CountryClean": "Ireland",
+      "tool": "Bash/Shell (all shells)",
+      "count": 98
+    },
+    {
+      "CountryClean": "Ireland",
+      "tool": "TypeScript",
+      "count": 82
+    },
+    {
+      "CountryClean": "Ireland",
+      "tool": "C#",
+      "count": 60
+    },
+    {
+      "CountryClean": "Ireland",
+      "tool": "Java",
+      "count": 55
+    },
+    {
+      "CountryClean": "Isle of Man",
+      "tool": "HTML/CSS",
+      "count": 9
+    },
+    {
+      "CountryClean": "Isle of Man",
+      "tool": "JavaScript",
+      "count": 8
+    },
+    {
+      "CountryClean": "Isle of Man",
+      "tool": "SQL",
+      "count": 8
+    },
+    {
+      "CountryClean": "Isle of Man",
+      "tool": "C#",
+      "count": 7
+    },
+    {
+      "CountryClean": "Isle of Man",
+      "tool": "TypeScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Isle of Man",
+      "tool": "Bash/Shell (all shells)",
+      "count": 5
+    },
+    {
+      "CountryClean": "Isle of Man",
+      "tool": "PowerShell",
+      "count": 5
+    },
+    {
+      "CountryClean": "Isle of Man",
+      "tool": "Python",
+      "count": 5
+    },
+    {
+      "CountryClean": "Israel",
+      "tool": "Python",
+      "count": 173
+    },
+    {
+      "CountryClean": "Israel",
+      "tool": "JavaScript",
+      "count": 152
+    },
+    {
+      "CountryClean": "Israel",
+      "tool": "Bash/Shell (all shells)",
+      "count": 137
+    },
+    {
+      "CountryClean": "Israel",
+      "tool": "SQL",
+      "count": 132
+    },
+    {
+      "CountryClean": "Israel",
+      "tool": "HTML/CSS",
+      "count": 128
+    },
+    {
+      "CountryClean": "Israel",
+      "tool": "TypeScript",
+      "count": 113
+    },
+    {
+      "CountryClean": "Israel",
+      "tool": "Java",
+      "count": 76
+    },
+    {
+      "CountryClean": "Israel",
+      "tool": "C#",
+      "count": 75
+    },
+    {
+      "CountryClean": "Italy",
+      "tool": "JavaScript",
+      "count": 462
+    },
+    {
+      "CountryClean": "Italy",
+      "tool": "SQL",
+      "count": 446
+    },
+    {
+      "CountryClean": "Italy",
+      "tool": "Python",
+      "count": 436
+    },
+    {
+      "CountryClean": "Italy",
+      "tool": "HTML/CSS",
+      "count": 434
+    },
+    {
+      "CountryClean": "Italy",
+      "tool": "Bash/Shell (all shells)",
+      "count": 363
+    },
+    {
+      "CountryClean": "Italy",
+      "tool": "TypeScript",
+      "count": 286
+    },
+    {
+      "CountryClean": "Italy",
+      "tool": "Java",
+      "count": 246
+    },
+    {
+      "CountryClean": "Italy",
+      "tool": "C#",
+      "count": 212
+    },
+    {
+      "CountryClean": "Jamaica",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Jamaica",
+      "tool": "Java",
+      "count": 2
+    },
+    {
+      "CountryClean": "Jamaica",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Jamaica",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Jamaica",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Jamaica",
+      "tool": "Go",
+      "count": 2
+    },
+    {
+      "CountryClean": "Jamaica",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "Jamaica",
+      "tool": "C++",
+      "count": 1
+    },
+    {
+      "CountryClean": "Japan",
+      "tool": "JavaScript",
+      "count": 102
+    },
+    {
+      "CountryClean": "Japan",
+      "tool": "Python",
+      "count": 101
+    },
+    {
+      "CountryClean": "Japan",
+      "tool": "HTML/CSS",
+      "count": 95
+    },
+    {
+      "CountryClean": "Japan",
+      "tool": "SQL",
+      "count": 85
+    },
+    {
+      "CountryClean": "Japan",
+      "tool": "Bash/Shell (all shells)",
+      "count": 80
+    },
+    {
+      "CountryClean": "Japan",
+      "tool": "TypeScript",
+      "count": 74
+    },
+    {
+      "CountryClean": "Japan",
+      "tool": "Java",
+      "count": 49
+    },
+    {
+      "CountryClean": "Japan",
+      "tool": "Rust",
+      "count": 42
+    },
+    {
+      "CountryClean": "Jordan",
+      "tool": "SQL",
+      "count": 20
+    },
+    {
+      "CountryClean": "Jordan",
+      "tool": "JavaScript",
+      "count": 19
+    },
+    {
+      "CountryClean": "Jordan",
+      "tool": "HTML/CSS",
+      "count": 17
+    },
+    {
+      "CountryClean": "Jordan",
+      "tool": "Java",
+      "count": 14
+    },
+    {
+      "CountryClean": "Jordan",
+      "tool": "TypeScript",
+      "count": 13
+    },
+    {
+      "CountryClean": "Jordan",
+      "tool": "Python",
+      "count": 11
+    },
+    {
+      "CountryClean": "Jordan",
+      "tool": "C#",
+      "count": 10
+    },
+    {
+      "CountryClean": "Jordan",
+      "tool": "Bash/Shell (all shells)",
+      "count": 9
+    },
+    {
+      "CountryClean": "Kazakhstan",
+      "tool": "SQL",
+      "count": 19
+    },
+    {
+      "CountryClean": "Kazakhstan",
+      "tool": "JavaScript",
+      "count": 17
+    },
+    {
+      "CountryClean": "Kazakhstan",
+      "tool": "Bash/Shell (all shells)",
+      "count": 17
+    },
+    {
+      "CountryClean": "Kazakhstan",
+      "tool": "Python",
+      "count": 17
+    },
+    {
+      "CountryClean": "Kazakhstan",
+      "tool": "HTML/CSS",
+      "count": 14
+    },
+    {
+      "CountryClean": "Kazakhstan",
+      "tool": "Go",
+      "count": 10
+    },
+    {
+      "CountryClean": "Kazakhstan",
+      "tool": "TypeScript",
+      "count": 10
+    },
+    {
+      "CountryClean": "Kazakhstan",
+      "tool": "C++",
+      "count": 9
+    },
+    {
+      "CountryClean": "Kenya",
+      "tool": "JavaScript",
+      "count": 99
+    },
+    {
+      "CountryClean": "Kenya",
+      "tool": "HTML/CSS",
+      "count": 93
+    },
+    {
+      "CountryClean": "Kenya",
+      "tool": "Python",
+      "count": 78
+    },
+    {
+      "CountryClean": "Kenya",
+      "tool": "SQL",
+      "count": 70
+    },
+    {
+      "CountryClean": "Kenya",
+      "tool": "TypeScript",
+      "count": 54
+    },
+    {
+      "CountryClean": "Kenya",
+      "tool": "Java",
+      "count": 42
+    },
+    {
+      "CountryClean": "Kenya",
+      "tool": "PHP",
+      "count": 38
+    },
+    {
+      "CountryClean": "Kenya",
+      "tool": "Bash/Shell (all shells)",
+      "count": 38
+    },
+    {
+      "CountryClean": "Kosovo",
+      "tool": "SQL",
+      "count": 5
+    },
+    {
+      "CountryClean": "Kosovo",
+      "tool": "JavaScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Kosovo",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Kosovo",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Kosovo",
+      "tool": "C#",
+      "count": 2
+    },
+    {
+      "CountryClean": "Kosovo",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Kosovo",
+      "tool": "Kotlin",
+      "count": 1
+    },
+    {
+      "CountryClean": "Kosovo",
+      "tool": "Ruby",
+      "count": 1
+    },
+    {
+      "CountryClean": "Kuwait",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Kuwait",
+      "tool": "Python",
+      "count": 3
+    },
+    {
+      "CountryClean": "Kuwait",
+      "tool": "Kotlin",
+      "count": 2
+    },
+    {
+      "CountryClean": "Kuwait",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Kuwait",
+      "tool": "TypeScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Kuwait",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Kuwait",
+      "tool": "Swift",
+      "count": 1
+    },
+    {
+      "CountryClean": "Kuwait",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "Kyrgyzstan",
+      "tool": "HTML/CSS",
+      "count": 6
+    },
+    {
+      "CountryClean": "Kyrgyzstan",
+      "tool": "SQL",
+      "count": 6
+    },
+    {
+      "CountryClean": "Kyrgyzstan",
+      "tool": "TypeScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Kyrgyzstan",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Kyrgyzstan",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Kyrgyzstan",
+      "tool": "Bash/Shell (all shells)",
+      "count": 3
+    },
+    {
+      "CountryClean": "Kyrgyzstan",
+      "tool": "PowerShell",
+      "count": 2
+    },
+    {
+      "CountryClean": "Kyrgyzstan",
+      "tool": "C++",
+      "count": 2
+    },
+    {
+      "CountryClean": "Lao People's Democratic Republic",
+      "tool": "Ada",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lao People's Democratic Republic",
+      "tool": "Java",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lao People's Democratic Republic",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lao People's Democratic Republic",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lao People's Democratic Republic",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lao People's Democratic Republic",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lao People's Democratic Republic",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lao People's Democratic Republic",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Latvia",
+      "tool": "JavaScript",
+      "count": 40
+    },
+    {
+      "CountryClean": "Latvia",
+      "tool": "HTML/CSS",
+      "count": 36
+    },
+    {
+      "CountryClean": "Latvia",
+      "tool": "Python",
+      "count": 32
+    },
+    {
+      "CountryClean": "Latvia",
+      "tool": "SQL",
+      "count": 32
+    },
+    {
+      "CountryClean": "Latvia",
+      "tool": "TypeScript",
+      "count": 24
+    },
+    {
+      "CountryClean": "Latvia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 21
+    },
+    {
+      "CountryClean": "Latvia",
+      "tool": "C#",
+      "count": 19
+    },
+    {
+      "CountryClean": "Latvia",
+      "tool": "C++",
+      "count": 15
+    },
+    {
+      "CountryClean": "Lebanon",
+      "tool": "HTML/CSS",
+      "count": 15
+    },
+    {
+      "CountryClean": "Lebanon",
+      "tool": "Bash/Shell (all shells)",
+      "count": 13
+    },
+    {
+      "CountryClean": "Lebanon",
+      "tool": "JavaScript",
+      "count": 13
+    },
+    {
+      "CountryClean": "Lebanon",
+      "tool": "Java",
+      "count": 12
+    },
+    {
+      "CountryClean": "Lebanon",
+      "tool": "Python",
+      "count": 12
+    },
+    {
+      "CountryClean": "Lebanon",
+      "tool": "SQL",
+      "count": 10
+    },
+    {
+      "CountryClean": "Lebanon",
+      "tool": "C++",
+      "count": 8
+    },
+    {
+      "CountryClean": "Lebanon",
+      "tool": "C",
+      "count": 7
+    },
+    {
+      "CountryClean": "Lesotho",
+      "tool": "C++",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lesotho",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lesotho",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lesotho",
+      "tool": "PowerShell",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lesotho",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lesotho",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Libyan Arab Jamahiriya",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Libyan Arab Jamahiriya",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Libyan Arab Jamahiriya",
+      "tool": "Java",
+      "count": 1
+    },
+    {
+      "CountryClean": "Libyan Arab Jamahiriya",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Libyan Arab Jamahiriya",
+      "tool": "PHP",
+      "count": 1
+    },
+    {
+      "CountryClean": "Libyan Arab Jamahiriya",
+      "tool": "Rust",
+      "count": 1
+    },
+    {
+      "CountryClean": "Libyan Arab Jamahiriya",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Lithuania",
+      "tool": "SQL",
+      "count": 55
+    },
+    {
+      "CountryClean": "Lithuania",
+      "tool": "JavaScript",
+      "count": 51
+    },
+    {
+      "CountryClean": "Lithuania",
+      "tool": "Python",
+      "count": 49
+    },
+    {
+      "CountryClean": "Lithuania",
+      "tool": "HTML/CSS",
+      "count": 47
+    },
+    {
+      "CountryClean": "Lithuania",
+      "tool": "TypeScript",
+      "count": 44
+    },
+    {
+      "CountryClean": "Lithuania",
+      "tool": "Bash/Shell (all shells)",
+      "count": 38
+    },
+    {
+      "CountryClean": "Lithuania",
+      "tool": "C#",
+      "count": 34
+    },
+    {
+      "CountryClean": "Lithuania",
+      "tool": "PowerShell",
+      "count": 28
+    },
+    {
+      "CountryClean": "Luxembourg",
+      "tool": "Bash/Shell (all shells)",
+      "count": 15
+    },
+    {
+      "CountryClean": "Luxembourg",
+      "tool": "JavaScript",
+      "count": 14
+    },
+    {
+      "CountryClean": "Luxembourg",
+      "tool": "HTML/CSS",
+      "count": 12
+    },
+    {
+      "CountryClean": "Luxembourg",
+      "tool": "Python",
+      "count": 10
+    },
+    {
+      "CountryClean": "Luxembourg",
+      "tool": "SQL",
+      "count": 10
+    },
+    {
+      "CountryClean": "Luxembourg",
+      "tool": "TypeScript",
+      "count": 10
+    },
+    {
+      "CountryClean": "Luxembourg",
+      "tool": "Java",
+      "count": 8
+    },
+    {
+      "CountryClean": "Luxembourg",
+      "tool": "PHP",
+      "count": 6
+    },
+    {
+      "CountryClean": "Madagascar",
+      "tool": "JavaScript",
+      "count": 7
+    },
+    {
+      "CountryClean": "Madagascar",
+      "tool": "HTML/CSS",
+      "count": 5
+    },
+    {
+      "CountryClean": "Madagascar",
+      "tool": "Python",
+      "count": 5
+    },
+    {
+      "CountryClean": "Madagascar",
+      "tool": "PHP",
+      "count": 4
+    },
+    {
+      "CountryClean": "Madagascar",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "Madagascar",
+      "tool": "Bash/Shell (all shells)",
+      "count": 3
+    },
+    {
+      "CountryClean": "Madagascar",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Madagascar",
+      "tool": "C#",
+      "count": 2
+    },
+    {
+      "CountryClean": "Malawi",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Malawi",
+      "tool": "Java",
+      "count": 3
+    },
+    {
+      "CountryClean": "Malawi",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Malawi",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Malawi",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Malawi",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Malawi",
+      "tool": "PowerShell",
+      "count": 1
+    },
+    {
+      "CountryClean": "Malawi",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Malaysia",
+      "tool": "JavaScript",
+      "count": 51
+    },
+    {
+      "CountryClean": "Malaysia",
+      "tool": "HTML/CSS",
+      "count": 45
+    },
+    {
+      "CountryClean": "Malaysia",
+      "tool": "SQL",
+      "count": 44
+    },
+    {
+      "CountryClean": "Malaysia",
+      "tool": "Python",
+      "count": 41
+    },
+    {
+      "CountryClean": "Malaysia",
+      "tool": "TypeScript",
+      "count": 39
+    },
+    {
+      "CountryClean": "Malaysia",
+      "tool": "Java",
+      "count": 32
+    },
+    {
+      "CountryClean": "Malaysia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 25
+    },
+    {
+      "CountryClean": "Malaysia",
+      "tool": "PowerShell",
+      "count": 21
+    },
+    {
+      "CountryClean": "Maldives",
+      "tool": "HTML/CSS",
+      "count": 5
+    },
+    {
+      "CountryClean": "Maldives",
+      "tool": "TypeScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Maldives",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Maldives",
+      "tool": "Go",
+      "count": 3
+    },
+    {
+      "CountryClean": "Maldives",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Maldives",
+      "tool": "PHP",
+      "count": 3
+    },
+    {
+      "CountryClean": "Maldives",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Maldives",
+      "tool": "C",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mali",
+      "tool": "Dart",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mali",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mali",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mali",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mali",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mali",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Malta",
+      "tool": "JavaScript",
+      "count": 14
+    },
+    {
+      "CountryClean": "Malta",
+      "tool": "HTML/CSS",
+      "count": 14
+    },
+    {
+      "CountryClean": "Malta",
+      "tool": "Python",
+      "count": 13
+    },
+    {
+      "CountryClean": "Malta",
+      "tool": "SQL",
+      "count": 13
+    },
+    {
+      "CountryClean": "Malta",
+      "tool": "TypeScript",
+      "count": 9
+    },
+    {
+      "CountryClean": "Malta",
+      "tool": "Java",
+      "count": 8
+    },
+    {
+      "CountryClean": "Malta",
+      "tool": "PowerShell",
+      "count": 8
+    },
+    {
+      "CountryClean": "Malta",
+      "tool": "Bash/Shell (all shells)",
+      "count": 6
+    },
+    {
+      "CountryClean": "Mauritania",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mauritania",
+      "tool": "Java",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mauritania",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mauritania",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mauritania",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mauritius",
+      "tool": "HTML/CSS",
+      "count": 8
+    },
+    {
+      "CountryClean": "Mauritius",
+      "tool": "JavaScript",
+      "count": 8
+    },
+    {
+      "CountryClean": "Mauritius",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Mauritius",
+      "tool": "SQL",
+      "count": 6
+    },
+    {
+      "CountryClean": "Mauritius",
+      "tool": "TypeScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Mauritius",
+      "tool": "Bash/Shell (all shells)",
+      "count": 5
+    },
+    {
+      "CountryClean": "Mauritius",
+      "tool": "Java",
+      "count": 3
+    },
+    {
+      "CountryClean": "Mauritius",
+      "tool": "C",
+      "count": 3
+    },
+    {
+      "CountryClean": "Mexico",
+      "tool": "JavaScript",
+      "count": 185
+    },
+    {
+      "CountryClean": "Mexico",
+      "tool": "HTML/CSS",
+      "count": 183
+    },
+    {
+      "CountryClean": "Mexico",
+      "tool": "SQL",
+      "count": 168
+    },
+    {
+      "CountryClean": "Mexico",
+      "tool": "Python",
+      "count": 139
+    },
+    {
+      "CountryClean": "Mexico",
+      "tool": "TypeScript",
+      "count": 110
+    },
+    {
+      "CountryClean": "Mexico",
+      "tool": "Bash/Shell (all shells)",
+      "count": 106
+    },
+    {
+      "CountryClean": "Mexico",
+      "tool": "Java",
+      "count": 81
+    },
+    {
+      "CountryClean": "Mexico",
+      "tool": "PHP",
+      "count": 73
+    },
+    {
+      "CountryClean": "Moldova",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Moldova",
+      "tool": "HTML/CSS",
+      "count": 4
+    },
+    {
+      "CountryClean": "Moldova",
+      "tool": "TypeScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Moldova",
+      "tool": "Python",
+      "count": 4
+    },
+    {
+      "CountryClean": "Moldova",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "Moldova",
+      "tool": "PowerShell",
+      "count": 3
+    },
+    {
+      "CountryClean": "Moldova",
+      "tool": "Swift",
+      "count": 2
+    },
+    {
+      "CountryClean": "Moldova",
+      "tool": "C#",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mongolia",
+      "tool": "Python",
+      "count": 3
+    },
+    {
+      "CountryClean": "Mongolia",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mongolia",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mongolia",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mongolia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mongolia",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mongolia",
+      "tool": "C++",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mongolia",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Montenegro",
+      "tool": "JavaScript",
+      "count": 12
+    },
+    {
+      "CountryClean": "Montenegro",
+      "tool": "TypeScript",
+      "count": 11
+    },
+    {
+      "CountryClean": "Montenegro",
+      "tool": "HTML/CSS",
+      "count": 9
+    },
+    {
+      "CountryClean": "Montenegro",
+      "tool": "SQL",
+      "count": 9
+    },
+    {
+      "CountryClean": "Montenegro",
+      "tool": "Python",
+      "count": 6
+    },
+    {
+      "CountryClean": "Montenegro",
+      "tool": "Bash/Shell (all shells)",
+      "count": 5
+    },
+    {
+      "CountryClean": "Montenegro",
+      "tool": "C#",
+      "count": 5
+    },
+    {
+      "CountryClean": "Montenegro",
+      "tool": "Rust",
+      "count": 4
+    },
+    {
+      "CountryClean": "Morocco",
+      "tool": "HTML/CSS",
+      "count": 39
+    },
+    {
+      "CountryClean": "Morocco",
+      "tool": "JavaScript",
+      "count": 38
+    },
+    {
+      "CountryClean": "Morocco",
+      "tool": "Python",
+      "count": 31
+    },
+    {
+      "CountryClean": "Morocco",
+      "tool": "SQL",
+      "count": 29
+    },
+    {
+      "CountryClean": "Morocco",
+      "tool": "TypeScript",
+      "count": 25
+    },
+    {
+      "CountryClean": "Morocco",
+      "tool": "C",
+      "count": 22
+    },
+    {
+      "CountryClean": "Morocco",
+      "tool": "Bash/Shell (all shells)",
+      "count": 21
+    },
+    {
+      "CountryClean": "Morocco",
+      "tool": "Java",
+      "count": 18
+    },
+    {
+      "CountryClean": "Mozambique",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "Mozambique",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mozambique",
+      "tool": "PHP",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mozambique",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mozambique",
+      "tool": "C#",
+      "count": 2
+    },
+    {
+      "CountryClean": "Mozambique",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Mozambique",
+      "tool": "Visual Basic (.Net)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Myanmar",
+      "tool": "JavaScript",
+      "count": 10
+    },
+    {
+      "CountryClean": "Myanmar",
+      "tool": "HTML/CSS",
+      "count": 9
+    },
+    {
+      "CountryClean": "Myanmar",
+      "tool": "Java",
+      "count": 8
+    },
+    {
+      "CountryClean": "Myanmar",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Myanmar",
+      "tool": "TypeScript",
+      "count": 7
+    },
+    {
+      "CountryClean": "Myanmar",
+      "tool": "SQL",
+      "count": 7
+    },
+    {
+      "CountryClean": "Myanmar",
+      "tool": "PHP",
+      "count": 6
+    },
+    {
+      "CountryClean": "Myanmar",
+      "tool": "C++",
+      "count": 5
+    },
+    {
+      "CountryClean": "Namibia",
+      "tool": "JavaScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Namibia",
+      "tool": "SQL",
+      "count": 6
+    },
+    {
+      "CountryClean": "Namibia",
+      "tool": "HTML/CSS",
+      "count": 5
+    },
+    {
+      "CountryClean": "Namibia",
+      "tool": "Java",
+      "count": 5
+    },
+    {
+      "CountryClean": "Namibia",
+      "tool": "TypeScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Namibia",
+      "tool": "C#",
+      "count": 4
+    },
+    {
+      "CountryClean": "Namibia",
+      "tool": "PHP",
+      "count": 3
+    },
+    {
+      "CountryClean": "Namibia",
+      "tool": "PowerShell",
+      "count": 3
+    },
+    {
+      "CountryClean": "Nepal",
+      "tool": "JavaScript",
+      "count": 62
+    },
+    {
+      "CountryClean": "Nepal",
+      "tool": "HTML/CSS",
+      "count": 48
+    },
+    {
+      "CountryClean": "Nepal",
+      "tool": "TypeScript",
+      "count": 44
+    },
+    {
+      "CountryClean": "Nepal",
+      "tool": "Python",
+      "count": 39
+    },
+    {
+      "CountryClean": "Nepal",
+      "tool": "SQL",
+      "count": 36
+    },
+    {
+      "CountryClean": "Nepal",
+      "tool": "Java",
+      "count": 21
+    },
+    {
+      "CountryClean": "Nepal",
+      "tool": "Bash/Shell (all shells)",
+      "count": 20
+    },
+    {
+      "CountryClean": "Nepal",
+      "tool": "PHP",
+      "count": 20
+    },
+    {
+      "CountryClean": "Netherlands",
+      "tool": "JavaScript",
+      "count": 535
+    },
+    {
+      "CountryClean": "Netherlands",
+      "tool": "HTML/CSS",
+      "count": 496
+    },
+    {
+      "CountryClean": "Netherlands",
+      "tool": "Python",
+      "count": 458
+    },
+    {
+      "CountryClean": "Netherlands",
+      "tool": "SQL",
+      "count": 446
+    },
+    {
+      "CountryClean": "Netherlands",
+      "tool": "Bash/Shell (all shells)",
+      "count": 411
+    },
+    {
+      "CountryClean": "Netherlands",
+      "tool": "TypeScript",
+      "count": 384
+    },
+    {
+      "CountryClean": "Netherlands",
+      "tool": "C#",
+      "count": 276
+    },
+    {
+      "CountryClean": "Netherlands",
+      "tool": "Java",
+      "count": 228
+    },
+    {
+      "CountryClean": "New Zealand",
+      "tool": "JavaScript",
+      "count": 153
+    },
+    {
+      "CountryClean": "New Zealand",
+      "tool": "HTML/CSS",
+      "count": 141
+    },
+    {
+      "CountryClean": "New Zealand",
+      "tool": "Python",
+      "count": 135
+    },
+    {
+      "CountryClean": "New Zealand",
+      "tool": "SQL",
+      "count": 132
+    },
+    {
+      "CountryClean": "New Zealand",
+      "tool": "Bash/Shell (all shells)",
+      "count": 125
+    },
+    {
+      "CountryClean": "New Zealand",
+      "tool": "TypeScript",
+      "count": 103
+    },
+    {
+      "CountryClean": "New Zealand",
+      "tool": "C#",
+      "count": 81
+    },
+    {
+      "CountryClean": "New Zealand",
+      "tool": "PowerShell",
+      "count": 60
+    },
+    {
+      "CountryClean": "Nicaragua",
+      "tool": "HTML/CSS",
+      "count": 4
+    },
+    {
+      "CountryClean": "Nicaragua",
+      "tool": "JavaScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Nicaragua",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "Nicaragua",
+      "tool": "R",
+      "count": 3
+    },
+    {
+      "CountryClean": "Nicaragua",
+      "tool": "Bash/Shell (all shells)",
+      "count": 3
+    },
+    {
+      "CountryClean": "Nicaragua",
+      "tool": "Ruby",
+      "count": 3
+    },
+    {
+      "CountryClean": "Nicaragua",
+      "tool": "C++",
+      "count": 2
+    },
+    {
+      "CountryClean": "Nicaragua",
+      "tool": "MATLAB",
+      "count": 2
+    },
+    {
+      "CountryClean": "Niger",
+      "tool": "Ada",
+      "count": 1
+    },
+    {
+      "CountryClean": "Niger",
+      "tool": "Assembly",
+      "count": 1
+    },
+    {
+      "CountryClean": "Niger",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Niger",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "Niger",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Niger",
+      "tool": "C++",
+      "count": 1
+    },
+    {
+      "CountryClean": "Niger",
+      "tool": "COBOL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Niger",
+      "tool": "Dart",
+      "count": 1
+    },
+    {
+      "CountryClean": "Nigeria",
+      "tool": "JavaScript",
+      "count": 111
+    },
+    {
+      "CountryClean": "Nigeria",
+      "tool": "HTML/CSS",
+      "count": 108
+    },
+    {
+      "CountryClean": "Nigeria",
+      "tool": "Python",
+      "count": 80
+    },
+    {
+      "CountryClean": "Nigeria",
+      "tool": "SQL",
+      "count": 75
+    },
+    {
+      "CountryClean": "Nigeria",
+      "tool": "TypeScript",
+      "count": 69
+    },
+    {
+      "CountryClean": "Nigeria",
+      "tool": "PHP",
+      "count": 40
+    },
+    {
+      "CountryClean": "Nigeria",
+      "tool": "Bash/Shell (all shells)",
+      "count": 37
+    },
+    {
+      "CountryClean": "Nigeria",
+      "tool": "Java",
+      "count": 33
+    },
+    {
+      "CountryClean": "Nomadic",
+      "tool": "JavaScript",
+      "count": 18
+    },
+    {
+      "CountryClean": "Nomadic",
+      "tool": "Python",
+      "count": 17
+    },
+    {
+      "CountryClean": "Nomadic",
+      "tool": "HTML/CSS",
+      "count": 16
+    },
+    {
+      "CountryClean": "Nomadic",
+      "tool": "Bash/Shell (all shells)",
+      "count": 13
+    },
+    {
+      "CountryClean": "Nomadic",
+      "tool": "SQL",
+      "count": 12
+    },
+    {
+      "CountryClean": "Nomadic",
+      "tool": "C++",
+      "count": 9
+    },
+    {
+      "CountryClean": "Nomadic",
+      "tool": "Java",
+      "count": 7
+    },
+    {
+      "CountryClean": "Nomadic",
+      "tool": "PowerShell",
+      "count": 7
+    },
+    {
+      "CountryClean": "North Korea",
+      "tool": "Bash/Shell (all shells)",
+      "count": 3
+    },
+    {
+      "CountryClean": "North Korea",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "North Korea",
+      "tool": "Python",
+      "count": 3
+    },
+    {
+      "CountryClean": "North Korea",
+      "tool": "C",
+      "count": 2
+    },
+    {
+      "CountryClean": "North Korea",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "North Korea",
+      "tool": "Assembly",
+      "count": 1
+    },
+    {
+      "CountryClean": "North Korea",
+      "tool": "Delphi",
+      "count": 1
+    },
+    {
+      "CountryClean": "North Korea",
+      "tool": "Lua",
+      "count": 1
+    },
+    {
+      "CountryClean": "Norway",
+      "tool": "JavaScript",
+      "count": 138
+    },
+    {
+      "CountryClean": "Norway",
+      "tool": "HTML/CSS",
+      "count": 133
+    },
+    {
+      "CountryClean": "Norway",
+      "tool": "SQL",
+      "count": 131
+    },
+    {
+      "CountryClean": "Norway",
+      "tool": "Bash/Shell (all shells)",
+      "count": 110
+    },
+    {
+      "CountryClean": "Norway",
+      "tool": "Python",
+      "count": 110
+    },
+    {
+      "CountryClean": "Norway",
+      "tool": "TypeScript",
+      "count": 108
+    },
+    {
+      "CountryClean": "Norway",
+      "tool": "C#",
+      "count": 90
+    },
+    {
+      "CountryClean": "Norway",
+      "tool": "Java",
+      "count": 61
+    },
+    {
+      "CountryClean": "Oman",
+      "tool": "HTML/CSS",
+      "count": 4
+    },
+    {
+      "CountryClean": "Oman",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Oman",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Oman",
+      "tool": "C#",
+      "count": 2
+    },
+    {
+      "CountryClean": "Oman",
+      "tool": "PowerShell",
+      "count": 2
+    },
+    {
+      "CountryClean": "Oman",
+      "tool": "Kotlin",
+      "count": 1
+    },
+    {
+      "CountryClean": "Oman",
+      "tool": "Java",
+      "count": 1
+    },
+    {
+      "CountryClean": "Oman",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Pakistan",
+      "tool": "JavaScript",
+      "count": 137
+    },
+    {
+      "CountryClean": "Pakistan",
+      "tool": "HTML/CSS",
+      "count": 130
+    },
+    {
+      "CountryClean": "Pakistan",
+      "tool": "SQL",
+      "count": 104
+    },
+    {
+      "CountryClean": "Pakistan",
+      "tool": "Python",
+      "count": 96
+    },
+    {
+      "CountryClean": "Pakistan",
+      "tool": "TypeScript",
+      "count": 90
+    },
+    {
+      "CountryClean": "Pakistan",
+      "tool": "C++",
+      "count": 55
+    },
+    {
+      "CountryClean": "Pakistan",
+      "tool": "C#",
+      "count": 49
+    },
+    {
+      "CountryClean": "Pakistan",
+      "tool": "PHP",
+      "count": 47
+    },
+    {
+      "CountryClean": "Palau",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palau",
+      "tool": "COBOL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palau",
+      "tool": "Dart",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palau",
+      "tool": "Delphi",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palau",
+      "tool": "Elixir",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palau",
+      "tool": "F#",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palau",
+      "tool": "Fortran",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palau",
+      "tool": "GDScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palestine",
+      "tool": "Bash/Shell (all shells)",
+      "count": 3
+    },
+    {
+      "CountryClean": "Palestine",
+      "tool": "Python",
+      "count": 3
+    },
+    {
+      "CountryClean": "Palestine",
+      "tool": "GDScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Palestine",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Palestine",
+      "tool": "TypeScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Palestine",
+      "tool": "PHP",
+      "count": 2
+    },
+    {
+      "CountryClean": "Palestine",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Palestine",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Panama",
+      "tool": "HTML/CSS",
+      "count": 9
+    },
+    {
+      "CountryClean": "Panama",
+      "tool": "SQL",
+      "count": 8
+    },
+    {
+      "CountryClean": "Panama",
+      "tool": "JavaScript",
+      "count": 7
+    },
+    {
+      "CountryClean": "Panama",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Panama",
+      "tool": "TypeScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Panama",
+      "tool": "Java",
+      "count": 5
+    },
+    {
+      "CountryClean": "Panama",
+      "tool": "C#",
+      "count": 4
+    },
+    {
+      "CountryClean": "Panama",
+      "tool": "Bash/Shell (all shells)",
+      "count": 4
+    },
+    {
+      "CountryClean": "Papua New Guinea",
+      "tool": "PHP",
+      "count": 2
+    },
+    {
+      "CountryClean": "Papua New Guinea",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Papua New Guinea",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Papua New Guinea",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Papua New Guinea",
+      "tool": "PowerShell",
+      "count": 1
+    },
+    {
+      "CountryClean": "Papua New Guinea",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Paraguay",
+      "tool": "JavaScript",
+      "count": 16
+    },
+    {
+      "CountryClean": "Paraguay",
+      "tool": "SQL",
+      "count": 14
+    },
+    {
+      "CountryClean": "Paraguay",
+      "tool": "HTML/CSS",
+      "count": 12
+    },
+    {
+      "CountryClean": "Paraguay",
+      "tool": "Bash/Shell (all shells)",
+      "count": 9
+    },
+    {
+      "CountryClean": "Paraguay",
+      "tool": "Python",
+      "count": 8
+    },
+    {
+      "CountryClean": "Paraguay",
+      "tool": "TypeScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Paraguay",
+      "tool": "Go",
+      "count": 5
+    },
+    {
+      "CountryClean": "Paraguay",
+      "tool": "PowerShell",
+      "count": 5
+    },
+    {
+      "CountryClean": "Peru",
+      "tool": "JavaScript",
+      "count": 41
+    },
+    {
+      "CountryClean": "Peru",
+      "tool": "HTML/CSS",
+      "count": 40
+    },
+    {
+      "CountryClean": "Peru",
+      "tool": "SQL",
+      "count": 36
+    },
+    {
+      "CountryClean": "Peru",
+      "tool": "TypeScript",
+      "count": 27
+    },
+    {
+      "CountryClean": "Peru",
+      "tool": "Python",
+      "count": 26
+    },
+    {
+      "CountryClean": "Peru",
+      "tool": "Bash/Shell (all shells)",
+      "count": 18
+    },
+    {
+      "CountryClean": "Peru",
+      "tool": "C#",
+      "count": 15
+    },
+    {
+      "CountryClean": "Peru",
+      "tool": "Java",
+      "count": 15
+    },
+    {
+      "CountryClean": "Philippines",
+      "tool": "JavaScript",
+      "count": 89
+    },
+    {
+      "CountryClean": "Philippines",
+      "tool": "HTML/CSS",
+      "count": 84
+    },
+    {
+      "CountryClean": "Philippines",
+      "tool": "SQL",
+      "count": 75
+    },
+    {
+      "CountryClean": "Philippines",
+      "tool": "Python",
+      "count": 69
+    },
+    {
+      "CountryClean": "Philippines",
+      "tool": "TypeScript",
+      "count": 58
+    },
+    {
+      "CountryClean": "Philippines",
+      "tool": "Bash/Shell (all shells)",
+      "count": 47
+    },
+    {
+      "CountryClean": "Philippines",
+      "tool": "C#",
+      "count": 44
+    },
+    {
+      "CountryClean": "Philippines",
+      "tool": "Java",
+      "count": 40
+    },
+    {
+      "CountryClean": "Poland",
+      "tool": "JavaScript",
+      "count": 481
+    },
+    {
+      "CountryClean": "Poland",
+      "tool": "SQL",
+      "count": 469
+    },
+    {
+      "CountryClean": "Poland",
+      "tool": "Python",
+      "count": 457
+    },
+    {
+      "CountryClean": "Poland",
+      "tool": "HTML/CSS",
+      "count": 453
+    },
+    {
+      "CountryClean": "Poland",
+      "tool": "Bash/Shell (all shells)",
+      "count": 417
+    },
+    {
+      "CountryClean": "Poland",
+      "tool": "TypeScript",
+      "count": 352
+    },
+    {
+      "CountryClean": "Poland",
+      "tool": "Java",
+      "count": 260
+    },
+    {
+      "CountryClean": "Poland",
+      "tool": "C#",
+      "count": 229
+    },
+    {
+      "CountryClean": "Portugal",
+      "tool": "JavaScript",
+      "count": 182
+    },
+    {
+      "CountryClean": "Portugal",
+      "tool": "SQL",
+      "count": 162
+    },
+    {
+      "CountryClean": "Portugal",
+      "tool": "Python",
+      "count": 155
+    },
+    {
+      "CountryClean": "Portugal",
+      "tool": "HTML/CSS",
+      "count": 152
+    },
+    {
+      "CountryClean": "Portugal",
+      "tool": "Bash/Shell (all shells)",
+      "count": 126
+    },
+    {
+      "CountryClean": "Portugal",
+      "tool": "TypeScript",
+      "count": 117
+    },
+    {
+      "CountryClean": "Portugal",
+      "tool": "Java",
+      "count": 80
+    },
+    {
+      "CountryClean": "Portugal",
+      "tool": "C#",
+      "count": 72
+    },
+    {
+      "CountryClean": "Qatar",
+      "tool": "JavaScript",
+      "count": 4
+    },
+    {
+      "CountryClean": "Qatar",
+      "tool": "Java",
+      "count": 2
+    },
+    {
+      "CountryClean": "Qatar",
+      "tool": "Kotlin",
+      "count": 2
+    },
+    {
+      "CountryClean": "Qatar",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Qatar",
+      "tool": "PHP",
+      "count": 2
+    },
+    {
+      "CountryClean": "Qatar",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Qatar",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "Qatar",
+      "tool": "MATLAB",
+      "count": 1
+    },
+    {
+      "CountryClean": "Republic of Korea",
+      "tool": "HTML/CSS",
+      "count": 25
+    },
+    {
+      "CountryClean": "Republic of Korea",
+      "tool": "JavaScript",
+      "count": 24
+    },
+    {
+      "CountryClean": "Republic of Korea",
+      "tool": "SQL",
+      "count": 22
+    },
+    {
+      "CountryClean": "Republic of Korea",
+      "tool": "Python",
+      "count": 21
+    },
+    {
+      "CountryClean": "Republic of Korea",
+      "tool": "TypeScript",
+      "count": 17
+    },
+    {
+      "CountryClean": "Republic of Korea",
+      "tool": "C#",
+      "count": 15
+    },
+    {
+      "CountryClean": "Republic of Korea",
+      "tool": "Java",
+      "count": 13
+    },
+    {
+      "CountryClean": "Republic of Korea",
+      "tool": "C++",
+      "count": 11
+    },
+    {
+      "CountryClean": "Republic of Moldova",
+      "tool": "JavaScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Republic of Moldova",
+      "tool": "Bash/Shell (all shells)",
+      "count": 5
+    },
+    {
+      "CountryClean": "Republic of Moldova",
+      "tool": "C++",
+      "count": 3
+    },
+    {
+      "CountryClean": "Republic of Moldova",
+      "tool": "Java",
+      "count": 3
+    },
+    {
+      "CountryClean": "Republic of Moldova",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "Republic of Moldova",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Republic of Moldova",
+      "tool": "Ruby",
+      "count": 2
+    },
+    {
+      "CountryClean": "Republic of Moldova",
+      "tool": "Swift",
+      "count": 2
+    },
+    {
+      "CountryClean": "Republic of North Macedonia",
+      "tool": "HTML/CSS",
+      "count": 14
+    },
+    {
+      "CountryClean": "Republic of North Macedonia",
+      "tool": "JavaScript",
+      "count": 12
+    },
+    {
+      "CountryClean": "Republic of North Macedonia",
+      "tool": "SQL",
+      "count": 12
+    },
+    {
+      "CountryClean": "Republic of North Macedonia",
+      "tool": "Python",
+      "count": 8
+    },
+    {
+      "CountryClean": "Republic of North Macedonia",
+      "tool": "Java",
+      "count": 7
+    },
+    {
+      "CountryClean": "Republic of North Macedonia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 6
+    },
+    {
+      "CountryClean": "Republic of North Macedonia",
+      "tool": "PHP",
+      "count": 5
+    },
+    {
+      "CountryClean": "Republic of North Macedonia",
+      "tool": "TypeScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Romania",
+      "tool": "JavaScript",
+      "count": 202
+    },
+    {
+      "CountryClean": "Romania",
+      "tool": "HTML/CSS",
+      "count": 170
+    },
+    {
+      "CountryClean": "Romania",
+      "tool": "SQL",
+      "count": 162
+    },
+    {
+      "CountryClean": "Romania",
+      "tool": "TypeScript",
+      "count": 136
+    },
+    {
+      "CountryClean": "Romania",
+      "tool": "Python",
+      "count": 135
+    },
+    {
+      "CountryClean": "Romania",
+      "tool": "Bash/Shell (all shells)",
+      "count": 131
+    },
+    {
+      "CountryClean": "Romania",
+      "tool": "Java",
+      "count": 96
+    },
+    {
+      "CountryClean": "Romania",
+      "tool": "C#",
+      "count": 77
+    },
+    {
+      "CountryClean": "Russian Federation",
+      "tool": "Python",
+      "count": 110
+    },
+    {
+      "CountryClean": "Russian Federation",
+      "tool": "SQL",
+      "count": 106
+    },
+    {
+      "CountryClean": "Russian Federation",
+      "tool": "JavaScript",
+      "count": 101
+    },
+    {
+      "CountryClean": "Russian Federation",
+      "tool": "HTML/CSS",
+      "count": 98
+    },
+    {
+      "CountryClean": "Russian Federation",
+      "tool": "Bash/Shell (all shells)",
+      "count": 91
+    },
+    {
+      "CountryClean": "Russian Federation",
+      "tool": "TypeScript",
+      "count": 65
+    },
+    {
+      "CountryClean": "Russian Federation",
+      "tool": "C++",
+      "count": 58
+    },
+    {
+      "CountryClean": "Russian Federation",
+      "tool": "Java",
+      "count": 52
+    },
+    {
+      "CountryClean": "Rwanda",
+      "tool": "JavaScript",
+      "count": 9
+    },
+    {
+      "CountryClean": "Rwanda",
+      "tool": "Python",
+      "count": 9
+    },
+    {
+      "CountryClean": "Rwanda",
+      "tool": "HTML/CSS",
+      "count": 8
+    },
+    {
+      "CountryClean": "Rwanda",
+      "tool": "SQL",
+      "count": 7
+    },
+    {
+      "CountryClean": "Rwanda",
+      "tool": "Bash/Shell (all shells)",
+      "count": 5
+    },
+    {
+      "CountryClean": "Rwanda",
+      "tool": "C",
+      "count": 4
+    },
+    {
+      "CountryClean": "Rwanda",
+      "tool": "C#",
+      "count": 4
+    },
+    {
+      "CountryClean": "Rwanda",
+      "tool": "PowerShell",
+      "count": 4
+    },
+    {
+      "CountryClean": "Saint Lucia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Saint Lucia",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Saint Lucia",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Saint Lucia",
+      "tool": "PowerShell",
+      "count": 2
+    },
+    {
+      "CountryClean": "Saint Lucia",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Saint Lucia",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Saint Lucia",
+      "tool": "MATLAB",
+      "count": 1
+    },
+    {
+      "CountryClean": "Saint Lucia",
+      "tool": "Java",
+      "count": 1
+    },
+    {
+      "CountryClean": "San Marino",
+      "tool": "Assembly",
+      "count": 1
+    },
+    {
+      "CountryClean": "San Marino",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "San Marino",
+      "tool": "C",
+      "count": 1
+    },
+    {
+      "CountryClean": "San Marino",
+      "tool": "C#",
+      "count": 1
+    },
+    {
+      "CountryClean": "San Marino",
+      "tool": "C++",
+      "count": 1
+    },
+    {
+      "CountryClean": "San Marino",
+      "tool": "Delphi",
+      "count": 1
+    },
+    {
+      "CountryClean": "San Marino",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "San Marino",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Saudi Arabia",
+      "tool": "HTML/CSS",
+      "count": 22
+    },
+    {
+      "CountryClean": "Saudi Arabia",
+      "tool": "JavaScript",
+      "count": 20
+    },
+    {
+      "CountryClean": "Saudi Arabia",
+      "tool": "SQL",
+      "count": 19
+    },
+    {
+      "CountryClean": "Saudi Arabia",
+      "tool": "Python",
+      "count": 17
+    },
+    {
+      "CountryClean": "Saudi Arabia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 13
+    },
+    {
+      "CountryClean": "Saudi Arabia",
+      "tool": "Java",
+      "count": 12
+    },
+    {
+      "CountryClean": "Saudi Arabia",
+      "tool": "TypeScript",
+      "count": 10
+    },
+    {
+      "CountryClean": "Saudi Arabia",
+      "tool": "C#",
+      "count": 10
+    },
+    {
+      "CountryClean": "Senegal",
+      "tool": "Bash/Shell (all shells)",
+      "count": 3
+    },
+    {
+      "CountryClean": "Senegal",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Senegal",
+      "tool": "Java",
+      "count": 3
+    },
+    {
+      "CountryClean": "Senegal",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Senegal",
+      "tool": "C",
+      "count": 2
+    },
+    {
+      "CountryClean": "Senegal",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Senegal",
+      "tool": "TypeScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Senegal",
+      "tool": "Go",
+      "count": 2
+    },
+    {
+      "CountryClean": "Serbia",
+      "tool": "HTML/CSS",
+      "count": 91
+    },
+    {
+      "CountryClean": "Serbia",
+      "tool": "SQL",
+      "count": 89
+    },
+    {
+      "CountryClean": "Serbia",
+      "tool": "JavaScript",
+      "count": 88
+    },
+    {
+      "CountryClean": "Serbia",
+      "tool": "Python",
+      "count": 74
+    },
+    {
+      "CountryClean": "Serbia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 64
+    },
+    {
+      "CountryClean": "Serbia",
+      "tool": "TypeScript",
+      "count": 61
+    },
+    {
+      "CountryClean": "Serbia",
+      "tool": "C#",
+      "count": 44
+    },
+    {
+      "CountryClean": "Serbia",
+      "tool": "Java",
+      "count": 43
+    },
+    {
+      "CountryClean": "Sierra Leone",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Sierra Leone",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Sierra Leone",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Sierra Leone",
+      "tool": "PHP",
+      "count": 1
+    },
+    {
+      "CountryClean": "Sierra Leone",
+      "tool": "PowerShell",
+      "count": 1
+    },
+    {
+      "CountryClean": "Sierra Leone",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Sierra Leone",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Sierra Leone",
+      "tool": "VBA",
+      "count": 1
+    },
+    {
+      "CountryClean": "Singapore",
+      "tool": "JavaScript",
+      "count": 60
+    },
+    {
+      "CountryClean": "Singapore",
+      "tool": "Python",
+      "count": 51
+    },
+    {
+      "CountryClean": "Singapore",
+      "tool": "HTML/CSS",
+      "count": 47
+    },
+    {
+      "CountryClean": "Singapore",
+      "tool": "SQL",
+      "count": 43
+    },
+    {
+      "CountryClean": "Singapore",
+      "tool": "TypeScript",
+      "count": 40
+    },
+    {
+      "CountryClean": "Singapore",
+      "tool": "Bash/Shell (all shells)",
+      "count": 36
+    },
+    {
+      "CountryClean": "Singapore",
+      "tool": "Java",
+      "count": 31
+    },
+    {
+      "CountryClean": "Singapore",
+      "tool": "C++",
+      "count": 20
+    },
+    {
+      "CountryClean": "Slovakia",
+      "tool": "JavaScript",
+      "count": 91
+    },
+    {
+      "CountryClean": "Slovakia",
+      "tool": "HTML/CSS",
+      "count": 87
+    },
+    {
+      "CountryClean": "Slovakia",
+      "tool": "SQL",
+      "count": 82
+    },
+    {
+      "CountryClean": "Slovakia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 77
+    },
+    {
+      "CountryClean": "Slovakia",
+      "tool": "Python",
+      "count": 77
+    },
+    {
+      "CountryClean": "Slovakia",
+      "tool": "TypeScript",
+      "count": 64
+    },
+    {
+      "CountryClean": "Slovakia",
+      "tool": "Java",
+      "count": 43
+    },
+    {
+      "CountryClean": "Slovakia",
+      "tool": "C#",
+      "count": 35
+    },
+    {
+      "CountryClean": "Slovenia",
+      "tool": "JavaScript",
+      "count": 48
+    },
+    {
+      "CountryClean": "Slovenia",
+      "tool": "SQL",
+      "count": 47
+    },
+    {
+      "CountryClean": "Slovenia",
+      "tool": "HTML/CSS",
+      "count": 43
+    },
+    {
+      "CountryClean": "Slovenia",
+      "tool": "Python",
+      "count": 41
+    },
+    {
+      "CountryClean": "Slovenia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 32
+    },
+    {
+      "CountryClean": "Slovenia",
+      "tool": "C#",
+      "count": 27
+    },
+    {
+      "CountryClean": "Slovenia",
+      "tool": "TypeScript",
+      "count": 24
+    },
+    {
+      "CountryClean": "Slovenia",
+      "tool": "C++",
+      "count": 21
+    },
+    {
+      "CountryClean": "Somalia",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Somalia",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Somalia",
+      "tool": "C",
+      "count": 2
+    },
+    {
+      "CountryClean": "Somalia",
+      "tool": "Go",
+      "count": 2
+    },
+    {
+      "CountryClean": "Somalia",
+      "tool": "PHP",
+      "count": 2
+    },
+    {
+      "CountryClean": "Somalia",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Somalia",
+      "tool": "Dart",
+      "count": 2
+    },
+    {
+      "CountryClean": "Somalia",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "South Africa",
+      "tool": "JavaScript",
+      "count": 162
+    },
+    {
+      "CountryClean": "South Africa",
+      "tool": "HTML/CSS",
+      "count": 161
+    },
+    {
+      "CountryClean": "South Africa",
+      "tool": "SQL",
+      "count": 157
+    },
+    {
+      "CountryClean": "South Africa",
+      "tool": "Python",
+      "count": 123
+    },
+    {
+      "CountryClean": "South Africa",
+      "tool": "TypeScript",
+      "count": 104
+    },
+    {
+      "CountryClean": "South Africa",
+      "tool": "Bash/Shell (all shells)",
+      "count": 99
+    },
+    {
+      "CountryClean": "South Africa",
+      "tool": "C#",
+      "count": 93
+    },
+    {
+      "CountryClean": "South Africa",
+      "tool": "PowerShell",
+      "count": 69
+    },
+    {
+      "CountryClean": "South Korea",
+      "tool": "Python",
+      "count": 23
+    },
+    {
+      "CountryClean": "South Korea",
+      "tool": "JavaScript",
+      "count": 21
+    },
+    {
+      "CountryClean": "South Korea",
+      "tool": "SQL",
+      "count": 19
+    },
+    {
+      "CountryClean": "South Korea",
+      "tool": "HTML/CSS",
+      "count": 18
+    },
+    {
+      "CountryClean": "South Korea",
+      "tool": "TypeScript",
+      "count": 17
+    },
+    {
+      "CountryClean": "South Korea",
+      "tool": "Bash/Shell (all shells)",
+      "count": 16
+    },
+    {
+      "CountryClean": "South Korea",
+      "tool": "C",
+      "count": 14
+    },
+    {
+      "CountryClean": "South Korea",
+      "tool": "Java",
+      "count": 14
+    },
+    {
+      "CountryClean": "Spain",
+      "tool": "JavaScript",
+      "count": 422
+    },
+    {
+      "CountryClean": "Spain",
+      "tool": "Python",
+      "count": 397
+    },
+    {
+      "CountryClean": "Spain",
+      "tool": "SQL",
+      "count": 393
+    },
+    {
+      "CountryClean": "Spain",
+      "tool": "HTML/CSS",
+      "count": 392
+    },
+    {
+      "CountryClean": "Spain",
+      "tool": "Bash/Shell (all shells)",
+      "count": 313
+    },
+    {
+      "CountryClean": "Spain",
+      "tool": "TypeScript",
+      "count": 266
+    },
+    {
+      "CountryClean": "Spain",
+      "tool": "Java",
+      "count": 198
+    },
+    {
+      "CountryClean": "Spain",
+      "tool": "PHP",
+      "count": 149
+    },
+    {
+      "CountryClean": "Sri Lanka",
+      "tool": "JavaScript",
+      "count": 62
+    },
+    {
+      "CountryClean": "Sri Lanka",
+      "tool": "HTML/CSS",
+      "count": 58
+    },
+    {
+      "CountryClean": "Sri Lanka",
+      "tool": "SQL",
+      "count": 52
+    },
+    {
+      "CountryClean": "Sri Lanka",
+      "tool": "Python",
+      "count": 51
+    },
+    {
+      "CountryClean": "Sri Lanka",
+      "tool": "TypeScript",
+      "count": 48
+    },
+    {
+      "CountryClean": "Sri Lanka",
+      "tool": "Java",
+      "count": 41
+    },
+    {
+      "CountryClean": "Sri Lanka",
+      "tool": "PHP",
+      "count": 28
+    },
+    {
+      "CountryClean": "Sri Lanka",
+      "tool": "Bash/Shell (all shells)",
+      "count": 26
+    },
+    {
+      "CountryClean": "Suriname",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Suriname",
+      "tool": "JavaScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Suriname",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Suriname",
+      "tool": "SQL",
+      "count": 2
+    },
+    {
+      "CountryClean": "Suriname",
+      "tool": "TypeScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Suriname",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Suriname",
+      "tool": "Lua",
+      "count": 1
+    },
+    {
+      "CountryClean": "Suriname",
+      "tool": "GDScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Swaziland",
+      "tool": "C#",
+      "count": 3
+    },
+    {
+      "CountryClean": "Swaziland",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Swaziland",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Swaziland",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "Swaziland",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Swaziland",
+      "tool": "C++",
+      "count": 1
+    },
+    {
+      "CountryClean": "Swaziland",
+      "tool": "Dart",
+      "count": 1
+    },
+    {
+      "CountryClean": "Swaziland",
+      "tool": "Java",
+      "count": 1
+    },
+    {
+      "CountryClean": "Sweden",
+      "tool": "JavaScript",
+      "count": 342
+    },
+    {
+      "CountryClean": "Sweden",
+      "tool": "HTML/CSS",
+      "count": 332
+    },
+    {
+      "CountryClean": "Sweden",
+      "tool": "Bash/Shell (all shells)",
+      "count": 312
+    },
+    {
+      "CountryClean": "Sweden",
+      "tool": "SQL",
+      "count": 303
+    },
+    {
+      "CountryClean": "Sweden",
+      "tool": "Python",
+      "count": 291
+    },
+    {
+      "CountryClean": "Sweden",
+      "tool": "TypeScript",
+      "count": 282
+    },
+    {
+      "CountryClean": "Sweden",
+      "tool": "C#",
+      "count": 208
+    },
+    {
+      "CountryClean": "Sweden",
+      "tool": "Java",
+      "count": 141
+    },
+    {
+      "CountryClean": "Switzerland",
+      "tool": "Python",
+      "count": 323
+    },
+    {
+      "CountryClean": "Switzerland",
+      "tool": "JavaScript",
+      "count": 322
+    },
+    {
+      "CountryClean": "Switzerland",
+      "tool": "HTML/CSS",
+      "count": 316
+    },
+    {
+      "CountryClean": "Switzerland",
+      "tool": "SQL",
+      "count": 295
+    },
+    {
+      "CountryClean": "Switzerland",
+      "tool": "Bash/Shell (all shells)",
+      "count": 277
+    },
+    {
+      "CountryClean": "Switzerland",
+      "tool": "TypeScript",
+      "count": 215
+    },
+    {
+      "CountryClean": "Switzerland",
+      "tool": "Java",
+      "count": 175
+    },
+    {
+      "CountryClean": "Switzerland",
+      "tool": "C#",
+      "count": 142
+    },
+    {
+      "CountryClean": "Syrian Arab Republic",
+      "tool": "HTML/CSS",
+      "count": 6
+    },
+    {
+      "CountryClean": "Syrian Arab Republic",
+      "tool": "SQL",
+      "count": 6
+    },
+    {
+      "CountryClean": "Syrian Arab Republic",
+      "tool": "Dart",
+      "count": 6
+    },
+    {
+      "CountryClean": "Syrian Arab Republic",
+      "tool": "Bash/Shell (all shells)",
+      "count": 5
+    },
+    {
+      "CountryClean": "Syrian Arab Republic",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Syrian Arab Republic",
+      "tool": "Python",
+      "count": 5
+    },
+    {
+      "CountryClean": "Syrian Arab Republic",
+      "tool": "TypeScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Syrian Arab Republic",
+      "tool": "C#",
+      "count": 3
+    },
+    {
+      "CountryClean": "Taiwan",
+      "tool": "JavaScript",
+      "count": 69
+    },
+    {
+      "CountryClean": "Taiwan",
+      "tool": "Python",
+      "count": 63
+    },
+    {
+      "CountryClean": "Taiwan",
+      "tool": "HTML/CSS",
+      "count": 60
+    },
+    {
+      "CountryClean": "Taiwan",
+      "tool": "SQL",
+      "count": 53
+    },
+    {
+      "CountryClean": "Taiwan",
+      "tool": "Bash/Shell (all shells)",
+      "count": 43
+    },
+    {
+      "CountryClean": "Taiwan",
+      "tool": "TypeScript",
+      "count": 36
+    },
+    {
+      "CountryClean": "Taiwan",
+      "tool": "C++",
+      "count": 34
+    },
+    {
+      "CountryClean": "Taiwan",
+      "tool": "C",
+      "count": 29
+    },
+    {
+      "CountryClean": "Tajikistan",
+      "tool": "HTML/CSS",
+      "count": 2
+    },
+    {
+      "CountryClean": "Tajikistan",
+      "tool": "TypeScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "Tajikistan",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Tajikistan",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Tajikistan",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Tajikistan",
+      "tool": "PowerShell",
+      "count": 1
+    },
+    {
+      "CountryClean": "Tajikistan",
+      "tool": "Python",
+      "count": 1
+    },
+    {
+      "CountryClean": "Tajikistan",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Thailand",
+      "tool": "JavaScript",
+      "count": 75
+    },
+    {
+      "CountryClean": "Thailand",
+      "tool": "HTML/CSS",
+      "count": 66
+    },
+    {
+      "CountryClean": "Thailand",
+      "tool": "Python",
+      "count": 58
+    },
+    {
+      "CountryClean": "Thailand",
+      "tool": "Bash/Shell (all shells)",
+      "count": 57
+    },
+    {
+      "CountryClean": "Thailand",
+      "tool": "SQL",
+      "count": 56
+    },
+    {
+      "CountryClean": "Thailand",
+      "tool": "TypeScript",
+      "count": 51
+    },
+    {
+      "CountryClean": "Thailand",
+      "tool": "C++",
+      "count": 34
+    },
+    {
+      "CountryClean": "Thailand",
+      "tool": "C",
+      "count": 33
+    },
+    {
+      "CountryClean": "Timor-Leste",
+      "tool": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "CountryClean": "Timor-Leste",
+      "tool": "JavaScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Timor-Leste",
+      "tool": "PHP",
+      "count": 1
+    },
+    {
+      "CountryClean": "Timor-Leste",
+      "tool": "SQL",
+      "count": 1
+    },
+    {
+      "CountryClean": "Togo",
+      "tool": "C#",
+      "count": 3
+    },
+    {
+      "CountryClean": "Togo",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "Togo",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Togo",
+      "tool": "C++",
+      "count": 3
+    },
+    {
+      "CountryClean": "Togo",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "Togo",
+      "tool": "JavaScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Togo",
+      "tool": "Dart",
+      "count": 2
+    },
+    {
+      "CountryClean": "Togo",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    },
+    {
+      "CountryClean": "Trinidad and Tobago",
+      "tool": "C++",
+      "count": 5
+    },
+    {
+      "CountryClean": "Trinidad and Tobago",
+      "tool": "HTML/CSS",
+      "count": 5
+    },
+    {
+      "CountryClean": "Trinidad and Tobago",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Trinidad and Tobago",
+      "tool": "SQL",
+      "count": 4
+    },
+    {
+      "CountryClean": "Trinidad and Tobago",
+      "tool": "TypeScript",
+      "count": 3
+    },
+    {
+      "CountryClean": "Trinidad and Tobago",
+      "tool": "C",
+      "count": 2
+    },
+    {
+      "CountryClean": "Trinidad and Tobago",
+      "tool": "PHP",
+      "count": 2
+    },
+    {
+      "CountryClean": "Trinidad and Tobago",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "Tunisia",
+      "tool": "JavaScript",
+      "count": 25
+    },
+    {
+      "CountryClean": "Tunisia",
+      "tool": "HTML/CSS",
+      "count": 24
+    },
+    {
+      "CountryClean": "Tunisia",
+      "tool": "Python",
+      "count": 21
+    },
+    {
+      "CountryClean": "Tunisia",
+      "tool": "TypeScript",
+      "count": 19
+    },
+    {
+      "CountryClean": "Tunisia",
+      "tool": "SQL",
+      "count": 17
+    },
+    {
+      "CountryClean": "Tunisia",
+      "tool": "Java",
+      "count": 14
+    },
+    {
+      "CountryClean": "Tunisia",
+      "tool": "PHP",
+      "count": 13
+    },
+    {
+      "CountryClean": "Tunisia",
+      "tool": "Bash/Shell (all shells)",
+      "count": 12
+    },
+    {
+      "CountryClean": "Turkey",
+      "tool": "JavaScript",
+      "count": 161
+    },
+    {
+      "CountryClean": "Turkey",
+      "tool": "HTML/CSS",
+      "count": 144
+    },
+    {
+      "CountryClean": "Turkey",
+      "tool": "SQL",
+      "count": 141
+    },
+    {
+      "CountryClean": "Turkey",
+      "tool": "Python",
+      "count": 130
+    },
+    {
+      "CountryClean": "Turkey",
+      "tool": "C#",
+      "count": 93
+    },
+    {
+      "CountryClean": "Turkey",
+      "tool": "TypeScript",
+      "count": 93
+    },
+    {
+      "CountryClean": "Turkey",
+      "tool": "Bash/Shell (all shells)",
+      "count": 82
+    },
+    {
+      "CountryClean": "Turkey",
+      "tool": "Java",
+      "count": 70
+    },
+    {
+      "CountryClean": "Turkmenistan",
+      "tool": "Bash/Shell (all shells)",
+      "count": 1
+    },
+    {
+      "CountryClean": "Turkmenistan",
+      "tool": "Go",
+      "count": 1
+    },
+    {
+      "CountryClean": "Turkmenistan",
+      "tool": "TypeScript",
+      "count": 1
+    },
+    {
+      "CountryClean": "Uganda",
+      "tool": "JavaScript",
+      "count": 13
+    },
+    {
+      "CountryClean": "Uganda",
+      "tool": "HTML/CSS",
+      "count": 12
+    },
+    {
+      "CountryClean": "Uganda",
+      "tool": "Python",
+      "count": 12
+    },
+    {
+      "CountryClean": "Uganda",
+      "tool": "SQL",
+      "count": 10
+    },
+    {
+      "CountryClean": "Uganda",
+      "tool": "Java",
+      "count": 9
+    },
+    {
+      "CountryClean": "Uganda",
+      "tool": "Bash/Shell (all shells)",
+      "count": 8
+    },
+    {
+      "CountryClean": "Uganda",
+      "tool": "PHP",
+      "count": 8
+    },
+    {
+      "CountryClean": "Uganda",
+      "tool": "TypeScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Ukraine",
+      "tool": "JavaScript",
+      "count": 536
+    },
+    {
+      "CountryClean": "Ukraine",
+      "tool": "HTML/CSS",
+      "count": 474
+    },
+    {
+      "CountryClean": "Ukraine",
+      "tool": "SQL",
+      "count": 467
+    },
+    {
+      "CountryClean": "Ukraine",
+      "tool": "Python",
+      "count": 383
+    },
+    {
+      "CountryClean": "Ukraine",
+      "tool": "TypeScript",
+      "count": 366
+    },
+    {
+      "CountryClean": "Ukraine",
+      "tool": "Bash/Shell (all shells)",
+      "count": 320
+    },
+    {
+      "CountryClean": "Ukraine",
+      "tool": "Java",
+      "count": 185
+    },
+    {
+      "CountryClean": "Ukraine",
+      "tool": "C#",
+      "count": 165
+    },
+    {
+      "CountryClean": "United Arab Emirates",
+      "tool": "JavaScript",
+      "count": 44
+    },
+    {
+      "CountryClean": "United Arab Emirates",
+      "tool": "HTML/CSS",
+      "count": 42
+    },
+    {
+      "CountryClean": "United Arab Emirates",
+      "tool": "Python",
+      "count": 38
+    },
+    {
+      "CountryClean": "United Arab Emirates",
+      "tool": "SQL",
+      "count": 38
+    },
+    {
+      "CountryClean": "United Arab Emirates",
+      "tool": "TypeScript",
+      "count": 28
+    },
+    {
+      "CountryClean": "United Arab Emirates",
+      "tool": "C#",
+      "count": 23
+    },
+    {
+      "CountryClean": "United Arab Emirates",
+      "tool": "Bash/Shell (all shells)",
+      "count": 22
+    },
+    {
+      "CountryClean": "United Arab Emirates",
+      "tool": "Java",
+      "count": 20
+    },
+    {
+      "CountryClean": "United Kingdom of Great Britain and Northern Ireland",
+      "tool": "JavaScript",
+      "count": 1236
+    },
+    {
+      "CountryClean": "United Kingdom of Great Britain and Northern Ireland",
+      "tool": "HTML/CSS",
+      "count": 1153
+    },
+    {
+      "CountryClean": "United Kingdom of Great Britain and Northern Ireland",
+      "tool": "SQL",
+      "count": 1119
+    },
+    {
+      "CountryClean": "United Kingdom of Great Britain and Northern Ireland",
+      "tool": "Python",
+      "count": 1024
+    },
+    {
+      "CountryClean": "United Kingdom of Great Britain and Northern Ireland",
+      "tool": "Bash/Shell (all shells)",
+      "count": 936
+    },
+    {
+      "CountryClean": "United Kingdom of Great Britain and Northern Ireland",
+      "tool": "TypeScript",
+      "count": 757
+    },
+    {
+      "CountryClean": "United Kingdom of Great Britain and Northern Ireland",
+      "tool": "C#",
+      "count": 636
+    },
+    {
+      "CountryClean": "United Kingdom of Great Britain and Northern Ireland",
+      "tool": "PowerShell",
+      "count": 469
+    },
+    {
+      "CountryClean": "United Republic of Tanzania",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "United Republic of Tanzania",
+      "tool": "HTML/CSS",
+      "count": 3
+    },
+    {
+      "CountryClean": "United Republic of Tanzania",
+      "tool": "SQL",
+      "count": 3
+    },
+    {
+      "CountryClean": "United Republic of Tanzania",
+      "tool": "Ruby",
+      "count": 2
+    },
+    {
+      "CountryClean": "United Republic of Tanzania",
+      "tool": "Java",
+      "count": 2
+    },
+    {
+      "CountryClean": "United Republic of Tanzania",
+      "tool": "Python",
+      "count": 2
+    },
+    {
+      "CountryClean": "United Republic of Tanzania",
+      "tool": "TypeScript",
+      "count": 2
+    },
+    {
+      "CountryClean": "United Republic of Tanzania",
+      "tool": "C++",
+      "count": 2
+    },
+    {
+      "CountryClean": "United States of America",
+      "tool": "JavaScript",
+      "count": 4531
+    },
+    {
+      "CountryClean": "United States of America",
+      "tool": "HTML/CSS",
+      "count": 4230
+    },
+    {
+      "CountryClean": "United States of America",
+      "tool": "Python",
+      "count": 4207
+    },
+    {
+      "CountryClean": "United States of America",
+      "tool": "SQL",
+      "count": 4031
+    },
+    {
+      "CountryClean": "United States of America",
+      "tool": "Bash/Shell (all shells)",
+      "count": 3729
+    },
+    {
+      "CountryClean": "United States of America",
+      "tool": "TypeScript",
+      "count": 2889
+    },
+    {
+      "CountryClean": "United States of America",
+      "tool": "C#",
+      "count": 2078
+    },
+    {
+      "CountryClean": "United States of America",
+      "tool": "Java",
+      "count": 1882
+    },
+    {
+      "CountryClean": "Uruguay",
+      "tool": "JavaScript",
+      "count": 31
+    },
+    {
+      "CountryClean": "Uruguay",
+      "tool": "SQL",
+      "count": 31
+    },
+    {
+      "CountryClean": "Uruguay",
+      "tool": "Python",
+      "count": 26
+    },
+    {
+      "CountryClean": "Uruguay",
+      "tool": "HTML/CSS",
+      "count": 24
+    },
+    {
+      "CountryClean": "Uruguay",
+      "tool": "Bash/Shell (all shells)",
+      "count": 21
+    },
+    {
+      "CountryClean": "Uruguay",
+      "tool": "Java",
+      "count": 19
+    },
+    {
+      "CountryClean": "Uruguay",
+      "tool": "TypeScript",
+      "count": 18
+    },
+    {
+      "CountryClean": "Uruguay",
+      "tool": "PHP",
+      "count": 13
+    },
+    {
+      "CountryClean": "Uzbekistan",
+      "tool": "Python",
+      "count": 8
+    },
+    {
+      "CountryClean": "Uzbekistan",
+      "tool": "SQL",
+      "count": 8
+    },
+    {
+      "CountryClean": "Uzbekistan",
+      "tool": "JavaScript",
+      "count": 7
+    },
+    {
+      "CountryClean": "Uzbekistan",
+      "tool": "HTML/CSS",
+      "count": 5
+    },
+    {
+      "CountryClean": "Uzbekistan",
+      "tool": "TypeScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Uzbekistan",
+      "tool": "C#",
+      "count": 4
+    },
+    {
+      "CountryClean": "Uzbekistan",
+      "tool": "Kotlin",
+      "count": 2
+    },
+    {
+      "CountryClean": "Uzbekistan",
+      "tool": "Swift",
+      "count": 2
+    },
+    {
+      "CountryClean": "Venezuela, Bolivarian Republic of...",
+      "tool": "JavaScript",
+      "count": 35
+    },
+    {
+      "CountryClean": "Venezuela, Bolivarian Republic of...",
+      "tool": "HTML/CSS",
+      "count": 29
+    },
+    {
+      "CountryClean": "Venezuela, Bolivarian Republic of...",
+      "tool": "SQL",
+      "count": 26
+    },
+    {
+      "CountryClean": "Venezuela, Bolivarian Republic of...",
+      "tool": "Python",
+      "count": 23
+    },
+    {
+      "CountryClean": "Venezuela, Bolivarian Republic of...",
+      "tool": "PHP",
+      "count": 18
+    },
+    {
+      "CountryClean": "Venezuela, Bolivarian Republic of...",
+      "tool": "TypeScript",
+      "count": 18
+    },
+    {
+      "CountryClean": "Venezuela, Bolivarian Republic of...",
+      "tool": "Bash/Shell (all shells)",
+      "count": 14
+    },
+    {
+      "CountryClean": "Venezuela, Bolivarian Republic of...",
+      "tool": "C#",
+      "count": 7
+    },
+    {
+      "CountryClean": "Viet Nam",
+      "tool": "JavaScript",
+      "count": 83
+    },
+    {
+      "CountryClean": "Viet Nam",
+      "tool": "HTML/CSS",
+      "count": 81
+    },
+    {
+      "CountryClean": "Viet Nam",
+      "tool": "Python",
+      "count": 77
+    },
+    {
+      "CountryClean": "Viet Nam",
+      "tool": "SQL",
+      "count": 71
+    },
+    {
+      "CountryClean": "Viet Nam",
+      "tool": "TypeScript",
+      "count": 59
+    },
+    {
+      "CountryClean": "Viet Nam",
+      "tool": "Bash/Shell (all shells)",
+      "count": 50
+    },
+    {
+      "CountryClean": "Viet Nam",
+      "tool": "C++",
+      "count": 43
+    },
+    {
+      "CountryClean": "Viet Nam",
+      "tool": "C",
+      "count": 41
+    },
+    {
+      "CountryClean": "Yemen",
+      "tool": "HTML/CSS",
+      "count": 9
+    },
+    {
+      "CountryClean": "Yemen",
+      "tool": "JavaScript",
+      "count": 7
+    },
+    {
+      "CountryClean": "Yemen",
+      "tool": "C#",
+      "count": 7
+    },
+    {
+      "CountryClean": "Yemen",
+      "tool": "Python",
+      "count": 6
+    },
+    {
+      "CountryClean": "Yemen",
+      "tool": "TypeScript",
+      "count": 6
+    },
+    {
+      "CountryClean": "Yemen",
+      "tool": "PHP",
+      "count": 5
+    },
+    {
+      "CountryClean": "Yemen",
+      "tool": "Java",
+      "count": 5
+    },
+    {
+      "CountryClean": "Yemen",
+      "tool": "Bash/Shell (all shells)",
+      "count": 4
+    },
+    {
+      "CountryClean": "Zambia",
+      "tool": "HTML/CSS",
+      "count": 9
+    },
+    {
+      "CountryClean": "Zambia",
+      "tool": "JavaScript",
+      "count": 8
+    },
+    {
+      "CountryClean": "Zambia",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Zambia",
+      "tool": "SQL",
+      "count": 7
+    },
+    {
+      "CountryClean": "Zambia",
+      "tool": "Java",
+      "count": 6
+    },
+    {
+      "CountryClean": "Zambia",
+      "tool": "C#",
+      "count": 5
+    },
+    {
+      "CountryClean": "Zambia",
+      "tool": "Kotlin",
+      "count": 4
+    },
+    {
+      "CountryClean": "Zambia",
+      "tool": "PHP",
+      "count": 4
+    },
+    {
+      "CountryClean": "Zimbabwe",
+      "tool": "Python",
+      "count": 7
+    },
+    {
+      "CountryClean": "Zimbabwe",
+      "tool": "SQL",
+      "count": 6
+    },
+    {
+      "CountryClean": "Zimbabwe",
+      "tool": "JavaScript",
+      "count": 5
+    },
+    {
+      "CountryClean": "Zimbabwe",
+      "tool": "HTML/CSS",
+      "count": 4
+    },
+    {
+      "CountryClean": "Zimbabwe",
+      "tool": "PHP",
+      "count": 4
+    },
+    {
+      "CountryClean": "Zimbabwe",
+      "tool": "R",
+      "count": 3
+    },
+    {
+      "CountryClean": "Zimbabwe",
+      "tool": "Java",
+      "count": 3
+    },
+    {
+      "CountryClean": "Zimbabwe",
+      "tool": "Bash/Shell (all shells)",
+      "count": 2
+    }
+  ],
+  "top_platforms_by_industry": [
+    {
+      "IndustryClean": "Banking/Financial Services",
+      "tool": "Docker",
+      "count": 653
+    },
+    {
+      "IndustryClean": "Banking/Financial Services",
+      "tool": "npm",
+      "count": 516
+    },
+    {
+      "IndustryClean": "Banking/Financial Services",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 447
+    },
+    {
+      "IndustryClean": "Banking/Financial Services",
+      "tool": "Kubernetes",
+      "count": 374
+    },
+    {
+      "IndustryClean": "Banking/Financial Services",
+      "tool": "Pip",
+      "count": 345
+    },
+    {
+      "IndustryClean": "Banking/Financial Services",
+      "tool": "Microsoft Azure",
+      "count": 307
+    },
+    {
+      "IndustryClean": "Banking/Financial Services",
+      "tool": "Maven (build tool)",
+      "count": 276
+    },
+    {
+      "IndustryClean": "Banking/Financial Services",
+      "tool": "Homebrew",
+      "count": 233
+    },
+    {
+      "IndustryClean": "Computer Systems Design and Services",
+      "tool": "Docker",
+      "count": 414
+    },
+    {
+      "IndustryClean": "Computer Systems Design and Services",
+      "tool": "Pip",
+      "count": 288
+    },
+    {
+      "IndustryClean": "Computer Systems Design and Services",
+      "tool": "npm",
+      "count": 264
+    },
+    {
+      "IndustryClean": "Computer Systems Design and Services",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 254
+    },
+    {
+      "IndustryClean": "Computer Systems Design and Services",
+      "tool": "Make",
+      "count": 204
+    },
+    {
+      "IndustryClean": "Computer Systems Design and Services",
+      "tool": "Microsoft Azure",
+      "count": 169
+    },
+    {
+      "IndustryClean": "Computer Systems Design and Services",
+      "tool": "Kubernetes",
+      "count": 167
+    },
+    {
+      "IndustryClean": "Computer Systems Design and Services",
+      "tool": "APT",
+      "count": 157
+    },
+    {
+      "IndustryClean": "Energy",
+      "tool": "Docker",
+      "count": 337
+    },
+    {
+      "IndustryClean": "Energy",
+      "tool": "npm",
+      "count": 240
+    },
+    {
+      "IndustryClean": "Energy",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 222
+    },
+    {
+      "IndustryClean": "Energy",
+      "tool": "Pip",
+      "count": 219
+    },
+    {
+      "IndustryClean": "Energy",
+      "tool": "Microsoft Azure",
+      "count": 179
+    },
+    {
+      "IndustryClean": "Energy",
+      "tool": "Kubernetes",
+      "count": 126
+    },
+    {
+      "IndustryClean": "Energy",
+      "tool": "Homebrew",
+      "count": 98
+    },
+    {
+      "IndustryClean": "Energy",
+      "tool": "Terraform",
+      "count": 91
+    },
+    {
+      "IndustryClean": "Fintech",
+      "tool": "Docker",
+      "count": 905
+    },
+    {
+      "IndustryClean": "Fintech",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 687
+    },
+    {
+      "IndustryClean": "Fintech",
+      "tool": "npm",
+      "count": 686
+    },
+    {
+      "IndustryClean": "Fintech",
+      "tool": "Kubernetes",
+      "count": 468
+    },
+    {
+      "IndustryClean": "Fintech",
+      "tool": "Pip",
+      "count": 415
+    },
+    {
+      "IndustryClean": "Fintech",
+      "tool": "Homebrew",
+      "count": 392
+    },
+    {
+      "IndustryClean": "Fintech",
+      "tool": "Terraform",
+      "count": 325
+    },
+    {
+      "IndustryClean": "Fintech",
+      "tool": "Google Cloud",
+      "count": 319
+    },
+    {
+      "IndustryClean": "Government",
+      "tool": "Docker",
+      "count": 526
+    },
+    {
+      "IndustryClean": "Government",
+      "tool": "npm",
+      "count": 403
+    },
+    {
+      "IndustryClean": "Government",
+      "tool": "Pip",
+      "count": 336
+    },
+    {
+      "IndustryClean": "Government",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 264
+    },
+    {
+      "IndustryClean": "Government",
+      "tool": "Kubernetes",
+      "count": 204
+    },
+    {
+      "IndustryClean": "Government",
+      "tool": "Microsoft Azure",
+      "count": 199
+    },
+    {
+      "IndustryClean": "Government",
+      "tool": "Make",
+      "count": 175
+    },
+    {
+      "IndustryClean": "Government",
+      "tool": "NuGet",
+      "count": 157
+    },
+    {
+      "IndustryClean": "Healthcare",
+      "tool": "Docker",
+      "count": 698
+    },
+    {
+      "IndustryClean": "Healthcare",
+      "tool": "npm",
+      "count": 518
+    },
+    {
+      "IndustryClean": "Healthcare",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 426
+    },
+    {
+      "IndustryClean": "Healthcare",
+      "tool": "Pip",
+      "count": 415
+    },
+    {
+      "IndustryClean": "Healthcare",
+      "tool": "Microsoft Azure",
+      "count": 323
+    },
+    {
+      "IndustryClean": "Healthcare",
+      "tool": "Homebrew",
+      "count": 261
+    },
+    {
+      "IndustryClean": "Healthcare",
+      "tool": "Kubernetes",
+      "count": 259
+    },
+    {
+      "IndustryClean": "Healthcare",
+      "tool": "Vite",
+      "count": 234
+    },
+    {
+      "IndustryClean": "Higher Education",
+      "tool": "Docker",
+      "count": 457
+    },
+    {
+      "IndustryClean": "Higher Education",
+      "tool": "Pip",
+      "count": 385
+    },
+    {
+      "IndustryClean": "Higher Education",
+      "tool": "npm",
+      "count": 320
+    },
+    {
+      "IndustryClean": "Higher Education",
+      "tool": "Make",
+      "count": 208
+    },
+    {
+      "IndustryClean": "Higher Education",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 196
+    },
+    {
+      "IndustryClean": "Higher Education",
+      "tool": "Homebrew",
+      "count": 179
+    },
+    {
+      "IndustryClean": "Higher Education",
+      "tool": "APT",
+      "count": 175
+    },
+    {
+      "IndustryClean": "Higher Education",
+      "tool": "Microsoft Azure",
+      "count": 128
+    },
+    {
+      "IndustryClean": "Insurance",
+      "tool": "Docker",
+      "count": 234
+    },
+    {
+      "IndustryClean": "Insurance",
+      "tool": "npm",
+      "count": 188
+    },
+    {
+      "IndustryClean": "Insurance",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 145
+    },
+    {
+      "IndustryClean": "Insurance",
+      "tool": "Microsoft Azure",
+      "count": 145
+    },
+    {
+      "IndustryClean": "Insurance",
+      "tool": "Pip",
+      "count": 104
+    },
+    {
+      "IndustryClean": "Insurance",
+      "tool": "Kubernetes",
+      "count": 104
+    },
+    {
+      "IndustryClean": "Insurance",
+      "tool": "Homebrew",
+      "count": 95
+    },
+    {
+      "IndustryClean": "Insurance",
+      "tool": "NuGet",
+      "count": 88
+    },
+    {
+      "IndustryClean": "Internet, Telecomm or Information Services",
+      "tool": "Docker",
+      "count": 876
+    },
+    {
+      "IndustryClean": "Internet, Telecomm or Information Services",
+      "tool": "npm",
+      "count": 620
+    },
+    {
+      "IndustryClean": "Internet, Telecomm or Information Services",
+      "tool": "Pip",
+      "count": 539
+    },
+    {
+      "IndustryClean": "Internet, Telecomm or Information Services",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 502
+    },
+    {
+      "IndustryClean": "Internet, Telecomm or Information Services",
+      "tool": "Kubernetes",
+      "count": 463
+    },
+    {
+      "IndustryClean": "Internet, Telecomm or Information Services",
+      "tool": "Make",
+      "count": 351
+    },
+    {
+      "IndustryClean": "Internet, Telecomm or Information Services",
+      "tool": "Google Cloud",
+      "count": 316
+    },
+    {
+      "IndustryClean": "Internet, Telecomm or Information Services",
+      "tool": "Homebrew",
+      "count": 307
+    },
+    {
+      "IndustryClean": "Manufacturing",
+      "tool": "Docker",
+      "count": 510
+    },
+    {
+      "IndustryClean": "Manufacturing",
+      "tool": "npm",
+      "count": 375
+    },
+    {
+      "IndustryClean": "Manufacturing",
+      "tool": "Pip",
+      "count": 326
+    },
+    {
+      "IndustryClean": "Manufacturing",
+      "tool": "Microsoft Azure",
+      "count": 299
+    },
+    {
+      "IndustryClean": "Manufacturing",
+      "tool": "NuGet",
+      "count": 233
+    },
+    {
+      "IndustryClean": "Manufacturing",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 214
+    },
+    {
+      "IndustryClean": "Manufacturing",
+      "tool": "Make",
+      "count": 183
+    },
+    {
+      "IndustryClean": "Manufacturing",
+      "tool": "APT",
+      "count": 154
+    },
+    {
+      "IndustryClean": "Media & Advertising Services",
+      "tool": "Docker",
+      "count": 414
+    },
+    {
+      "IndustryClean": "Media & Advertising Services",
+      "tool": "npm",
+      "count": 325
+    },
+    {
+      "IndustryClean": "Media & Advertising Services",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 324
+    },
+    {
+      "IndustryClean": "Media & Advertising Services",
+      "tool": "Pip",
+      "count": 230
+    },
+    {
+      "IndustryClean": "Media & Advertising Services",
+      "tool": "Homebrew",
+      "count": 218
+    },
+    {
+      "IndustryClean": "Media & Advertising Services",
+      "tool": "Kubernetes",
+      "count": 193
+    },
+    {
+      "IndustryClean": "Media & Advertising Services",
+      "tool": "Google Cloud",
+      "count": 187
+    },
+    {
+      "IndustryClean": "Media & Advertising Services",
+      "tool": "Yarn",
+      "count": 162
+    },
+    {
+      "IndustryClean": "No answer",
+      "tool": "Docker",
+      "count": 1315
+    },
+    {
+      "IndustryClean": "No answer",
+      "tool": "npm",
+      "count": 1209
+    },
+    {
+      "IndustryClean": "No answer",
+      "tool": "Pip",
+      "count": 1066
+    },
+    {
+      "IndustryClean": "No answer",
+      "tool": "Make",
+      "count": 686
+    },
+    {
+      "IndustryClean": "No answer",
+      "tool": "Vite",
+      "count": 631
+    },
+    {
+      "IndustryClean": "No answer",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 602
+    },
+    {
+      "IndustryClean": "No answer",
+      "tool": "Cargo",
+      "count": 551
+    },
+    {
+      "IndustryClean": "No answer",
+      "tool": "APT",
+      "count": 544
+    },
+    {
+      "IndustryClean": "Other:",
+      "tool": "Docker",
+      "count": 1173
+    },
+    {
+      "IndustryClean": "Other:",
+      "tool": "npm",
+      "count": 877
+    },
+    {
+      "IndustryClean": "Other:",
+      "tool": "Pip",
+      "count": 757
+    },
+    {
+      "IndustryClean": "Other:",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 680
+    },
+    {
+      "IndustryClean": "Other:",
+      "tool": "Microsoft Azure",
+      "count": 455
+    },
+    {
+      "IndustryClean": "Other:",
+      "tool": "Make",
+      "count": 446
+    },
+    {
+      "IndustryClean": "Other:",
+      "tool": "Homebrew",
+      "count": 437
+    },
+    {
+      "IndustryClean": "Other:",
+      "tool": "Kubernetes",
+      "count": 403
+    },
+    {
+      "IndustryClean": "Retail and Consumer Services",
+      "tool": "Docker",
+      "count": 515
+    },
+    {
+      "IndustryClean": "Retail and Consumer Services",
+      "tool": "npm",
+      "count": 404
+    },
+    {
+      "IndustryClean": "Retail and Consumer Services",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 331
+    },
+    {
+      "IndustryClean": "Retail and Consumer Services",
+      "tool": "Pip",
+      "count": 254
+    },
+    {
+      "IndustryClean": "Retail and Consumer Services",
+      "tool": "Kubernetes",
+      "count": 249
+    },
+    {
+      "IndustryClean": "Retail and Consumer Services",
+      "tool": "Homebrew",
+      "count": 239
+    },
+    {
+      "IndustryClean": "Retail and Consumer Services",
+      "tool": "Google Cloud",
+      "count": 231
+    },
+    {
+      "IndustryClean": "Retail and Consumer Services",
+      "tool": "Microsoft Azure",
+      "count": 196
+    },
+    {
+      "IndustryClean": "Software Development",
+      "tool": "Docker",
+      "count": 7956
+    },
+    {
+      "IndustryClean": "Software Development",
+      "tool": "npm",
+      "count": 6633
+    },
+    {
+      "IndustryClean": "Software Development",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 5056
+    },
+    {
+      "IndustryClean": "Software Development",
+      "tool": "Pip",
+      "count": 4115
+    },
+    {
+      "IndustryClean": "Software Development",
+      "tool": "Kubernetes",
+      "count": 3184
+    },
+    {
+      "IndustryClean": "Software Development",
+      "tool": "Vite",
+      "count": 3133
+    },
+    {
+      "IndustryClean": "Software Development",
+      "tool": "Microsoft Azure",
+      "count": 2934
+    },
+    {
+      "IndustryClean": "Software Development",
+      "tool": "Homebrew",
+      "count": 2891
+    },
+    {
+      "IndustryClean": "Transportation, or Supply Chain",
+      "tool": "Docker",
+      "count": 431
+    },
+    {
+      "IndustryClean": "Transportation, or Supply Chain",
+      "tool": "npm",
+      "count": 328
+    },
+    {
+      "IndustryClean": "Transportation, or Supply Chain",
+      "tool": "Amazon Web Services (AWS)",
+      "count": 268
+    },
+    {
+      "IndustryClean": "Transportation, or Supply Chain",
+      "tool": "Pip",
+      "count": 231
+    },
+    {
+      "IndustryClean": "Transportation, or Supply Chain",
+      "tool": "Kubernetes",
+      "count": 208
+    },
+    {
+      "IndustryClean": "Transportation, or Supply Chain",
+      "tool": "Microsoft Azure",
+      "count": 199
+    },
+    {
+      "IndustryClean": "Transportation, or Supply Chain",
+      "tool": "Homebrew",
+      "count": 157
+    },
+    {
+      "IndustryClean": "Transportation, or Supply Chain",
+      "tool": "Vite",
+      "count": 134
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "remote_vs_satisfaction": [
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "0",
+      "count": 6
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "1",
+      "count": 18
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "10",
+      "count": 334
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "2",
+      "count": 30
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "3",
+      "count": 86
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "4",
+      "count": 65
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "5",
+      "count": 146
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "6",
+      "count": 321
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "7",
+      "count": 596
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "8",
+      "count": 826
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "9",
+      "count": 420
+    },
+    {
+      "remoteWork": "Flexible",
+      "jobSat": "No answer",
+      "count": 1396
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "0",
+      "count": 37
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "1",
+      "count": 46
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "10",
+      "count": 647
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "2",
+      "count": 149
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "3",
+      "count": 248
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "4",
+      "count": 267
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "5",
+      "count": 570
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "6",
+      "count": 1146
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "7",
+      "count": 1946
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "8",
+      "count": 2351
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "9",
+      "count": 1138
+    },
+    {
+      "remoteWork": "Hybrid",
+      "jobSat": "No answer",
+      "count": 4018
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "0",
+      "count": 31
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "1",
+      "count": 23
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "10",
+      "count": 343
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "2",
+      "count": 65
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "3",
+      "count": 141
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "4",
+      "count": 136
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "5",
+      "count": 293
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "6",
+      "count": 474
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "7",
+      "count": 747
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "8",
+      "count": 844
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "9",
+      "count": 399
+    },
+    {
+      "remoteWork": "In-person",
+      "jobSat": "No answer",
+      "count": 2546
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "0",
+      "count": 116
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "1",
+      "count": 27
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "10",
+      "count": 600
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "2",
+      "count": 73
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "3",
+      "count": 113
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "4",
+      "count": 118
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "5",
+      "count": 367
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "6",
+      "count": 386
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "7",
+      "count": 678
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "8",
+      "count": 884
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "9",
+      "count": 511
+    },
+    {
+      "remoteWork": "No answer",
+      "jobSat": "No answer",
+      "count": 11538
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "0",
+      "count": 52
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "1",
+      "count": 51
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "10",
+      "count": 1000
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "2",
+      "count": 122
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "3",
+      "count": 223
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "4",
+      "count": 217
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "5",
+      "count": 520
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "6",
+      "count": 903
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "7",
+      "count": 1623
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "8",
+      "count": 2067
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "9",
+      "count": 1130
+    },
+    {
+      "remoteWork": "Remote",
+      "jobSat": "No answer",
+      "count": 3023
+    }
+  ],
+  "satisfaction_factor_rankings": [
+    {
+      "factor": "Autonomy and trust",
+      "avgRank": 5.216172874153069,
+      "responses": 24943
+    },
+    {
+      "factor": "Pay and benefits",
+      "avgRank": 5.703283486348876,
+      "responses": 24943
+    },
+    {
+      "factor": "Solve real problems",
+      "avgRank": 5.8840957382832855,
+      "responses": 24943
+    },
+    {
+      "factor": "Innovation and complexity",
+      "avgRank": 6.744657819829211,
+      "responses": 24943
+    },
+    {
+      "factor": "Control over quality",
+      "avgRank": 6.867738443651525,
+      "responses": 24943
+    },
+    {
+      "factor": "Stability and growth",
+      "avgRank": 7.367798580764142,
+      "responses": 24943
+    },
+    {
+      "factor": "Team collaboration",
+      "avgRank": 7.455719039409854,
+      "responses": 24943
+    },
+    {
+      "factor": "Work with new tech",
+      "avgRank": 7.512568656536904,
+      "responses": 24943
+    },
+    {
+      "factor": "Like your manager",
+      "avgRank": 7.82668484143848,
+      "responses": 24943
+    },
+    {
+      "factor": "Develop expertise",
+      "avgRank": 8.194964519103555,
+      "responses": 24943
+    },
+    {
+      "factor": "Peer recognition",
+      "avgRank": 8.563324379585454,
+      "responses": 24943
+    },
+    {
+      "factor": "Leadership recognition",
+      "avgRank": 8.679348915527402,
+      "responses": 24943
+    },
+    {
+      "factor": "Expert mentors",
+      "avgRank": 9.53794651806118,
+      "responses": 24943
+    },
+    {
+      "factor": "Mentor others",
+      "avgRank": 9.758208715872188,
+      "responses": 24943
+    }
+  ],
+  "role_vs_satisfaction": [
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "0",
+      "count": 112
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "1",
+      "count": 122
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "10",
+      "count": 1858
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "2",
+      "count": 330
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "3",
+      "count": 632
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "4",
+      "count": 611
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "5",
+      "count": 1343
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "6",
+      "count": 2470
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "7",
+      "count": 4218
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "8",
+      "count": 5207
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "9",
+      "count": 2606
+    },
+    {
+      "roleType": "Individual contributor",
+      "jobSat": "No answer",
+      "count": 8832
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "0",
+      "count": 118
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "1",
+      "count": 31
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "10",
+      "count": 635
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "2",
+      "count": 77
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "3",
+      "count": 122
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "4",
+      "count": 126
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "5",
+      "count": 392
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "6",
+      "count": 426
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "7",
+      "count": 745
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "8",
+      "count": 957
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "9",
+      "count": 543
+    },
+    {
+      "roleType": "No answer",
+      "jobSat": "No answer",
+      "count": 11776
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "0",
+      "count": 12
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "1",
+      "count": 12
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "10",
+      "count": 431
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "2",
+      "count": 32
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "3",
+      "count": 57
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "4",
+      "count": 66
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "5",
+      "count": 161
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "6",
+      "count": 334
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "7",
+      "count": 627
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "8",
+      "count": 808
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "9",
+      "count": 449
+    },
+    {
+      "roleType": "People manager",
+      "jobSat": "No answer",
+      "count": 1913
+    }
+  ]
+}

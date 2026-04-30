@@ -1,0 +1,391 @@
+{
+  "summary": {
+    "respondents": 49191,
+    "validCompensation": 23947,
+    "outlierCount": 473,
+    "compPercentile01": 65.0,
+    "compPercentile99": 440856.0
+  },
+  "compensation_by_breadth": [
+    {
+      "breadthBucket": "0-5",
+      "respondents": 2930,
+      "medianComp": 58007.0,
+      "meanComp": 78574.06211604095
+    },
+    {
+      "breadthBucket": "11-20",
+      "respondents": 8045,
+      "medianComp": 75817.0,
+      "meanComp": 90398.9155997514
+    },
+    {
+      "breadthBucket": "21-40",
+      "respondents": 8594,
+      "medianComp": 81210.0,
+      "meanComp": 95456.59704444962
+    },
+    {
+      "breadthBucket": "41+",
+      "respondents": 1304,
+      "medianComp": 75410.0,
+      "meanComp": 97059.67331288343
+    },
+    {
+      "breadthBucket": "6-10",
+      "respondents": 3074,
+      "medianComp": 69609.0,
+      "meanComp": 88284.96877033182
+    }
+  ],
+  "compensation_by_experience": [
+    {
+      "experienceBucket": "0-2",
+      "respondents": 1943,
+      "medianComp": 22667.0,
+      "meanComp": 35753.8275862069
+    },
+    {
+      "experienceBucket": "11-20",
+      "respondents": 7182,
+      "medianComp": 92812.0,
+      "meanComp": 109865.18699526595
+    },
+    {
+      "experienceBucket": "21+",
+      "respondents": 5039,
+      "medianComp": 109438.0,
+      "meanComp": 124409.09128795395
+    },
+    {
+      "experienceBucket": "3-5",
+      "respondents": 3710,
+      "medianComp": 43072.5,
+      "meanComp": 53409.748787061995
+    },
+    {
+      "experienceBucket": "6-10",
+      "respondents": 5585,
+      "medianComp": 72000.0,
+      "meanComp": 85788.38191584601
+    },
+    {
+      "experienceBucket": "No answer",
+      "respondents": 488,
+      "medianComp": 11522.5,
+      "meanComp": 26827.72336065574
+    }
+  ],
+  "technology_frequency": {
+    "languages": [
+      {
+        "label": "JavaScript",
+        "count": 21005
+      },
+      {
+        "label": "HTML/CSS",
+        "count": 19698
+      },
+      {
+        "label": "SQL",
+        "count": 18633
+      },
+      {
+        "label": "Python",
+        "count": 18410
+      },
+      {
+        "label": "Bash/Shell (all shells)",
+        "count": 15503
+      },
+      {
+        "label": "TypeScript",
+        "count": 13859
+      },
+      {
+        "label": "Java",
+        "count": 9358
+      },
+      {
+        "label": "C#",
+        "count": 8852
+      },
+      {
+        "label": "C++",
+        "count": 7485
+      },
+      {
+        "label": "PowerShell",
+        "count": 7371
+      },
+      {
+        "label": "C",
+        "count": 6987
+      },
+      {
+        "label": "PHP",
+        "count": 5994
+      },
+      {
+        "label": "Go",
+        "count": 5219
+      },
+      {
+        "label": "Rust",
+        "count": 4724
+      },
+      {
+        "label": "Kotlin",
+        "count": 3420
+      }
+    ],
+    "databases": [
+      {
+        "label": "PostgreSQL",
+        "count": 14529
+      },
+      {
+        "label": "MySQL",
+        "count": 10581
+      },
+      {
+        "label": "SQLite",
+        "count": 9798
+      },
+      {
+        "label": "Microsoft SQL Server",
+        "count": 7871
+      },
+      {
+        "label": "Redis",
+        "count": 7316
+      },
+      {
+        "label": "MongoDB",
+        "count": 6267
+      },
+      {
+        "label": "MariaDB",
+        "count": 5862
+      },
+      {
+        "label": "Elasticsearch",
+        "count": 4347
+      },
+      {
+        "label": "Oracle",
+        "count": 2761
+      },
+      {
+        "label": "Dynamodb",
+        "count": 2551
+      },
+      {
+        "label": "BigQuery",
+        "count": 1705
+      },
+      {
+        "label": "Supabase",
+        "count": 1558
+      },
+      {
+        "label": "Cloud Firestore",
+        "count": 1494
+      },
+      {
+        "label": "H2",
+        "count": 1303
+      },
+      {
+        "label": "Firebase Realtime Database",
+        "count": 1299
+      }
+    ],
+    "platforms": [
+      {
+        "label": "Docker",
+        "count": 17414
+      },
+      {
+        "label": "npm",
+        "count": 13906
+      },
+      {
+        "label": "Amazon Web Services (AWS)",
+        "count": 10618
+      },
+      {
+        "label": "Pip",
+        "count": 10025
+      },
+      {
+        "label": "Kubernetes",
+        "count": 6993
+      },
+      {
+        "label": "Microsoft Azure",
+        "count": 6447
+      },
+      {
+        "label": "Homebrew",
+        "count": 6291
+      },
+      {
+        "label": "Vite",
+        "count": 6215
+      },
+      {
+        "label": "Google Cloud",
+        "count": 6015
+      },
+      {
+        "label": "Make",
+        "count": 5682
+      },
+      {
+        "label": "Yarn",
+        "count": 5178
+      },
+      {
+        "label": "Cloudflare",
+        "count": 4923
+      },
+      {
+        "label": "NuGet",
+        "count": 4637
+      },
+      {
+        "label": "APT",
+        "count": 4516
+      },
+      {
+        "label": "Webpack",
+        "count": 4500
+      }
+    ],
+    "webframes": [
+      {
+        "label": "Node.js",
+        "count": 11544
+      },
+      {
+        "label": "React",
+        "count": 10596
+      },
+      {
+        "label": "jQuery",
+        "count": 5541
+      },
+      {
+        "label": "Next.js",
+        "count": 4933
+      },
+      {
+        "label": "Express",
+        "count": 4710
+      },
+      {
+        "label": "ASP.NET Core",
+        "count": 4664
+      },
+      {
+        "label": "Angular",
+        "count": 4319
+      },
+      {
+        "label": "Vue.js",
+        "count": 4162
+      },
+      {
+        "label": "FastAPI",
+        "count": 3504
+      },
+      {
+        "label": "Spring Boot",
+        "count": 3481
+      },
+      {
+        "label": "Flask",
+        "count": 3406
+      },
+      {
+        "label": "ASP.NET",
+        "count": 3360
+      },
+      {
+        "label": "WordPress",
+        "count": 3227
+      },
+      {
+        "label": "Django",
+        "count": 2980
+      },
+      {
+        "label": "Laravel",
+        "count": 2111
+      }
+    ],
+    "devEnvs": [
+      {
+        "label": "Visual Studio Code",
+        "count": 19872
+      },
+      {
+        "label": "Visual Studio",
+        "count": 7587
+      },
+      {
+        "label": "Notepad++",
+        "count": 7176
+      },
+      {
+        "label": "IntelliJ IDEA",
+        "count": 7107
+      },
+      {
+        "label": "Vim",
+        "count": 6355
+      },
+      {
+        "label": "Cursor",
+        "count": 4681
+      },
+      {
+        "label": "PyCharm",
+        "count": 3938
+      },
+      {
+        "label": "Android Studio",
+        "count": 3916
+      },
+      {
+        "label": "Jupyter Notebook/JupyterLab",
+        "count": 3683
+      },
+      {
+        "label": "Neovim",
+        "count": 3663
+      },
+      {
+        "label": "Nano",
+        "count": 3204
+      },
+      {
+        "label": "Sublime Text",
+        "count": 2736
+      },
+      {
+        "label": "Xcode",
+        "count": 2622
+      },
+      {
+        "label": "Claude Code",
+        "count": 2538
+      },
+      {
+        "label": "WebStorm",
+        "count": 2004
+      }
+    ]
+  }
+}
