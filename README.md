@@ -5,9 +5,20 @@ This project builds a D3.js dashboard with four sections based on the 2025 devel
 Sections:
 
 1. AI adoption and developer sentiment/trust
+
+![Alt text](screenshots/Section_1.png)
+
 2. Work arrangement and job satisfaction
+
+![Alt text](screenshots/Section_2.png)
+
 3. Technology stack breadth and compensation
+
+![Alt text](screenshots/Section_3.png)
+
 4. Country/industry context and tooling choices
+
+![Alt text](screenshots/Section_4.png)
 
 ## Project Structure
 
